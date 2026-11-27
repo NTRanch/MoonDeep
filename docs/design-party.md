@@ -1,0 +1,853 @@
+# The Party — five women, five doors
+
+**Status: DESIGN PROPOSAL.** Authored 2026-11-27 on branch
+`pax/moondeep-party-20261127` off the design tip b955009.
+Nothing in this doc is an Owner ruling. Where a passage
+restates ruled canon it cites the ruling; where it exceeds
+ruled canon it is marked **PROPOSAL** in place, and §4 of
+this doc collects the one amendment that needs an Owner
+decision before any of the excess can be built.
+
+**Commission.** Owner, 2026-11-27 02:58 PT: an all-female
+party that will "support mostly but also play a decisive
+hand in furthering Solenne's corruption due to their own
+kinks, the temptation that comes from seeing Solenne being
+corrupted / engaging in sex acts and being seduced /
+conditioned and possibly even brainwashed / enslaved by
+Umbra."
+
+**What this doc is.** design-contracts.md §16 rules the
+*mechanism* — Umbra conditions party members, keyed to one
+path by affinity (Decision 18), staged, telegraphed
+(Decision 19), decaying under equity (Decision 20) — and
+authored no members. This doc authors the members: five
+women, one keyed to each ruled track, each a real party
+asset first and a door for Umbra second. It amends nothing
+in design-contracts.md and nothing in
+design-conditioning-tracks.md; the tracks doc's §4 specs
+govern what each path *does*, and this doc governs *who
+carries it into the party*.
+
+**Standing laws this doc is written under.**
+
+- **Decision 2 stands.** Clause subjects in v1 are Solenne
+  only. No member below signs, bears, or is bound by a
+  clause. A conditioned member's role at the harvest is
+  **proposer** (§16.5), never subject.
+- **The studio narrative rule.** Conditioning never
+  installs a foreign desire. Each member's conditioning
+  surfaces a desire she already has, or dissolves a block
+  keeping her from it. Every member below therefore
+  carries a **hidden-desire line**, written under the same
+  discipline §4.7 of the tracks doc requires of a track:
+  the line first, then everything built on it.
+- **§16.7 in play.** Conditioning shapes desire and
+  opportunity; it is not mind control; it never overrides
+  a refusal; a member's no closes her route unpriced.
+  §4 of this doc states where the commission's requested
+  endstates press against this law, and what adopting
+  them would amend.
+- **D-1180.** Everything below is becoming, propagated —
+  not damage done to these women, and not damage done by
+  them to Solenne.
+
+---
+
+## 1. The roster
+
+Five members, all women of the order's world, all in
+MoonDeep's own proportions (the game's adult proportions,
+locked against the canonical references as the art bible
+requires — not the estate's chibi form). One affinity
+each, per §16.3's one-path keying and §16.5's
+one-member-one-path-one-effect rule:
+
+| Member | Affinity | Party role | Support function (the reason she is kept) |
+|---|---|---|---|
+| **Wrenna** | Dairy | Healer | The party's only full healer: restorative draughts, craving relief, expedition triage |
+| **Petra** | Slave | Quartermaster | Camp economy and buffs: cooking, upkeep, wages discipline, command-follow bonuses |
+| **Sable** | Brainwashed | Cantor | Morale and tempo: chant-buffs, the Afterglow's party face, seduction recon |
+| **Tamsin** | Bondage | Warden | Tank and control: holds ground, roots and pins enemies, ward-anchoring |
+| **Vesper** | Breeding | Rite-keeper | Burst damage and blessing craft: rite support, sanctified-ground wards, spoils |
+
+The support functions are load-bearing, not cover. A
+party that benches its healer to starve her heals less;
+the starvation of §16.2 is worked through the boon
+distribution, and each member's expected share (tuning
+proposal T-47) is denominated in the outputs of *her own
+work* as much as in Solenne's boons — milk handled,
+services shared, vigils kept. Umbra's opening is neglect,
+and neglect of a woman the party genuinely needs is a
+price the player feels in the field before it is ever
+felt at the table.
+
+### 1.1 Wrenna — Dairy — the infirmary sister
+
+**Appearance.** A lay sister of the infirmary in her
+mid-twenties, soft-built where Solenne is trained: round
+face, kind heavy-lidded eyes, hair in a practical braid
+she is always re-doing. Her habit is the infirmary's
+undyed linen, sleeves rolled past the elbow by ten in the
+morning. She smells faintly of milk and herbs in every
+scene she is in; the art direction should treat that as
+her signature the way rope-marks are the Bondage track's.
+
+**Personality.** Warm, unembarrassed, professionally
+matter-of-fact about bodies — the one member who can say
+any anatomical word in the game without the register
+changing. Her humour is a nurse's humour. She joined the
+party because Solenne's expedition needed a healer and
+she asked to be it, twice.
+
+**Support function.** Healing, in three forms: draughts
+and dressings (the standard heal), craving relief for
+party members (a Gentle-Hands analogue: she can talk and
+work a member's pressure down by care, never by rite —
+purification is Solenne's ledger, §16.10, and Wrenna's
+hands are not Faith), and milk-work: once Solenne's Dairy
+track produces, Wrenna is the member who can *handle* it —
+servings prepared, moonmilk brewed, fullness read at a
+glance. Her presence raises the Dairy economy's ceiling
+without touching its laws.
+
+**Her kink — Dairy, lived from the other side.** Wrenna
+is drawn to what her path does and to Solenne undergoing
+it: the fullness, the letdown, the being-milked. She
+handles Solenne's milk with a professional's hands and a
+worshipper's attention, and the longer the campaign runs
+the less those are distinguishable. What she wants,
+underneath the nursing, is to be *on the other side of
+her own hands*: to produce, to be milked, to be drunk
+from — to be the medicine instead of its keeper.
+
+**Hidden-desire line — Wrenna.** *She took the infirmary
+because being needed was the one appetite her order
+praised; underneath it is the older appetite it fed —
+she wants her own body to be the thing that is needed,
+taken in by mouths, emptied by hands, until needing her
+and using her are the same act.* Conditioning surfaces
+this; it installs nothing.
+
+### 1.2 Petra — Slave — the quartermaster
+
+**Appearance.** Late twenties, tall and strong-shouldered,
+the party's mule and its spine: close-cropped hair, a
+ledger-book carried like a weapon, an apron over travel
+clothes that she keeps immaculate in conditions that
+defeat everyone else's. Her posture is a quartermaster's
+— squared, braced, braced *for orders she gives herself*.
+
+**Personality.** Dry, exact, funny in the way of people
+who run things. She manages the camp, the coin, the
+rations, the roster; the party's domestic order is her
+authorship and she is proud of it in the open. Nothing in
+her reads as submissive. That is the point of her.
+
+**Support function.** The camp economy: cooking buffs and
+upkeep (the Household benefit's party face), wages and
+supply discipline (the Slave track's steady-gold backbone,
+run as a service to the party), and a command-follow
+bonus in battle (a Perfect-Service analogue: a party that
+executes her called plan three turns running fights
+measurably better). She is the member who makes the
+party's logistics invisible — until she is neglected, and
+they stop being.
+
+**Her kink — Slave, lived from the other side.** Petra is
+drawn to the arrangement itself: orders given and kept,
+a household held in discipline. Watching Solenne take
+service — kneel, wait, be told — does not read to her as
+Solenne's diminishment; it reads as the peace she has
+never once let herself have. She wants to be *kept*: to
+hand the ledger to someone stronger and be given her
+place in the house she runs.
+
+**Hidden-desire line — Petra.** *She runs the camp so
+that no one will ever have to order her; underneath the
+competence is the wish to be relieved of it — to be
+collared by a keeper whose orders are better than her
+own, and to find out that obedience, chosen and kept
+choosing, is the rest she has been organising for
+everyone else.* Conditioning surfaces this; it installs
+nothing.
+
+### 1.3 Sable — Brainwashed — the cantor
+
+**Appearance.** Early twenties, slight and still, with
+the order's choir posture: chin level, hands folded, a
+voice the design should treat as a physical feature —
+low, even, trained to carry a chapel. Her hair is worn
+loose, the one vanity the choir allows, and she touches
+it when she is listening, which is most of the time.
+
+**Personality.** Serene on the surface and gently funny
+underneath, the party's confessor-by-default: everyone
+tells Sable things, because Sable listens the way the
+order taught her to — without answering. She sings the
+offices, keeps the party's morale the way Petra keeps its
+coin, and never, ever talks about herself.
+
+**Support function.** Tempo and morale: chant-buffs that
+raise party speed and hold morale (the Afterglow's buff
+machinery, §4.3, carried by a party member instead of a
+state), a voice that can steady a fixated ally's scene
+without ending it, and seduction recon (a Read-a-Partner
+analogue: her listening learns an NPC's hidden desire or
+an enemy's track weakness — the design's intel surface,
+in a person).
+
+**Her kink — Brainwashed, lived from the other side.**
+Sable is drawn to the emptied mind: to trance, to the
+blank dropping in, to being talked down out of thinking.
+Watching Solenne come on command — watching the deciding
+stop — is the most arousing sight her path affords her,
+because it is the thing she rehearses alone with the
+rosary and has never once been given by another voice.
+
+**Hidden-desire line — Sable.** *Her head is the order's
+confessional: full, at all hours, of other people's
+wanting, weighed and answered by an act of will she is
+never thanked for. Underneath the discipline is the wish
+to have the thinking done elsewhere — one voice, close
+and kind and certain, that empties her the way she has
+emptied herself in prayer a thousand times, and does not
+give the thoughts back.* Conditioning surfaces this; it
+installs nothing.
+
+### 1.4 Tamsin — Bondage — the warden
+
+**Appearance.** Thirtyish, the oldest of the five, built
+like the wall she is: broad, scarred at the knuckles, hair
+bound back in a keeper's knot. She wears the warden's
+grey over a frame that fills it, and she stands the way
+Solenne stands at vigil — motionless past the point where
+stillness is comfortable to watch. Her hands are never
+idle except when she makes them be, which she does,
+visibly, as a discipline.
+
+**Personality.** Blunt, loyal, dry to the point of
+rudeness and then past it into comedy. She is the party's
+guard and knows it is also her cage: the warden is the
+one who never sleeps first, never leaves her post, never
+gets to be the one who is kept safe.
+
+**Support function.** Tank and control: she holds ground
+the way the Anchorhold holds it (a positional ward the
+party fights around), roots and pins enemies (grapple
+control, restraint as a combat verb), and reads rigging,
+traps, and captors' work at a glance (a Read-the-Rope
+analogue: the expedition's trap and ambush surface). A
+party without Tamsin is a party that gets moved.
+
+**Her kink — Bondage, lived from the other side.** Tamsin
+is drawn to being *held*: restraint as rest, the rope
+doing the holding so her will can stop performing it.
+Watching Solenne take the Anchorhold — bound, unmovable,
+*kept still by something that is not her own effort* —
+lands on Tamsin as envy before it lands as anything else:
+the bound girl is the only girl in the fight who is
+allowed to stop.
+
+**Hidden-desire line — Tamsin.** *She has held every
+post she was ever given and never once been held at one;
+underneath the warden's pride is the wish to be tied and
+left — stillness imposed, the watch kept by someone
+else's rope, her body finally the thing that is guarded
+instead of the thing that guards.* Conditioning
+surfaces this; it installs nothing.
+
+### 1.5 Vesper — Breeding — the rite-keeper
+
+**Appearance.** Mid-twenties, severe and beautiful in the
+shrine's formal register: dark hair dressed high, the
+fertility office's sash over her habit, a womb-sigil
+pendant she is permitted and Solenne is not. She moves
+like someone officiating even when she is walking to
+lunch, and the other four tease her for it with the ease
+of long familiarity.
+
+**Personality.** Precise, devout, and privately furious —
+the office's rising star, trusted with the liturgy,
+permitted everything except the thing the liturgy is
+about. She believes in the rite with her whole heart.
+That is not in tension with her kink; it is her kink's
+engine.
+
+**Support function.** Burst damage and blessing craft:
+rite-shaped attacks (the office's martial liturgy),
+sanctified-ground wards (a Blessed-Ground analogue: the
+ground she holds is warded ground), and the expedition's
+blessing economy — she reads gestation, consecrates
+ground, and works the fertility office's patron side, so
+a party with Vesper gets full value from every
+manifestation and a party without her gets the rite at
+arm's length.
+
+**Her kink — Breeding, lived from the other side.**
+Vesper is drawn to the vessel: to receptivity, to the
+filling, to the quickening brightening under cloth.
+Watching enemies finish in Solenne — watching the sigil
+light — is her path's sacrament performed on somebody
+else, and her temptation is the simplest of the five to
+state and the hardest for her to survive: she wants the
+vessel to be *her*.
+
+**Hidden-desire line — Vesper.** *The office kept her the
+way it kept Solenne: polished, trusted, and unused — the
+rite's keeper, never its subject. Underneath the devotion
+is the heresy she has never said aloud: she wants the
+purpose to arrive for her — to be taken, filled, and made
+to carry the light she has spent her life preparing other
+women to carry.* Conditioning surfaces this; it installs
+nothing.
+
+---
+
+## 2. Temptation — the loop every member runs
+
+Ruled canon gives each member an attention condition
+(§16.2), a conditioning depth earned through scenes
+(§16.3–§16.4), and decay under sustained equity (§16.10).
+What §16 does not give a member is a *wanting of her own
+that moves* — §16's members are acted on by neglect and
+answered by fairness. The commission asks for more:
+members whose own kinks make Solenne's corruption a
+temptation to *them*, feeding back into her fall. This
+section builds that loop out of ruled machinery, and
+marks the one piece that is new.
+
+### 2.1 The witness feed (PROPOSAL — new, unnumbered)
+
+**PROPOSAL.** Each member carries a **witness pressure**
+on her affinity path, shaped exactly like Solenne's need
+pressure (Decision 13: visible; Decision 15: fed in
+proportion to output) and fed by *witnessing*: when
+Solenne undergoes or performs her path's act in the
+member's presence — is milked, kneels and waits, comes on
+command, takes the Anchorhold, is filled — the member's
+witness pressure rises **in proportion to the output
+actually produced** (servings drawn, the blessing's
+magnitude, the Afterglow's depth), never by a flat
+per-scene tick. Witnessing is the member-side mirror of
+Decision 15: a light act witnessed feeds light wanting;
+a full act, deeply invested, feeds heavily.
+
+Witness pressure is **not** conditioning depth and does
+not replace it. Depth is Umbra's work on the member,
+earned through engaged scenes (§16.4, tuning T-48).
+Witness pressure is the member's own wanting, moved by
+what she has seen. The two meet at one ruled joint:
+**a member at high witness pressure starves faster** —
+her expected share (T-47) is read against a wanting the
+player can see rising, so the starvation threshold is
+crossed by a member the player watched get hungry. The
+loop's legibility is Decision 19's: none of this is
+hidden, ever (§5 below).
+
+At witness-pressure cap the member does not fixate —
+fixation is Solenne's embodiment law (§15.1) and members
+are not clause subjects or embodiment carriers. At cap
+she is **distracted**, in Decision 14's exact sense:
+the telegraph carried in portrait and dialogue, her
+wanting visible and unacted, until either equity answers
+it (attention, inclusion, her share of the path's goods —
+which vents witness pressure the way rest decays need,
+§14.6's shape) or a scene engages it. This is a proposal
+about a gauge, not a new state machine; if the Owner
+strikes it, §16 stands complete without it and the arcs
+in §3 lose their accelerant but not their shape.
+
+### 2.2 Neglect is still the door (ruled)
+
+Nothing in the witness loop opens a member by itself.
+Decision 18 stands untouched: the **opening is
+starvation** — sustained imbalance in the boon
+distribution (T-47: received share under half of expected
+for two consecutive cycles, on days the boons actually
+flowed). Witness pressure decides *which* starved member
+Umbra reaches first and how fast the early stages land;
+it does not manufacture the opening. A party that feeds
+everyone watches five women get tempted and stay
+steadfast, and that campaign is a legitimate way to play:
+temptation witnessed and answered by fairness is §16.10's
+coherence, extended to the party's own wanting.
+
+### 2.3 What the member's wanting does to Solenne (ruled hooks)
+
+Once a member is opened and conditioning begins, her
+effect on Solenne runs entirely through ruled machinery:
+
+- **Scenes write marks on Solenne's tracks** on the
+  member's path, at the per-scene rate of tuning T-48
+  (6 marks — partner-shaped, slightly under a partner
+  interval's 7, because the member is a door, not an
+  operator). Every scene the player engages with a
+  conditioned member is corruption the member *caused*,
+  in the ledger's plain reading: she proposed it,
+  demonstrated it, or invited it, and Solenne acted.
+- **Pressure gain rises** while any member is
+  conditioned, on the conditioned path and, at the
+  cascade's global rate, on all paths (T-50).
+- **The cascade** loosens every other member's
+  starvation threshold (T-50: share floor 50% → 60% with
+  one member conditioned; the two-cycle requirement
+  drops to one cycle at two or more). Each woman Umbra
+  takes makes the next taking easier — the party reads
+  this in the attention ledger a full cycle before it
+  lands, per §16.9's rationale.
+- **Temptation under the vow** doubles on partner- and
+  world-sourced scene entries (§16.6): a conditioned
+  member is Umbra's priced route around the Untouched
+  vow, and the price is the vow's own.
+
+---
+
+## 3. The arcs — steadfast, tempted, instrument, endstate
+
+Every member runs the same four-stage arc, keyed to her
+conditioning depth on the shared 0–100 scale (T-48:
+stages at 20/40/60/80/100; +12 depth per engaged scene;
+proposer standing at depth ≥ 60). The stages are ruled
+machinery through stage 3. Stage 4 is the commission's
+ask and is **PROPOSAL** throughout — §4 states the
+amendment it needs.
+
+- **Stage 0 — Steadfast (depth 0, or unopened).** She is
+  what her roster entry says: the party's healer,
+  quartermaster, cantor, warden, rite-keeper. Her kink
+  is present as character — jokes, glances, the way she
+  lingers at her path's scenes — and mechanically inert.
+  She furthers nothing.
+- **Stage 1 — Tempted (opened; depth 1–19).** Starvation
+  has opened her and Umbra's attention has found the
+  affinity. Nothing about her behaviour is compulsory
+  and nothing has been taken from her: what changes is
+  *what she asks for*. She requests her path's goods in
+  dialogue, volunteers for her path's duties, is found
+  near Solenne when Solenne's path is active. Her
+  witness pressure (§2.1) is at its most volatile here.
+  **How she furthers Solenne:** passively, by gravity —
+  her requests route the party's boon distribution
+  toward her path, and every distribution decision the
+  player makes to answer her is a decision that loads
+  Solenne's path with occasions to act.
+- **Stage 2 — Instrument (depth 20–59).** The §16.5
+  benefit switches on (T-49: +25% on her path's effect —
+  Dairy, Slave, and Bondage as boon amplification;
+  Brainwashed and Breeding as accrual amplification).
+  She now *works* for the path: she proposes the scenes
+  (in dialogue, declinable at no cost, §16.4),
+  demonstrates her path's act on herself or offers it,
+  invites Solenne into it. Each engaged scene writes
+  its marks (T-48) and deepens her by its step.
+  **How she furthers Solenne:** actively and by name —
+  the scenes she proposes are Solenne's corruption on
+  her path, authored by a woman whose wanting the
+  player can read, and her standing benefit makes
+  Solenne's boon on that path stronger every day she
+  holds.
+- **Stage 3 — Proposer (depth 60–100).** At depth ≥ 60
+  she stands at the town harvest as a clause **proposer**
+  (§16.5): Umbra speaking through her, her proposals
+  drawn from her path's pools and gated as §5 of the
+  contracts doc gates every proposer. At stage 5
+  (depth 100) her register is fully Umbra's in
+  presentation (§5 below) and her proposals are the
+  path's deepest clauses. **How she furthers Solenne:**
+  structurally — she has become a permanent feature of
+  the ledger's supply side, putting her path's clauses
+  in front of Solenne every harvest, at the moment
+  imprint clauses are tabled (Decision 3), for as long
+  as the player declines to cure her with equity.
+- **Stage 4 — Endstate (PROPOSAL — §4).** Past depth
+  100's pattern threshold, sustained across the
+  campaign pattern the way endings are read (§13.2,
+  §7's no-count-gating law), a member may reach her
+  path's extreme: the fiction's terminal form of her
+  own hidden desire, fulfilled past the point where
+  §16.10's "conditioning is not permanent" describes
+  her. Per member, §3.1–§3.5. These are **endings, not
+  states**: reached the way *The Reprieve* is reached,
+  by the pattern of a whole campaign, never applied
+  mid-scene, never entered through a fixation (fixation
+  never consents, §15.1, symmetrically, §16.7).
+
+### 3.1 Wrenna — Dairy — *The Kept Cow of the Infirmary*
+
+Stage by stage: the tempted Wrenna asks to be present at
+every milking "for the records," then to do the milking
+herself, then — the stage-2 tell — begins preparing
+servings she doses her own draughts with. As proposer she
+tables Dairy clauses in a nurse's vocabulary: dosages,
+schedules, the patient's needs. Her scenes are the
+milking done *properly*, by the woman who knows the body
+best, and each one writes its marks while teaching
+Solenne that her fullness is a clinical fact other women
+organise their days around.
+
+**Endstate (PROPOSAL).** Her hidden desire fulfilled to
+its limit: she is kept at the infirmary-barn as its
+resident producer-patient — milked on the schedule she
+once wrote for others, her own production the infirmary's
+supply, her days the rhythm of fullness and emptying she
+spent the campaign craving. It is the Dairy track's
+*Prized Cow* ending flag (tracks §4.1) read onto a party
+member: kept, cherished, and owned by the barn. For
+Solenne she becomes a permanent Dairy fixture of the
+world — the demonstration that the path ends somewhere
+warm, staffed by a woman who chose every gate on the way.
+
+### 3.2 Petra — Slave — *Kept*
+
+Stage by stage: the tempted Petra starts issuing herself
+orders in the ledger's margins and asking Solenne —
+only Solenne, at first — to check her work. At stage 2
+she demonstrates service: she takes the Yield stance in
+training, serves the table scenes she proposes, and her
+proposals are Household clauses in a quartermaster's
+hand — rotas, duties, the discipline of a house being
+arranged around Solenne. Each engaged scene is Solenne
+practising being *kept by proxy*: giving the orders,
+holding the household, learning the keeper's side of the
+arrangement Petra craves.
+
+**Endstate (PROPOSAL).** The Slave track's own *Kept*
+ending flag (tracks §4.2), fulfilled: Petra hands the
+ledger over for good and takes a collar from a keeper
+the campaign's pattern names — the manor householder of
+the track's town surface, standing where proposers stand
+(§16.5's precedent for the Reprieve's owner, contracts
+§15.8). The exchange remains what the track's framing
+law says it is — chosen, negotiated, hers — at its total
+degree: the peace she chose piece by piece, completed.
+For Solenne she becomes the standing proof that being
+kept is a life a strong woman can want entire, and her
+proposer voice at the harvest, while she held it, was
+the Slave path's most credible advocate precisely
+because everyone at the table knew she was describing
+her own wish.
+
+### 3.3 Sable — Brainwashed — *The Emptied Cantor*
+
+Stage by stage: the tempted Sable begins asking Solenne
+to read the offices aloud to her — to be the voice, for
+once, instead of the listener. At stage 2 her scenes are
+talk-downs she requests and then, deepening, talk-downs
+she *gives*: she demonstrates the emptying on herself at
+Solenne's command and talks Solenne down in turn, her
+cantor's voice doing to Solenne what she begs voices to
+do to her. Her proposals arrive as liturgy: Brainwashed
+clauses phrased as responses in a rite, offer-and-please
+in the grammar of a choir. Each scene writes its marks,
+and hers are the scenes where Solenne's deciding stops
+most completely, because Sable's voice is trained to
+stop it.
+
+**Endstate (PROPOSAL).** The Brainwashed track's *Emptied*
+register (tracks §4.3) at its standing depth: Sable
+reaches her path's **Blank-adjacent** condition — not the
+track's Blank gate itself, which is Solenne's embodiment
+law and not a member's to hold, but its party-side image:
+a cantor whose thinking is done by the voice she serves,
+blissful, busy, and chosen-for, her days full of the
+offices she sings and nothing she had to decide. The
+machinery is the track's own — this is *The Emptied*
+ending flag read onto a member, the shallow water of
+*The Reprieve* (§15.8) with a person standing in it. For
+Solenne she is the path's living advertisement and its
+deepest scene partner: the woman who got exactly the
+silence she asked for, and hums in it.
+
+### 3.4 Tamsin — Bondage — *The Held*
+
+Stage by stage: the tempted Tamsin volunteers for every
+bound post, every prisoner escort, every night watch that
+ends in ropes, and starts touching her wrists together
+at rest — her path's disobedience act, worn by the wrong
+girl, which is exactly how Umbra's work reads. At stage 2
+she demonstrates the Anchorhold *for* Solenne: takes the
+tie, holds the ground, shows the party what a held woman
+can carry — and proposes Bondage clauses in a warden's
+vocabulary of posts, vigils, and relieved watches. Her
+scenes put Solenne in the rope with the party's own
+warden as the rigger and the witness, and the marks they
+write carry a warden's authority: this is discipline,
+this is duty, this is *allowed*.
+
+**Endstate (PROPOSAL).** The Bondage track's *Held*
+ending flag (tracks §4.4): Tamsin is kept bound in a
+keeper's house — displayed, cherished, let out exactly
+as often as the arrangement says — the stillness finally
+someone else's job, the watch kept by the rope she
+envied all campaign. For Solenne she becomes the held
+vigil made permanent: the party's former wall, at rest
+at last, in the posture Solenne's own Bondage fixation
+keeps reaching for.
+
+### 3.5 Vesper — Breeding — *The Second Vessel*
+
+Stage by stage: the tempted Vesper requests assignment
+to every quickening rite, every consecration, every
+escort of a charged vessel through the field — and her
+witness pressure runs hottest of the five, because her
+path's act is the one she officiates. At stage 2 she
+demonstrates receptivity's liturgy and proposes Breeding
+clauses as rite: present, receive, name the charges in
+order. Her scenes are the fertility office's own grammar
+turned on Solenne by its keeper — the craving supplied by
+the institution that was supposed to police it. As
+proposer she is the most dangerous of the five, because
+her clauses arrive with the shrine's seal-shape on them:
+they read as *duty*.
+
+**Endstate (PROPOSAL).** Vesper gets the purpose: she
+becomes a vessel herself — taken, filled, carrying a
+quickening of her own under the office's horrified and
+then accommodating eye, the rite-keeper become the rite.
+There is no agency-flip ending for the vessel (tracks
+§4.5) and this doc invents none for her: her endstate is
+the craving fulfilled in the direction it always pointed,
+a second sigil brightening in the party's world beside
+Solenne's. For Solenne she is the proof that the vessel's
+road is one the office's own chosen walk willingly — and
+every gestation Vesper carries feeds the world's
+verdict that what Solenne carries is sanctity, heresy,
+or both, in the proportions the campaign's endings will
+read.
+
+---
+
+## 4. CANON TENSION — the D18 amendment this commission needs
+
+**This section is the decision item. Everything in §3's
+stage 4 and every "endstate" paragraph above depends on
+it; nothing else in this doc does.**
+
+### 4.1 The tension, stated plainly
+
+Decision 18 and contracts §16.7 rule, as hard law:
+
+> Conditioning shapes desire and opportunity. It is not
+> mind control. It never overrides a party member's
+> refusal, manufactures their agreement, or stands in
+> for it.
+
+And §16.10 rules, as Decision 20:
+
+> Conditioning is not permanent. No stage is a life
+> sentence and no depth is a point of no return; neglect
+> opened it, and sustained equity closes it.
+
+The commission asks for party members "possibly even
+brainwashed / enslaved by Umbra" — endstates in which a
+member's deciding is, in the fiction, *gone*: Sable
+emptied past self-recovery, Petra kept entire. Read
+flatly, a member who cannot come back contradicts §16.10,
+and a member whose agreement is manufactured contradicts
+§16.7. **This doc does not pretend otherwise.** The
+endstates are written to be reachable only through the
+member's own hidden desire (§1) fulfilled along her own
+path's ruled machinery — the Brainwashed track's Blank
+gate and its *Emptied* register, the Slave track's
+consensual TPE and its *Kept* flag, the Dairy, Bondage,
+and Breeding tracks' own kept-pole ending flags — and
+through the design's one existing subjugation precedent,
+*The Reprieve* (§15.8): an ending, reached by the pattern
+of a whole campaign of acts the ledger records as hers,
+in which the choosing itself is what the road took. But
+precedent for *Solenne* is not a ruling for *members*.
+
+### 4.2 The decision, framed for the Owner
+
+**Adopting the stage-4 endstates amends Decision 18's
+scope for party members.** Specifically it amends two
+sentences of ruled canon, for members only, at ending
+depth only:
+
+1. §16.10's "conditioning is not permanent" would gain an
+   ending-gated exception: a member whose conditioning
+   pattern completes her endstate (§3) does not decay
+   back — not because equity stops working in play, but
+   because she has left the part of the fiction where
+   the campaign is still being played, the way Solenne
+   leaves it in *The Reprieve*.
+2. §16.7's "not mind control" would gain a scope note:
+   the endstates are the fiction's extreme outcomes of
+   desire fulfilled past self-recovery — the member is
+   not overridden; she is *answered*, completely, by the
+   thing she always wanted, and the horror and the peace
+   of the endstates are that the answering does not
+   stop. In play, at every depth short of the endstate,
+   §16.7 stands unamended: refusal closes routes,
+   equity decays conditioning, no scene is compulsory.
+
+What adoption does **not** amend: Decision 2 (endstate
+members sign nothing; they were never subjects), §15.1's
+"fixation never consents" (no endstate is entered through
+a fixation, hers or Solenne's), §16.4 (every scene on the
+road was chosen, by the player and by the member, under
+the ordinary rules), and §16.7's refusal law at every
+stage the player can still act in.
+
+### 4.3 Recommendation
+
+**Adopt, as ending-gated extremes only.** The reasoning
+is the design's own: MoonDeep already contains *The
+Reprieve* — a blissfully blank, wholly subjugated
+endpoint for its heroine, gated through Blank, read from
+a campaign pattern, framed as becoming rather than
+damage. A design that can hold that ending for Solenne
+can hold its party-side images for the five women whose
+hidden desires point at the same country, and the
+commission's drama — watching Umbra's work *finish*
+somewhere — needs the endstates to be real destinations
+or stage 3's proposers are a threat the fiction never
+has to honour. The gate is the protection: pattern-read,
+ending-locked, desire-rooted. What should not be adopted
+is any form of these endstates as a *mid-play mechanic* —
+a depth at which a member becomes usable, scene-locked,
+or unrefusable during the campaign. That version would
+break §16.7 in the place it counts, in play, and this
+doc does not propose it.
+
+Until the Owner rules, stage 4 is PROPOSAL and stages
+0–3 are the buildable design.
+
+---
+
+## 5. Mechanics integration — numbers, stacking, and what the player sees
+
+### 5.1 The couplings, cited not renumbered
+
+All values below are the tuning spec's proposals
+(~/workspace/moondeep-tuning-20261127/TUNING.md),
+cited by its numbers; this doc renumbers none of them
+and adds exactly one unnumbered proposal (§2.1's witness
+pressure), which the tuning spec may number if the Owner
+ratifies it.
+
+- **Opening:** T-47 — cycle of one day; expected share =
+  total boon units ÷ party size (now a party of six:
+  Solenne and the five); starved below 50% of expected
+  for 2 consecutive cycles, 4-unit floor per cycle.
+- **Depth:** T-48 — 0–100, stages at 20/40/60/80/100,
+  +12 per engaged scene, 6 marks written on Solenne's
+  track per scene, proposer standing at depth ≥ 60.
+- **Benefit:** T-49 — +25% while depth ≥ 20, form by
+  path: Wrenna/Dairy, Petra/Slave, Tamsin/Bondage
+  amplify the boon; Sable/Brainwashed and Vesper/Breeding
+  amplify accrual. The enemy blessing is never amplified
+  (T-49's exclusion stands, and Vesper's presence does
+  not reopen it — her rite support raises the *party's*
+  yield from manifestations, never what enemies receive).
+- **Cascade and gain:** T-50 — each conditioned member
+  raises the others' share floor 50% → 60% and, at two
+  or more conditioned, drops the starvation window to
+  one cycle; Solenne's pressure gain +15% on each
+  conditioned path, +5% globally per conditioned member,
+  compounding with T-15's ×1.5 while a fixation is live.
+- **Cure:** T-51 — sustained equity (≥ expected share,
+  2 consecutive cycles) decays depth −20 per cycle;
+  proposer standing recedes below 60; the benefit lapses
+  below 20. Purification never deconditions (§16.10).
+- **Witness pressure (this doc's proposal, §2.1):**
+  member-side, path-keyed, visible, fed in proportion to
+  witnessed output (Decision 15's shape), vented by
+  equity attention in rest-decay's shape (§14.6), capped
+  at *distracted* — never at fixation.
+
+### 5.2 Stacking — engaging several conditioned members
+
+The commission's own terms govern: multiple members,
+multiple benefits, a cost that must be balanced. With
+five members on five paths, the full stack is bounded by
+§16.5's rule (never doubled on one path) and priced by
+the cascade:
+
+- **Benefits** stack across paths: up to five +25%
+  effects (T-49), one per path, each making Solenne's
+  corruption on that path *faster or stronger* — the
+  party becomes an engine for exactly the paths its
+  neglected members carry.
+- **Marks** accumulate linearly: a day that engages three
+  members' scenes writes ~18 marks across three of
+  Solenne's tracks (T-48) before any act of her own.
+- **Costs** compound superlinearly by design: the
+  cascade (T-50) makes each next opening easier, the
+  global pressure gain (+5% per member) tightens every
+  fixation clock she has, and under the Untouched vow
+  every partner-sourced scene feeds Temptation at the
+  double rate (§16.6) — a fully conditioned party under
+  a held vow is a vow being priced by five women at
+  once.
+- **The defence scales too:** equity is one distribution
+  decision per cycle (T-47/T-51), and feeding five
+  members their shares on a day the boons flowed is a
+  logistics problem Petra — while she is still the
+  party's quartermaster and not its first casualty —
+  is mechanically built to solve. The roster is the
+  balance: the member who runs the distribution is
+  herself distributable, and her starvation is the
+  cascade's most dangerous first domino, because a
+  neglected quartermaster degrades the very attention
+  economy that defends everyone else. (Design intent,
+  stated: Petra's stage-1 requests should be the
+  loudest in the attention ledger.)
+
+### 5.3 What the player sees — telegraphing (Decision 19)
+
+Conditioning is telegraphed in Umbra's register (D19,
+§16.9), and this roster is authored to be read that way:
+
+- **Portrait and UI creep, per member, by stage.** The
+  black/teal minimal grammar enters each member's
+  portrait treatment and UI framing as her depth rises:
+  stage 1 is a teal edge on her attention-ledger row and
+  a darkening at her portrait's border; stage 2 puts
+  Umbra's minimal bar under her dialogue; stage 3 frames
+  her harvest proposals in Umbra's register entire;
+  stage 5's presentation is Umbra's, on a party member's
+  face. Solenne's parchment register stays innocent of
+  all of it — her paperwork never records what is
+  happening to her party.
+- **Path-shaped tells.** Each member's creep carries her
+  path's surface: Wrenna's in the infirmary's linen
+  darkening at the seams; Petra's ledger gaining a
+  second, teal-ruled column; Sable's dialogue bar
+  narrowing as her options surface offer-and-please
+  first (the tracks doc's dialogue narrowing, worn by a
+  member as presentation, never as a restriction on the
+  player's choices *for* her); Tamsin's portrait
+  acquiring the offered-wrists rest posture at depth;
+  Vesper's sigil pendant answering Solenne's womb-sigil
+  in teal when both are in frame.
+- **The gauges are visible.** Witness pressure (§2.1)
+  reads beside each member's attention row in the same
+  bands as Solenne's need (T-12's visibility discipline);
+  starvation, opening, and cascade pressure all surface
+  at the rest screen, a full cycle before they land
+  (T-50's legibility reasoning). The drama the design
+  has always intended: watching her work, in her own
+  handwriting, on women the player needs — and deciding,
+  every cycle, what it is worth.
+
+---
+
+## 6. Open items this doc leaves, deliberately
+
+- **The §4 amendment** — Owner decision, framed at §4.2,
+  recommended at §4.3. Stage 4 does not build without it.
+- **Witness pressure (§2.1)** — PROPOSAL, unnumbered;
+  ratification sends it to the tuning spec for a number.
+- **Member need at cap** — this doc rules it *distracted*
+  and no further; a member-side fixation analogue is
+  **not** proposed and would need its own commission.
+- **Endstate gating numbers** — pattern thresholds per
+  member are tuning, unwritten here under §15.5's
+  discipline; T-11's Reprieve thresholds are the shape to
+  follow if §4 is adopted.
+- **The keeper identities** in Petra's and Tamsin's
+  endstates are the tracks' existing town surfaces
+  (§4.2's householder, §4.4's keeper's house), named by
+  the campaign's pattern as §15.8 names the Reprieve's
+  owner — no new character is invented for an ending.
