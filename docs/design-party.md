@@ -1361,6 +1361,19 @@ speaking to everyone who already hums its note.** She
 is the voice; the draw is the same voice, heard at a
 distance, by the tuned.
 
+**Amendment note 2026-11-27 04:15 PT (Owner ruling;
+this section's mechanism is refined at §10.1 — its
+text is not amended).** The draw was not a passive
+field: **Umbra called out to them.** Each member was
+drawn to join Solenne without conscious realization,
+and experienced her coming as her own choice. The
+refinement sharpens this section's own closing line —
+the draw is the curse speaking to everyone who hums
+its note; §10.1 names the speaking as a call, hers,
+voiced before the game opens. The reconciliation
+above stands entire: the call reached only women
+whose desire already matched, and installed nothing.
+
 ### 9.2 Member reason erosion — the mirror quantity
 
 **The quantity.** Each member carries **reason
@@ -1458,6 +1471,18 @@ nothing about her state is ever hidden from the player
 who looks. A member's fall, like Solenne's, is
 something the player watches happen in the open and
 prices every cycle.
+
+**Amendment note 2026-11-27 04:15 PT (Owner ruling;
+cross-reference only — this section's text is not
+amended).** The terminal want above has its precise
+name at §10.3: **carnal communion** — she takes charge
+of Solenne and pleasures her, cultivating Solenne's
+progression along their shared path. The same ruling
+adds an accelerant to this section's quantity: the
+**revelation** (§10.2), the moment Umbra tells a
+member she was called, lands as a marked jump in her
+erosion readout and a raised accrual while the
+knowledge settles.
 
 ### 9.3 Partnering — the chosen road to the same place
 
@@ -1600,6 +1625,16 @@ roads open all campaign and grades neither — but it
 makes the player look at which one they are walking
 each woman down, every rest, in her own handwriting.
 
+**Amendment note 2026-11-27 04:15 PT (Owner ruling;
+cross-reference only — this section's text is not
+amended).** The place this section's closing paragraph
+says both roads reach has its name at §10.3: **carnal
+communion**. Partnering is communion formalized — the
+chosen road reaches the same communion §9.2's erosion
+road wants. This section's hard rules are untouched:
+the first partnership is always available, and
+partnering is never required.
+
 ### 9.4 What this ruling does not decide
 
 - **§4 stands open.** The ending-depth amendment
@@ -1615,3 +1650,272 @@ each woman down, every rest, in her own handwriting.
   in §9.2 is a member-side quantity under this ruling;
   the two erosions are mirrors, not one system, and
   are never summed, averaged, or read as one gauge.
+
+## 10. Amendment 2026-11-27 04:15 PT — the call, the revelation, and carnal communion (Owner ruling)
+
+**Ruling.** Owner, 2026-11-27 04:15 PT: "and the curse
+worked as in umbra called out to them and they were
+drawn without their conscious realization to join
+solenne — a fact that umbra brings up with each girl
+causing them to realize how much power umbra has over
+them, and feel how much that arouses them / lends to
+their reasoning giving way to their growing need for
+carnal communion with solenne where they will take
+charge of solenne and pleasure her as they cultivate
+her progressing along their kink path."
+
+This section refines §9 in the ruling's three parts:
+the draw's mechanism (§10.1, amending §9.1), a new
+event class (§10.2), and the terminal want's precise
+name (§10.3, amending §9.2 and cross-referencing §7
+and §9.3). It edits no earlier text and no decision
+text; §9.1, §9.2, and §9.3 each gain a dated note
+pointing here. Numbers remain tuning, owned by the
+tuning spec.
+
+### 10.1 The call — the draw had a voice
+
+**The mechanism, refined.** §9.1 wrote the draw as the
+curse's effect on other people — a pull that bends
+roads. The ruling names whose pull it is and how it
+travels: **Umbra called out to them.** The draw is not
+weather that happens to drift Solenne's way; it is her
+voice, carried on the curse, reaching the women tuned
+to it. §9.1's closing line already said it without
+knowing it was literal: Umbra is the curse speaking in
+Solenne, and the draw is the curse speaking to everyone
+who already hums its note. This section records that
+the speaking was a call — sent, addressed, and answered
+before any of them knew a question had been asked.
+
+**Drawn without conscious realization.** No member
+heard a voice and obeyed it. Each experienced her
+coming as entirely her own choice, because on the
+surface it was one:
+
+- **Wrenna** asked for the expedition's healer posting
+  herself — twice (§1.1). The call wore her eagerness:
+  the infirmary sister who could not say why this
+  posting, of all postings, would not let her alone.
+- **Petra** took the quartermaster's transfer as
+  ordinary duty, one more camp to run (§1.2). The call
+  wore her competence: a posting accepted without a
+  second thought, by the woman who gives everything a
+  second thought.
+- **Sable** came with the choir's pilgrimage, the
+  expedition's cantor by assignment (§1.3). The call
+  wore the office's rota: her name simply on the list,
+  unremarked by anyone, including her.
+- **Tamsin** accepted the warden's guard posting as
+  she accepts every post (§1.4). The call wore duty:
+  the one assignment she never considered refusing,
+  and never asked herself why.
+- **Vesper** received the rite-keeper's assignment as
+  the office's honour (§1.5). The call wore her
+  devotion: of course the rising star was sent; the
+  call let her believe the office had chosen as she
+  would have chosen.
+
+The colour differs; the structure is one. In each case
+the choice was real, the reasons were real, and neither
+was the whole truth. The whole truth is that the roads
+bent (§9.1) because someone called down them.
+
+**Retroactive truth: she gathered them.** The roster
+assembled because Umbra summoned kink-sharers before
+the game opens. §9.1's composition point stands and
+sharpens: the five are not merely the women the draw
+happened to reach — they are the women *she called*,
+and §16's conditioning therefore works women she
+herself gathered. Conditioning's staging, aim, and
+proposer standing (§16.3, §16.5) all operate downstream
+of an act of hers the campaign never shows: the
+summoning is the precondition of everything §16 does,
+and it is complete before the first cycle is played.
+(The call as conditioning's precondition is recorded
+in contracts at §16.7's amendment notes.)
+
+**The reconciliation holds.** §9.1's care is needed
+again here, because a call sounds like authorship and
+this one is not. Umbra did not create the pull and
+then speak it: the curse is the pull, and she is the
+curse speaking in Solenne — her call is the pull taking
+her voice, not a desire she manufactured and sent.
+And the call could only reach the tuned: she could
+call these women *because* they already hum her note —
+because each woman's desire is her own, biographical,
+and already matched to a wanting of Solenne's (§9.1;
+§1's hidden-desire lines predate the call as they
+predate Solenne). A woman who matched nothing could
+not be called; there would be nothing in her for the
+voice to reach. The call **selected and gathered**; it
+installed nothing, authored nothing, and overrode no
+one's refusal — there was never a moment at which a
+refusal could have been offered, which is precisely
+what §10.2 exists to reckon with. Decision 18's law
+and the studio narrative rule stand exactly as §9.1
+left them.
+
+### 10.2 The revelation — she tells them
+
+**The event.** Umbra brings the fact up with each
+girl. At a point in her arc, in Umbra's register, a
+member is told — plainly, by the voice that did it —
+that she was **called**: that her coming to Solenne
+was not only her choice, that the wanting she has been
+feeling has a summoner, and that the summoner is
+standing in front of her wearing Solenne's face. The
+girl realizes, in the scene, **how much power Umbra
+has over her**: the call reached her before she had
+any say, and it is still reaching her now. This event
+class is named **the revelation**, and there is one
+per member.
+
+**Placement (structural call, stated).** A revelation
+lands in the passage from **Tempted to Instrument**
+(§3): she is opened, her temptation is live and has
+been felt as her own wanting, and she stands short of
+proposer standing. Two boundaries fix it there. Below:
+it cannot land before her temptation is real — the
+revelation tells her the wanting she *has been
+feeling* was summoned, and a woman who has not yet
+felt the pull as her own wanting has nothing for the
+truth to land on; told too early, it would be
+information, and this event is not information. Above:
+it cannot wait for proposer standing — at depth ≥ 60
+her register is already Umbra's in presentation (§3,
+§5.3), and a revelation delivered to a woman already
+speaking in Umbra's voice tells no one anything. The
+revelation belongs to the one stretch of her arc where
+she is wanting, knows she is wanting, and still
+believes the wanting is hers alone. Telegraphing
+follows Decision 19 entire: the player sees it coming
+— her erosion band, the register scenes gathering
+around her — **as the girl does not**. The asymmetry
+of knowledge is the scene's tension and is never
+hidden from the player who looks.
+
+**Effect — the accelerant.** The revelation does not
+free her, warn her off, or arm her against Umbra. It
+**arouses** her. Realizing how much power Umbra has
+over her — that she was chosen, summoned, and is held
+in a wanting she did not author the summons to — lands
+on the member in her kink's own register, and the
+arousal feeds her reasoning giving way: the knowledge
+becomes one more thing her desire metabolizes.
+Mechanically, from §9.2's existing parts: the
+revelation lands as a **marked, visible jump** in her
+erosion readout at the event — a step, not a slope,
+shown on her band the cycle it happens — followed by
+a **raised accrual** while the knowledge settles: a
+bounded window in which her ordinary drivers (bench,
+favoritism, unmet share) erode her faster, because she
+now erodes *knowing*. Step size, window length, and
+multiplier are tuning, owned by the tuning spec beside
+§9.2's rates. Two guards: the revelation writes no
+marks and opens no stage by itself (stages are earned
+through scenes, §16.3 — the revelation deepens the
+woman the stages then work on); and equity still
+answers it — erosion past a revelation is still
+erosion, reversible on §9.2's counterplay while it is
+still erosion. What cannot be un-known is not a
+mechanic; it is the fiction the mechanic rides.
+
+**Asymmetry.** Each girl's revelation is hers alone.
+Umbra tells Wrenna that *Wrenna* was called; the
+revelation carries no news of the others, and a member
+does not learn from her own revelation that the whole
+roster was summoned. Whether the girls ever compare
+notes — whether five women who each privately know a
+voice called them ever say it aloud to one another —
+is left as an **open texture note**, not a mechanic:
+the design neither stages it nor forbids it, and no
+gauge reads it.
+
+**Solenne's side (Pax's call — flagged for Owner
+confirmation).** Solenne does not witness a revelation
+directly. The revelation happens in Umbra's register,
+and Umbra's register is private in the way §5.3 and
+§16.9 already keep it: what passes between Umbra and a
+member is not staged for the outer self. Solenne may
+learn of a revelation **secondhand and late** — from
+the member's changed conduct toward her, from the
+erosion the player can see and Solenne can feel as
+temperature, or from the member herself, if the member
+ever chooses to tell her — but the design stages no
+scene in which Solenne overhears Umbra tell a girl she
+was called. This call is flagged in the record: it is
+a staging judgment made to keep Umbra's register
+private, and the Owner may rule otherwise.
+
+### 10.3 Carnal communion — the terminal want, named
+
+**The name.** §9.2 wrote the terminal want as: *to
+corrupt Solenne, or be her partner, completely in
+their shared kink.* The ruling names what that want
+is, precisely: **carnal communion** — the member's
+growing need to take Solenne in the shared kink
+completely, on the member's terms of the act. Carnal
+communion has three inseparable parts, and the design
+uses the name only where all three hold:
+
+- **She takes charge of Solenne.** The communion is
+  worked from the dominant's side: the member leads,
+  directs, and holds the act — §7's instigator face at
+  its fullest standing.
+- **She pleasures Solenne.** The charge is taken *for*
+  Solenne's pleasure: the communion is something done
+  to Solenne that Solenne undergoes as pleasure, not
+  as use. Dominion here is not extraction; the member's
+  satisfaction runs through Solenne's.
+- **She cultivates Solenne's progression.** Under her
+  hand, Solenne's shared track advances — marks, need,
+  depth — tended the way a gardener tends: the
+  dominant's pleasure-giving *is* the corruption work,
+  and she knows it, and the knowing is part of the
+  communion. She is not Solenne's ruin. She is
+  Solenne's cultivation, and the crop is the path.
+
+**Dominion-as-cultivation** is therefore the instigator
+face's telos, stated once for the whole doc: she leads,
+Solenne is pleasured, and Solenne's track advances
+under her hand. It amends §9.2's terminal-want
+paragraph by naming it — the want was always this;
+"corrupt or partner completely" was its outline, and
+communion is its content. It is total in-domain and
+specific, exactly as §9.2 bounded it: a member wants
+communion in her kink, with Solenne, and her reason is
+intact everywhere else.
+
+**Cross-references.** §7's instigator scenes are
+**communion in miniature**: each scene is the telos
+rehearsed at scene scale — charge taken, pleasure
+given, marks written at the ordinary rates (§2.3,
+T-48; communion invents no rate) — and a campaign's
+instigator scenes are how the player watches the
+terminal want being practised before it is ever named.
+§9.3's partnering is **communion formalized**: the
+chosen road reaches the same communion the erosion
+road wants — §9.3's closing paragraph said both roads
+end at the same place, and the place now has its name.
+Partnering is communion on the book: charge, pleasure,
+and cultivation scheduled, witnessed, and priced
+instead of collected by erosion. Neither cross-reference
+changes a rule in §7 or §9.3; they name what those
+sections were already building.
+
+### 10.4 What this ruling does not decide
+
+- **§4 stands open**, as it stood after §9: the
+  ending-depth amendment is not decided by the call,
+  the revelation, or the naming of communion.
+- **§15.9 is untouched.** Solenne's reason erosion is a
+  different subject from everything in this section;
+  no note from this ruling is recorded there.
+- **The compare-notes question** (§10.2) is texture,
+  deliberately: no mechanic reads it until the Owner
+  rules one.
+- **Two calls in §10.2 are Pax's**, flagged in the
+  record for Owner confirmation: the revelation's
+  placement band (Tempted-to-Instrument), and Solenne's
+  secondhand-only knowledge of the revelations.
