@@ -209,3 +209,31 @@
   resolved; the one open thread is Decision 6's final Slint
   pin, conditional on the Torogao Mobile feasibility
   verdict.
+- EMBODIMENT IN PRACTICE — THE HUCOW ROUTE (2026-11-26
+  22:32 PT): Owner-commissioned mechanic, written as
+  docs/design-contracts.md §14. Progression on the hucow
+  route — a Body-chapter corruption track (§13.2) — crosses
+  an embodiment threshold (§13.3's paired boon+cost law) that
+  unlocks self-milking as an embodiment effect, not a shop
+  skill or a purchase. The boon: self-milking is an action,
+  in and out of battle, producing milk she gives to party
+  members to heal them; skill investment, a Lust spend under
+  §13.1, raises two axes — heal amount per serving and party
+  members served per milking. The cost: each milking feeds a
+  need pressure on the same track; overuse can fire a
+  forced-need state in battle that consumes her turn in
+  fixated self-milking — the §13.3 trance precedent, a turn
+  lost to the body under D-1180's becoming-not-damage law,
+  not a punishment debuff. During the state the player can
+  milk her via a rhythm-press sequence: on-rhythm presses
+  advance completion and shorten the state (a clean rhythm
+  can end it within the turn's resolution); misses cost only
+  progress. The state resolves only by the milking
+  completing — no resist or purify shortcut. Open tuning,
+  labelled undecided in §14.5: need-pressure curve and
+  threshold, probabilistic vs deterministic-at-cap trigger,
+  heal numbers, rhythm window, out-of-battle need pressure,
+  whether purification rites vent need, and whether
+  investment changes need per milking. The milk economy
+  touches the Table chapter's domain without changing its
+  rules.

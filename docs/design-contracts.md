@@ -661,3 +661,117 @@ the double duty is the design:
   denomination of its costs: envelopes, above-envelope differences,
   and strikes are paid in Lust, or in Faith while the vow holds.
   Subsumption still graduates free; striking still costs 2×.
+---
+
+## 14. Amendment 2026-11-26 22:32 PT — embodiment in practice: the hucow route
+
+**Commission.** Owner, 2026-11-26 22:32 PT: "as she does things
+that progress the hucow route she eventually develops the ability
+to milk herself, which she can do and give to her party to heal
+them; if she invests in the skill she can heal for more and heal
+more party members; but if she does it too much she ends up
+triggering a forced need to milk herself in battle that skips her
+turn as she's fixated on milking herself, which the player can
+speed up by milking her to a rhythm of presses."
+
+This section is §13.3's paired-threshold law worked through one
+full route: the hucow route, a Body-chapter track (§3's chapter
+order, fixed at §12 Decision 5). It adds no new systems — every
+moving part below is an existing law of this doc applied to one
+body.
+
+### 14.1 Track and unlock — an embodiment, not a purchase
+
+Progression on the hucow route is marks in a Body-chapter
+corruption track under §13.2, written by what each act was, like
+every other track. At a threshold on that track, §13.3's law
+fires: what she has done becomes something her body *is*. The
+threshold's boon is **self-milking** — she develops the ability
+to milk herself.
+
+The unlock is an embodiment effect of the track. It is not a
+shop skill and not a Lust purchase; what Lust buys is investment
+in the ability once it exists (§14.2). The threshold's cost is
+the need (§14.3). Both halves land together, as §13.3 requires:
+no threshold is pure upside, and none is pure punishment.
+
+### 14.2 The boon — milk that heals
+
+Self-milking is an action, usable in and out of battle under this
+doc's existing action rules. It produces milk, which she gives
+to party members to heal them: the body's change becomes the
+party's resource.
+
+**Skill investment** is a Lust spend under §13.1's existing
+spend list (skills and upgrades). Investment raises two axes,
+and only these two:
+
+- **Heal amount** per serving.
+- **Party members served** per milking.
+
+Investment deepens the boon. It does not remove or exempt the
+cost — the need (§14.3) is the threshold's other half, and no
+spend buys her out of her own body.
+
+### 14.3 The cost — need, and the forced-need state
+
+Each milking feeds a **need pressure** tied to the same hucow
+track. Milking answers the moment and feeds the pressure: the
+more she milks, the more the body comes to expect milking.
+Overuse builds the pressure until, in battle, it can fire as a
+**forced-need state**: her turn is consumed by fixated
+self-milking, and the turn is gone.
+
+The framing is §13.3's trance precedent and §13.6's law, not a
+punishment debuff: this is a turn lost to the body (D-1180 —
+becoming, not damage; §13.6). She is not penalized for milking.
+She *wants* to milk, and in the forced-need state the wanting
+takes the turn. That is the problem, and it is also the point.
+
+The state always resolves the same way: **the milking
+completes.** There is no resist roll and no purify shortcut out
+of a live forced-need state. Purification rites (§13.4) burn
+marks with Faith; whether they also vent accumulated need
+pressure between battles is an open tuning question (§14.5),
+deliberately not decided here.
+
+### 14.4 Player agency — milking her to a rhythm
+
+A forced-need turn is not a dead turn for the player. During it,
+the player can milk her themselves via a **rhythm-press
+sequence**. Presses landed on the rhythm advance the milking's
+completion and shorten the state; a clean rhythm can end it
+within the turn's own resolution. Missed presses do not punish
+beyond the lost progress — no damage, no escalation, no extra
+turns taken: the milking simply takes as long as it takes, and
+it ends, as §14.3 states, by completing.
+
+### 14.5 Open tuning — undecided, labelled as such
+
+The following are tuning, not law. None is decided by this
+section; each is fixed when content is authored, under the same
+registry discipline as §4:
+
+- The need-pressure curve: how much each milking feeds, whether
+  and how fast pressure decays, and the level at which forced
+  need can fire.
+- Trigger shape: probabilistic once pressure is high, or
+  deterministic at a pressure cap.
+- Heal numbers: base heal per serving, and the per-investment
+  steps on both of §14.2's axes.
+- Rhythm window: press timing tolerance, and presses to
+  complete.
+- Whether need pressure also builds or presses outside battle,
+  or is battle-only.
+- Whether purification rites (§13.4) vent need pressure between
+  battles, and at what exchange.
+- Whether skill investment changes the need fed per milking.
+
+**Cross-references.** The economy is §13's throughout: Lust
+spends (§13.1), track marks (§13.2), paired embodiment
+thresholds and the trance example (§13.3), purification
+(§13.4), and the becoming-not-damage law (§13.6). The route is
+a Body-chapter track; the milk economy also touches the Table
+chapter's domain — food, service, giving at the table — without
+changing any Table rule: Table content may read this section,
+and this section does not amend Table.
