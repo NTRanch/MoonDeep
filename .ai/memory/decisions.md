@@ -394,3 +394,25 @@
   of conditioning to the player is an Owner decision
   pending, deliberately unruled here. Written as
   docs/design-contracts.md §16.
+- CONDITIONING VISIBILITY — TELEGRAPHED IN UMBRA'S
+  REGISTER (2026-11-26 22:48 PT): Decision 19.
+  Conditioning progress is visible to the player,
+  rendered in the black/teal minimal register — Umbra's
+  UI grammar creeping into the conditioned member's
+  portrait/UI treatment, deepening with stage — while
+  Solenne's parchment register stays innocent of it.
+  Rationale: the legibility law (Decision 13 — pressure
+  visible, caps deterministic) applies to conditioning;
+  hidden conditioning would make the §16.2 equity defence
+  unplayable and read as the game cheating. Resolves the
+  §16.8 open item in place. §16.9.
+- CONDITIONING DECAY — SUSTAINED EQUITY IS THE CURE
+  (2026-11-26 22:49 PT): Decision 20. Sustained
+  equitable attention to a conditioned member decays
+  their conditioning stages; the same fairness that
+  prevents the §16.2 opening also closes it. Two
+  explicit negatives: purification does NOT decondition
+  (rites act on Solenne's ledger of marks, not on
+  another person's desire — §14.6 logic), and
+  conditioning is NOT permanent. Decay rates are numeric
+  tuning (§16.8). §16.10.

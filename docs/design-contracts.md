@@ -1350,6 +1350,12 @@ easily misread:
 
 ### 16.8 Open tuning — undecided, labelled as such
 
+Its design-shape questions were resolved by Decisions 19
+and 20 (§16.9, §16.10); the struck item below points
+there. What remains open here is numeric only — values
+fixed when content is authored, under the same registry
+discipline as §4:
+
 - The imbalance measure: the cycle window, the
   expected-share definition, and the starvation threshold
   that opens a member.
@@ -1360,11 +1366,14 @@ easily misread:
 - Cascade rates: susceptibility change per conditioned
   member, and the pressure-gain increase per conditioned
   member (§16.6).
-- **Visibility — Owner decision pending.** Whether and
+- Decay rates: the sustained-equity window and the
+  per-cycle stage decay under §16.10 — the shape is
+  ruled there; the numbers are tuning.
+- ~~**Visibility — Owner decision pending.** Whether and
   how the player can see conditioning — a member's
-  state, Umbra's progress on them — is an Owner decision
-  being taken separately. This section rules nothing
-  about it.
+  state, Umbra's progress on them.~~ **RESOLVED
+  2026-11-26 22:48 PT — not tuning: conditioning is
+  telegraphed in Umbra's register (Decision 19; §16.9).**
 
 **Cross-references.** Attention and the boons: §14.2,
 §15.2, §15.3. Marks and track composition: §13.2.
@@ -1374,3 +1383,58 @@ moment: §12.3. The vow split and Temptation: §12.4,
 outside the ledger: §13.6, §6; fixation never consents:
 §15.1. Decision 2 (Solenne-only subjects) stands,
 reaffirmed at §16.3 and §16.5.
+
+### 16.9 Resolution 2026-11-26 22:48 PT — conditioning is telegraphed in Umbra's register
+
+**RESOLVED 2026-11-26 22:48 PT (Owner ruling).** Decision
+19. The question carried as open in §16.8 is decided:
+**conditioning is visible to the player — telegraphed.**
+
+It is rendered in **Umbra's register**: the black/teal
+minimal grammar of the art bible creeping into the
+conditioned member's presentation — portrait treatment,
+UI framing — deepening as the conditioning deepens.
+Solenne's parchment register stays innocent of it: her
+own paperwork never records what Umbra is doing. The
+player reads the corruption in Umbra's hand, on the
+people it is happening to.
+
+The rationale, recorded with the ruling: this doc's
+legibility law. Decision 13 made need pressure visible
+and its cap deterministic; conditioning is the same kind
+of state and gets the same treatment. Hidden conditioning
+would make the §16.2 defence unplayable — equity cannot
+answer a cost the player cannot see — and the moment it
+surfaced inside a scene it would read as the game
+cheating. The drama is watching her work and deciding
+what it is worth, never being ambushed by her.
+
+### 16.10 Resolution 2026-11-26 22:49 PT — sustained equity decays conditioning
+
+**RESOLVED 2026-11-26 22:49 PT (Owner ruling).** Decision
+20. **Fairness is the cure:** sustained equitable
+attention to a conditioned member **decays** their
+conditioning — stages fall away while the member is fed
+their share, and depth-dependent standing (§16.5) recedes
+with them. What she exploited was a real wanting; answered
+by Solenne, it stops being Umbra's door.
+
+The coherence is the point: the same fairness that
+prevents the opening (§16.2) also closes it. Equity is
+both the defence and the remedy — one rule, read in both
+directions.
+
+Two negatives, explicit:
+
+- **Purification does not decondition.** Rites (§13.4)
+  act on Solenne's ledger — they burn *her* marks. A
+  member's desire is not an entry in her ledger and
+  cannot be burned off it; §14.6's logic governs (the
+  rite reaches her marks, never another person's
+  wanting). Faith is not a solvent for other people.
+- **Conditioning is not permanent.** No stage is a life
+  sentence and no depth is a point of no return; neglect
+  opened it, and sustained equity closes it.
+
+The decay's rates — the window that counts as sustained,
+the stages shed per cycle — are numeric tuning (§16.8).
