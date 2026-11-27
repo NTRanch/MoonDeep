@@ -11,6 +11,18 @@ games where enemies can trigger kinks in the heroine").
 design-conditioning-tracks.md; where it needs more than those docs
 rule, it says **PROPOSAL** and cites the decision it would touch.
 
+**Amendment 2026-11-27 03:46 PT (Owner ruling).** The Owner
+ruled: "enemy actions can and do trigger such an overwhelming,
+addicting overpowering solenne abandons reason more as she
+becomes more susceptible, revealing her increasingly progressing
+kink(s) corruption." This amends this doc's Solenne-side refusal
+line (§4, struck there with its replacement) and the gain-only
+framing of susceptibility (§1, §2.2, §2.3, §5): for **Solenne
+only**, susceptibility is now two coupled, visible quantities —
+pressure **gain** and **reason erosion** (contracts §15.9).
+Party members are untouched by this amendment; the party-side
+question in design-party.md §4 remains separately open.
+
 **Reference census.** A studied copy of **Hachina** (HACHINA
 ver.1.12 / 32-bit v1.9, Unity) sits in the estate RE library on
 primo (`~/.local/share/ntranch/remakes/originals/Hachina/`). It was
@@ -62,8 +74,17 @@ runs on machinery already ruled in design-contracts.md:
   or winning untranced, is the player's first counterplay.
 - **Need pressure from enemy sources** (contracts §12.4, §15.6
   Decisions 13–17): enemy and world triggers feed a track's need
-  pressure. Susceptibility is a property of pressure **gain**,
-  never of fire chance (Decision 13); the feed is proportional to
+  pressure. ~~Susceptibility is a property of pressure **gain**,
+  never of fire chance (Decision 13);~~ **Amendment 2026-11-27
+  03:46 PT:** for Solenne, susceptibility is two coupled, visible
+  quantities — pressure **gain** (Decision 13's shape, unchanged)
+  and **reason erosion** (contracts §15.9). As her marks and
+  conditioning tiers accumulate, matching enemy triggers gain
+  compulsion strength: pressure only at low susceptibility, and
+  past named tier thresholds, **overwhelm** — she acts on the
+  triggered kink despite herself. There is still no fire-chance
+  roll: overwhelm is a deterministic threshold state, telegraphed
+  like pressure itself. The feed is proportional to
   the output actually produced (Decision 15); pressure stocks
   never transfer between tracks — cross-talk is gain only, and
   rises while any fixation is live (Decision 16).
@@ -80,9 +101,16 @@ runs on machinery already ruled in design-contracts.md:
   vow prices that route, it does not close it (§15.8).
 - **Fixation never consents** (§15.1, §16.7): a fixation state
   consumes her turn or her scene agency; it signs nothing and
-  grants nothing. An enemy who exploits a live fixation acts
+  grants nothing. ~~An enemy who exploits a live fixation acts
   under the ordinary battle rules, not under anything the state
-  gives him (§15.3, §15.8).
+  gives him (§15.3, §15.8).~~ **Amendment 2026-11-27 03:46 PT:**
+  an enemy trigger at deep reason erosion can also create an
+  **overwhelm** state, distinct from fixation (contracts §15.9):
+  she acts on the triggered kink despite herself, and the act
+  feeds need back (the craving loop, §15.9). Overwhelm still
+  signs nothing and grants no agreement — it compels the kink
+  act, never consent to a clause, a scene's terms, or anyone's
+  claim on her.
 - **Paired thresholds** (§13.3): embodiment raises her battle
   trigger susceptibility — certain hits and field effects can
   trigger her mid-battle, costing a turn to trance. Enemies are
@@ -151,9 +179,16 @@ a Class B enemy performs her path's act — on herself, on an
 ally, on the field — and the performance feeds Solenne's
 pressure on that track at gain scaled by Solenne's own marks
 there (Decision 13: the deeper she already is, the faster it
-builds). They bait fixation rather than forcing it: the design
+builds). ~~They bait fixation rather than forcing it: the design
 intent is a fight the player can lose to a *want*, visibly
-building (Decision 13's telegraph), never to a hidden roll.
+building (Decision 13's telegraph), never to a hidden roll.~~
+**Amendment 2026-11-27 03:46 PT:** at low susceptibility they
+bait, exactly as struck above; past the reason-erosion
+thresholds (contracts §15.9) a demonstration can **overwhelm** —
+the want stops asking. The fight is still lost to a *want*,
+visibly building, never to a hidden roll: erosion is read from
+her ledger in the open, and the threshold crossing is
+telegraphed before it fires.
 
 ### 2.3 Class C — monsters: the hypnotic and the inhuman
 
@@ -188,10 +223,18 @@ a Faith spend, or a rest — the rebuild's price is tuning).
 Hachina seal grammar; contracts canon has susceptibility-as-gain
 (Decision 13) but no discrete guard resource. The crack stages
 are a presentation of gain multiplication, and this doc proposes
-them as such — no new currency, no resist roll.)** No monster
+them as such — no new currency, no resist roll.)** ~~No monster
 manufactures agreement: a monster at full effect has a girl at
 pressure cap in a trance, and what happens next is still battle,
-under battle rules (§1 above).
+under battle rules (§1 above).~~ **Amendment 2026-11-27 03:46
+PT:** a monster at full effect on a girl whose reason erosion
+has crossed the threshold does not stop at a trance at pressure
+cap: its channel **overwhelms** her into the triggered kink's
+act (contracts §15.9), inside the battle, under the overwhelm
+state's rules. What it never manufactures is *agreement*: no
+signing, no clause, no consent — the act is her own hidden
+desire outvoting her reason, which is the ruling's reading
+(§15.9, flagged there as Pax's reconciliation).
 
 ---
 
@@ -302,7 +345,14 @@ channel)** — it issues orders in a voice assembled from people
 Solenne has obeyed, and each obeyed-or-resisted order feeds
 Slave pressure at gain multiplied by her current guard-crack
 (§2.3's proposal). It cannot grapple; it can only be obeyed or
-endured. *Marks:* Slave imprint, flavoured to the road — the
+endured. *Overwhelm:* at deep Slave reason erosion, a
+collected-voice order past the threshold compels an immediate
+obedience response — kneel, halt, take the bit — even in
+battle: her reason hears the order and her wanting answers
+first. This is overwhelm, not the waiting: the Slave fixation
+itself still fires at the table (Decision 17, with the
+amendment note at contracts §15.6). Each compelled obedience
+feeds Slave need back — the voice becomes a craving. *Marks:* Slave imprint, flavoured to the road — the
 craving arrives at crossroads and milestones. *Fixation bait:*
 it baits the *table*, not the fight: it follows at a distance,
 ringing, loading pressure across an expedition so the waiting
@@ -320,7 +370,13 @@ worked to a pendulum, eyes the portrait lights like lamps.
 Hachina beam in MoonDeep dress: sustained gaze attacks that
 raise Lust, feed Brainwashed pressure, and crack her guard in
 visible stages (§2.3 proposal); at full crack his hypno gain
-multiplies until she spends the rebuild. *Marks:* the strongest
+multiplies until she spends the rebuild. *Overwhelm:* when the
+guard stands fully cracked and her Brainwashed reason erosion
+has crossed the embodiment threshold, the pendulum stops
+feeding pressure and starts spending her: she is overwhelmed
+into the offering — fixated self-use, and at deep tiers begging
+— despite herself, and completing it feeds Brainwashed need
+back, so the next pendulum swing starts closer to the edge. *Marks:* the strongest
 Brainwashed imprint in the early game — his harvested variant
 installs *his* trigger word until cleansed (tracks doc §4.6:
 bound triggers are track-shaped). *Fixation bait:* he baits
@@ -342,7 +398,13 @@ pressure to the whole party's side of the field but land on
 Solenne at gain scaled by her Brainwashed marks; her sustained
 note is a hold-and-release duel with §15.3's resolution grammar:
 while she holds a note, Solenne's pressure climbs; the player
-breaks it on the release marker or pays the climb. *Marks:*
+breaks it on the release marker or pays the climb. *Overwhelm:*
+at deep Brainwashed marks, a release marker missed while her
+reason erosion stands past the threshold does not free her —
+she completes the song's answer instead: the offering, held to
+the note's end, her deciding drowned in the held tone. The
+completion feeds the craving; hymns become a trigger she
+carries. *Marks:*
 Brainwashed imprint flavoured to music — the craving arrives
 with hymns. *Fixation bait:* demonstration — she empties
 herself on a held note mid-fight, blissfully, and the room
@@ -357,8 +419,12 @@ beam)** — its gaze is a field, not a ray: facing it feeds
 Brainwashed pressure every turn; its focused stare is the beam
 form, cracking guard. Its defining property is in §5: **its
 hypno gain scales with Solenne's existing Brainwashed marks
-and conditioning tier** — corruption makes her more susceptible,
-as gain, never as chance (Decision 13). *Marks:* Brainwashed
+and conditioning tier** — corruption makes her more susceptible:
+~~as gain, never as chance (Decision 13)~~ **amended 2026-11-27
+03:46 PT** — gain first, and past the Brainwashed tier
+thresholds, reason erosion, until the gaze can **overwhelm**
+her into the offering (contracts §15.9). Still never as
+chance: the crossing is read off her ledger, deterministically. *Marks:* Brainwashed
 imprint flavoured to dust and lamplight. *Fixation bait:* the
 offering, again — it wants her at cap, facing it, and its whole
 kit is a patience engine for exactly that configuration.
@@ -480,7 +546,13 @@ pressure (the cloud is also a lullaby), each fed at gain
 scaled by her marks on that track, cross-talk by gain only
 (Decision 16 — the stocks never mix; the *air* argues two
 cases at once). Its bind is the Hachina form: spore-cords that
-hold a girl in the cloud while the cloud works. *Marks:*
+hold a girl in the cloud while the cloud works. *Overwhelm:*
+the two-track weather erodes reason on Breeding and
+Brainwashed separately (the stocks never mix, Decision 16 —
+and neither does the erosion): whichever track's erosion
+crosses its threshold first overwhelms her into that track's
+act — the presenting, or the offering — while the cloud holds
+her, and the act feeds that track's need back. *Marks:*
 imprints on both tracks, flavoured to the deep places.
 *Fixation bait:* it baits whichever cap comes first — the
 offering or the presenting — and holds her in the weather
@@ -546,7 +618,7 @@ bestiary's limits:
   R1's nearness discipline) are priced against the fact that
   a player can *choose* the holding before the enemy chooses
   its ground.
-- **The refusal line — stated once, for the whole bestiary.**
+- ~~**The refusal line — stated once, for the whole bestiary.**
   Enemy effects in this design raise Lust, feed pressure,
   crack guard, write imprints, and bait fixations. They shape
   pressure and opportunity. They do **not** override refusal,
@@ -567,7 +639,29 @@ bestiary's limits:
   stated here so the two are not confused: *no enemy effect
   compels an act* is this doc's line, and it stands unless the
   Owner rules otherwise in that other conversation; nothing in
-  the roster above depends on the answer.
+  the roster above depends on the answer.~~ **STRUCK 2026-11-27
+  03:46 PT by Owner ruling** ("enemy actions can and do trigger
+  such an overwhelming, addicting overpowering solenne abandons
+  reason more as she becomes more susceptible, revealing her
+  increasingly progressing kink(s) corruption"; daily log
+  ~/memory/2026-11-27.md, 03:46 PT entry). **The line as amended
+  — for Solenne only:** enemy effects raise Lust, feed
+  pressure, crack guard, write imprints, and bait fixations;
+  and as her marks and conditioning tiers accumulate, they
+  also **erode her reason** (contracts §15.9). Past the named
+  tier thresholds an enemy effect **can compel the triggered
+  kink's act**: she is overwhelmed and acts despite herself,
+  and being overwhelmed is **addicting** — the act feeds need
+  back, so each overwhelm makes the next easier. The Hachina
+  census's *irresistible* variant is now adopted in full for
+  her: irresistible gain at low susceptibility, irresistible
+  *compulsion* at deep erosion. What still does not move:
+  overwhelm signs nothing, agrees to nothing, and grants no
+  one a claim — consent architecture for clauses and terms
+  stays outside the ledger (§13.6, §6), and **party members
+  are outside this amendment entirely**: §16.7's law for them
+  stands unamended, and the party doc's §4 question remains
+  open on its own terms.
 
 ---
 
@@ -586,9 +680,37 @@ along it in kind, not just in numbers:
 | **World** | Mixtures and hunters: Class B embodiments travel in pairs across tracks (gain cross-talk, Decision 16, becomes an enemy tactic — one fixation live makes every other kit faster); the Bridle Wraith (S3) works the roads between places; enemies begin to *prefer* her openly (§15.8's taunt, generalized as behaviour — **PROPOSAL** beyond Breeding). |
 | **Depth** | The hypnotic deep end: B3's line completes, mesmerist-class enemies carry bound triggers (§4.6) and spend them, and hypno kits arrive with the guard-crack at its most developed. What the Depth tiers did to her susceptibility (design-hypnosis.md §2: each tier raises her lust-gain multiplier from trance/hypno-class attacks, and widens what counts as an inducer) is cashed here — the chapter is priced for the girl who chose to go deep. |
 
+**Reason-erosion thresholds across the chapters (amendment
+2026-11-27 03:46 PT).** Structural bands, read per track from
+her marks and conditioning tier (contracts §15.9); the numeric
+cutoffs are tuning — the tuning spec owns gain (its T-14) and
+the erosion cutoffs join it as proposals when ratified; no
+second numeric system is authored here:
+
+- **Guarded** — below the track's embodiment threshold:
+  enemy effects move pressure only. No overwhelm.
+- **Cracked** — embodiment threshold crossed, or the guard
+  fully cracked: erosion is visible on the track's readout;
+  overwhelm only at pressure cap, under a matching trigger.
+- **Addicted** — deep tier (the tier-3 shape): overwhelm at
+  high pressure; each overwhelm feeds need back, shortening
+  the runway to the next.
+- **Overpowered** — the deepest tier (tier 4+, Blank where
+  the track names it), or a bound trigger spent: overwhelm
+  at moderate pressure; a spent trigger fires its track's
+  act directly.
+
+The chapters cash the ladder in order: Charter fights a
+Guarded girl; Battle teaches Cracked; Body's embodiments put
+her at Addicted on the tracks she has fed; World hunts the
+girl the ladder describes; Depth is priced for Overpowered.
+
 **The Moth-Eye line — the deepening monster.** One line,
-three forms, escalating by a single ruled principle:
-*susceptibility is gain* (Decision 13).
+three forms, escalating by ~~a single ruled principle:
+*susceptibility is gain* (Decision 13)~~ **two coupled ruled
+quantities (amendment 2026-11-27 03:46 PT): susceptibility is
+gain *and* reason erosion (Decision 13 as amended; contracts
+§15.9).**
 
 - **Lesser Moth-Eye** (Battle): gaze aura at base gain. A
   tutorial in facing: turn away, break the field, or pay
@@ -607,14 +729,22 @@ three forms, escalating by a single ruled principle:
   arriving as an enemy), and it carries one **bound trigger**
   if the campaign has leaked one (tracks doc §4.6) — the only
   enemy in the bestiary authored to spend a trigger, gated
-  behind the leak, never by default.
+  behind the leak, never by default. At Overpowered erosion
+  the spent trigger does not merely feed pressure: it
+  **overwhelms** her into the trigger's act, and the act
+  feeds Brainwashed need back — the Seal-Eater is the
+  craving loop with a face.
 
 The line's lesson is the game's thesis in one stat block: the
 monster does not get stronger down the chapters. *She gets
 more susceptible* — by her own ledger, at the gain rate she
 chose, visibly, with the counterplay (purify the marks down,
 cleanse the imprint, keep the guard rebuilt) priced in the
-open at every step.
+open at every step — **and, past the thresholds, her reason
+thins with it (amendment 2026-11-27 03:46 PT): the reveal the
+chapters are priced to show is a girl whose wanting
+increasingly outvotes her deciding, legibly, before it
+happens.**
 
 ---
 
