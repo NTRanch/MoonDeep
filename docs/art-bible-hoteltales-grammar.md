@@ -45,6 +45,15 @@ MoonDeep's own proportions — not chibi heads. The estate's
 chibi form is a separate canonical model line and is not
 borrowed as UI shorthand. §6.3 is recorded resolved.
 
+**Amendment 2026-11-26 22:39 PT — heroine rename.** The
+heroine's outer identity is renamed **Odette → Solenne** and
+her inner identity **Odile → Umbra** (Owner ruling; the full
+amendment and mapping are recorded at the head of
+docs/design-contracts.md). This bible's governing text — the
+two registers, the palette token sets, the identity lock —
+now reads Solenne and Umbra. Dated entries keep the names
+they were written with.
+
 ---
 
 ## 1. The observed grammar (evidence)
@@ -88,7 +97,7 @@ game is about two selves in one body, so the palette is split into
 two registers that share one world, and the scene's grade — which
 register it leans toward — is a readout of who is ascendant.
 
-| Element | Odette register (the outer self) | Odile register (the inner self) |
+| Element | Solenne register (the outer self) | Umbra register (the inner self) |
 |---|---|---|
 | Light | Warm amber, candlelight, daylight through shrine glass | Cool shadow, moonlight, teal-cyan glow sources |
 | Base palette | Cream, burgundy, candle gold | Black-plum, deep violet shadow, ink |
@@ -100,27 +109,27 @@ register it leans toward — is a readout of who is ascendant.
 Rules that keep the two registers one game:
 
 - **One rendering grammar, two lightings.** Both registers use the
-  identical airbrush/specular/eye grammar of §1.1–1.2. Odile is not
+  identical airbrush/specular/eye grammar of §1.1–1.2. Umbra is not
   a different art style; she is the same girl under the other light.
-  A same-scene Odette/Odile pair must read as one world in two
+  A same-scene Solenne/Umbra pair must read as one world in two
   registers — this is the bible's primary gate (§5).
 - **The grade is state, not decoration.** The mix between registers
-  in any scene is driven by game state — Depth tier, live Odile
+  in any scene is driven by game state — Depth tier, live Umbra
   clauses, subspace, the Succumb band — through the shell's grade
   parameter (docs/slint-android-architecture.md). Art supplies the
   two graded variants (or the layered elements the grade mixes);
   it never decides the mix.
 - **Teal-cyan glow is rationed.** Per §1.5, glow marks the uncanny:
-  Odile's eyes, Whisper Motes, moonwell water, trigger moments. If
+  Umbra's eyes, Whisper Motes, moonwell water, trigger moments. If
   everything glows, nothing does.
 
 ## 3. Element-by-element mapping
 
-**Characters (§1.1–1.3).** Odette and Odile are painted in the
+**Characters (§1.1–1.3).** Solenne and Umbra are painted in the
 reference's rendering grammar: airbrushed shading, glossy skin
 specular, large saturated eyes with heavy lash lines. Eyeshadow and
 blush washes are **state instruments**: blush depth tracks the Lust
-band; Odile's eyeshadow register deepens with Depth tier; the tracks
+band; Umbra's eyeshadow register deepens with Depth tier; the tracks
 doc's expression sets (glazed, heart-eyed, bliss states at the
 studio's ruled expression bar) are painted as overlay sets, not
 separate portraits. Costume follows the ornate rule — gold trim,
@@ -142,7 +151,7 @@ depth-of-field separation between planes. Backgrounds are painted
 as **plates with depth layers** (near / mid / far) so the shell can
 parallax them (Doc 3), and are painted at master resolution per the
 texture ladder. MoonDeep's places in this grammar: the moonwell
-grotto (the Odile register's home plate — black water, teal glow,
+grotto (the Umbra register's home plate — black water, teal glow,
 pendulum shadow), the shrine and church (warm stone, candle gold),
 the town street and inn, the dairy barn, the manor interior, the
 bathhouse, and the dungeon's stilling points.
@@ -157,7 +166,7 @@ and, while sworn, the Temptation needle's tremble rendered on the
 medallion's rim (the one gauge in the game that trembles — tracks
 doc §5). The dollhouse is the map, the schedule, and the craving
 board at once: a room where a craving can be satisfied pulses its
-marker in the Odile register.
+marker in the Umbra register.
 
 **Dialogue UI (§1.7).** The two registers map to the two selves:
 
@@ -167,11 +176,11 @@ marker in the Odile register.
   surface**: the ledger screen and negotiation scenes are parchment
   documents, clauses set as numbered articles with their § citations,
   the proposer's name in the nameplate position, a seal-space where
-  the signing mark lands. Odette's register owns paperwork.
+  the signing mark lands. Solenne's register owns paperwork.
 - **Minimal register (close-up scenes):** a translucent bottom bar,
   name and one or two lines, nothing else — reserved for close-up
   framing: trance and subspace scenes, clause-*signing* moments,
-  Succumb-band beats, mirror moments. Odile's register owns
+  Succumb-band beats, mirror moments. Umbra's register owns
   closeness. A signing scene plays in the minimal register over the
   close-up, and the signed clause then appears in the ledger in the
   parchment register — the game's two papers for its two selves.
@@ -199,7 +208,7 @@ or the record says why not.
    a shortcut: it cannot breathe, blink, sway, or change expression,
    and the shell's whole animation model is layer transforms.
 3. **Palette tokens.** Named tokens, shared by art and UI: the
-   Odette set (cream, burgundy, candle gold, warm amber), the Odile
+   Solenne set (cream, burgundy, candle gold, warm amber), the Umbra
    set (black-plum, deep violet, teal-cyan glow, silver), and shared
    neutrals (parchment, ink). Token hex values are tuning: proposed
    at first use, adjusted at the keeper gate, and recorded here when
@@ -213,7 +222,7 @@ or the record says why not.
    the parchment register's citation style everywhere they appear —
    ledger, battle log, negotiation — so the player learns to *see*
    a citation the way they see a nameplate.
-6. **Identity lock still governs.** Odette/Odile art passes the
+6. **Identity lock still governs.** Solenne/Umbra art passes the
    studio's identity discipline (silhouette, palette, face/body
    proportions locked against the canonical references) before
    detail work; this bible sets the *rendering grammar*, never a

@@ -36,6 +36,13 @@ Bevy demo's version line under `ai.ntranch.moondeep`; there is
 no version restart. §5.4 is recorded resolved, ahead of the
 release-time ruling it originally waited for.
 
+**Amendment 2026-11-26 22:39 PT — heroine rename.** The
+heroine's outer identity is renamed **Odette → Solenne** and
+her inner identity **Odile → Umbra** (Owner ruling; the full
+amendment and mapping are recorded at the head of
+docs/design-contracts.md). This doc's governing text — the
+scene grade's two registers — now reads Solenne and Umbra.
+
 ---
 
 ## 1. Architecture — one core, two shells
@@ -158,7 +165,7 @@ possible.
   is the shell's rendering of the response.
 - **Hold — trance deepening.** A sustained hold (≥ the tuning
   threshold) renders trance arriving: the scene grade (§2.4)
-  drifts toward the Odile register, breathing slows, motes gather
+  drifts toward the Umbra register, breathing slows, motes gather
   from Depth 3. Releasing early settles back. Whether a session
   *actually* begins is core's decision on the completed input;
   the hold is the player *asking*, rendered honestly.
@@ -175,13 +182,13 @@ possible.
 ### 2.4 The scene grade — duality as a render parameter
 
 Every scene carries a grade parameter `g ∈ [0, 1]`: 0 is the
-Odette register (warm/cream/gold), 1 is the Odile register
+Solenne register (warm/cream/gold), 1 is the Umbra register
 (black/teal-glow) per the art bible §2. Core state computes the
-*target* — from Depth tier, the live Odile-clause share of the
+*target* — from Depth tier, the live Umbra-clause share of the
 ledger, subspace, the Succumb band, time of day — and the shell
 interpolates `g` smoothly toward it (no frame cuts; the studio's
 standing rule that parameter travel is smooth). The player learns
-to *see* the negotiation: a room that cools and teals as Odile's
+to *see* the negotiation: a room that cools and teals as Umbra's
 terms accumulate is the contracts system rendered as light.
 
 ### 2.5 Authored beats and strips

@@ -296,3 +296,17 @@
   not yet paths — §15.4 makes the six-element pattern
   their admission test at authoring time. Tuning for
   §15 is listed once, globally, as open (§15.5).
+- HEROINE RENAME — ODETTE→SOLENNE, ODILE→UMBRA (2026-11-26
+  22:39 PT): Owner ruling — the heroine's outer identity is
+  renamed **Solenne**, her inner identity **Umbra**; the
+  O-pair with its shared D was too confusable to keep
+  straight. Governing text in docs/design-contracts.md,
+  docs/art-bible-hoteltales-grammar.md, and
+  docs/slint-android-architecture.md now uses the new names;
+  the rename amendment at the head of design-contracts.md
+  carries the mapping. Dated entries in this log and quoted
+  Owner words keep the names they were written with — the
+  NAMES entry (2026-10-26) above stands as the record of the
+  original naming. File paths, package ids, code identifiers
+  (including the `odile-first` clause slug), and artefact
+  names are not renamed.

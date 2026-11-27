@@ -1,9 +1,9 @@
-# Contracts — the Odette/Odile Mediation Ledger
+# Contracts — the Solenne/Umbra Mediation Ledger
 
 **Status:** Design addition commissioned by the Owner, 2026-11-26:
 contracts are adopted as MoonDeep's corruption mechanic, driving the
-interaction between the cursed inner identity (Odile) and the "pure"
-outer identity (Odette). Extends docs/design-hypnosis.md (Depth) and
+interaction between the cursed inner identity (Umbra) and the "pure"
+outer identity (Solenne). Extends docs/design-hypnosis.md (Depth) and
 docs/design-conditioning-tracks.md (tracks, craving, the Untouched
 Path) without contradicting either; where this doc and an earlier doc
 could be read two ways, the earlier doc's numbers stand and this doc's
@@ -79,6 +79,20 @@ order. §12.5 is recorded resolved. With this ruling §12 is
 fully resolved (Decisions 1–5); Decisions 6–12 of the
 2026-11-26 walk belong to the architecture and art-bible docs.
 
+**Amendment 2026-11-26 22:39 PT — heroine rename: Solenne
+and Umbra.** The Owner ruled the heroine's names changed: the
+outer identity **Odette → Solenne**, the inner identity
+**Odile → Umbra** — the O-pair with its shared D was too
+confusable to keep straight. Governing text in this doc, in
+docs/art-bible-hoteltales-grammar.md, and in
+docs/slint-android-architecture.md now uses Solenne and Umbra
+throughout. Dated ruling entries and quoted Owner words
+written before this amendment keep the old names — they are
+the record of what was said then; this block carries the
+mapping. Artefact names (the ardor candidate rounds, the
+Slint prototype) and the `odile-first` clause slug are
+identifiers, not prose, and are not renamed.
+
 ---
 
 ## 1. Purpose
@@ -96,13 +110,13 @@ readout:
   signed knowingly, each one inspectable, strikable, and priced. There
   is no corruption number anywhere in the game, and no system may
   derive one for display.
-- The ledger is the **mediation layer between Odette and Odile.** A
+- The ledger is the **mediation layer between Solenne and Umbra.** A
   clause is a term the two selves (or the world, through them) have
-  agreed: what Odile may initiate, what Odette has promised, what the
-  world may ask of either. Odile's share of agency is not a stat — it
+  agreed: what Umbra may initiate, what Solenne has promised, what the
+  world may ask of either. Umbra's share of agency is not a stat — it
   is *which clauses are live* (§5).
-- Signing is always **Odette's act** (the player confirms), even when
-  Odile proposes, initiates under her Depth-tier rights, or drafts.
+- Signing is always **Solenne's act** (the player confirms), even when
+  Umbra proposes, initiates under her Depth-tier rights, or drafts.
   Agency is negotiated, never silently taken — the hypnosis design's
   founding sentence, given a data structure.
 
@@ -117,8 +131,8 @@ them.
 
 | # | Pillar | Source | How contracts serve it | What would break it |
 |---|---|---|---|---|
-| P1 | Agency is negotiated, never silently taken | design-hypnosis.md §2 (Odile accrues; veto fork 3) | Every clause is proposed in the open, signed by Odette's confirmation, vetoable where Odile initiates; the ledger log is the audit trail | Any clause that signs itself, fires without a logged entry, or hides its trigger from the player |
-| P2 | Desire is the engine; conditioning surfaces a hidden desire or dissolves a block — never installs a foreign one | design-conditioning-tracks.md, studio narrative rule (head); D-1180 | Clauses are proposed by Odile (her wanting), by Odette (her choosing), or by the world through her existing tracks and imprints; every track clause names the track whose hidden-desire line it serves | A clause whose obligation belongs to no track, Depth bargain, or vow the design already names |
+| P1 | Agency is negotiated, never silently taken | design-hypnosis.md §2 (Umbra accrues; veto fork 3) | Every clause is proposed in the open, signed by Solenne's confirmation, vetoable where Umbra initiates; the ledger log is the audit trail | Any clause that signs itself, fires without a logged entry, or hides its trigger from the player |
+| P2 | Desire is the engine; conditioning surfaces a hidden desire or dissolves a block — never installs a foreign one | design-conditioning-tracks.md, studio narrative rule (head); D-1180 | Clauses are proposed by Umbra (her wanting), by Solenne (her choosing), or by the world through her existing tracks and imprints; every track clause names the track whose hidden-desire line it serves | A clause whose obligation belongs to no track, Depth bargain, or vow the design already names |
 | P3 | The bargain is legible: costs stated before the act, priced in the open | design-hypnosis.md §2 (induction points); §5 endings "priced in the open" | Value, trigger, and obligation are shown in full before signing; § citations make every live term citable in dialogue, battle logs, and the wheel | A hidden cost, a post-signing term change, or a § citation that does not resolve to the displayed clause |
 | P4 | Failure is content, never a game over | design-conditioning-tracks.md §5 (the morning after); design-hypnosis.md §2 (endings as structure) | A fizzled clause, a struck clause, a broken vow all land as ledger events with continuations, never as dead ends | Any contract state from which the campaign cannot proceed |
 | P5 | Determinism: same seed + same inputs = same campaign | roadmap.md §1.1 core laws | Clause evaluation happens at defined tick points over the run's seeded stream; the ledger is part of the save and replays exactly | Wall-clock timing, unlogged randomness, or shell-side clause state |
@@ -131,8 +145,8 @@ to runtime entries by the `contracts` module (§7). The record shape:
 ```
 { id            stable slug, estate-original (e.g. "odile-first")
   chapter       one of the fixed chapters below
-  proposer      Odile | Odette | World
-  subject       Odette (v1 scope is Odette only — Decision 2,
+  proposer      Umbra | Solenne | World
+  subject       Solenne (v1 scope is Solenne only — Decision 2,
                 reversed 2026-11-26 22:23 PT; §12.2)
   trigger       one trigger-class instance (§4) + parameters
   restriction?  at most one restriction (§4)
@@ -195,7 +209,7 @@ the clause's value by 0.5 (the grammar's restriction arithmetic, kept).
 | SET_CONDUCT | Carry a standing behavior duty (a flag with display text: an address form, an observance, a kept secret) | The behavior-rewriting class; duties are legible in dialogue and town presentation |
 | TRACK_GAIN | A named conditioning track gains points at a named rate class (self 4 / partner 7 / enemy 10 per interval, design-conditioning-tracks.md §2) | The only class that writes conditioning directly; the track's hidden-desire line is the clause's P2 warrant |
 | PRESENTATION | A presentation state changes through the queue machinery (§7): current / next / queued / enforcement-day | Appearance changes land on day boundaries, never mid-scene flips; states come from the track stage lists (≤3 stages per track, §3 of the tracks doc) |
-| DIALOGUE_ORDER | Dialogue option ordering / voice-share changes (Odile-first surfacing, option families leading) | The data form of the tracks doc §4.3 reordering: core decides the order, shells render it |
+| DIALOGUE_ORDER | Dialogue option ordering / voice-share changes (Umbra-first surfacing, option families leading) | The data form of the tracks doc §4.3 reordering: core decides the order, shells render it |
 | ABILITY | A combat verb or skill right is granted, denied, or modified (Yield empowered, a stance variant, a menu offered) | Denial-form obligations price at 0.4× the corresponding grant (the grammar's prohibition asymmetry, kept as shape) |
 | RESOURCE | Gold, items, or favors transfer between named parties | The **only** class that touches gold; also the negotiation top-up form (§5) |
 | META | Another clause is struck, suspended, or drafted | The renegotiation class; the vow (§6) is a constitutional META clause |
@@ -204,13 +218,13 @@ the clause's value by 0.5 (the grammar's restriction arithmetic, kept).
 
 **Proposers.** Every clause names its proposer:
 
-- **Odile** proposes from wanting: her pool grows with Depth tiers and
+- **Umbra** proposes from wanting: her pool grows with Depth tiers and
   track tiers (her proposals are gated by the tiers that give her the
   standing to ask). At Depth 4–5 she may also *initiate* a signing
-  moment — presented honestly as Odile's initiative, vetoable by the
+  moment — presented honestly as Umbra's initiative, vetoable by the
   player at a Lust cost (design-hypnosis.md fork 3, resolved there;
   contracts inherit it unchanged).
-- **Odette** proposes from choosing: vow-adjacent clauses, confessions,
+- **Solenne** proposes from choosing: vow-adjacent clauses, confessions,
   kept secrets — the clauses where the outer self uses the ledger as an
   instrument of her own discipline.
 - **The World** proposes through its surfaces: shrines and the moonwell
@@ -236,7 +250,7 @@ calling event, in tuning) denominated in Desire — the currency she
 earns by wanting honestly (sessions, craving satisfaction, Depth
 milestones) — or, while the vow holds, in Resolve (the tracks doc §5
 stacks). A proposal inside the envelope signs at face. A proposal above
-the envelope can still be signed if Odette pays the difference in
+the envelope can still be signed if Solenne pays the difference in
 Desire/Resolve — wanting more than the moment affords is allowed; it is
 simply *paid for in the open* (P3).
 
@@ -327,9 +341,9 @@ it holds:
 - If the vow breaks (the next-rest Resolve check, §5 of the tracks
   doc), the break is a ledger event: suspended clauses revive, and the
   morning-after state (Temptation 40, Resolve empty, dominant-craving
-  track +1 tier at enemy-imprint rate) is entered as Odile's break
+  track +1 tier at enemy-imprint rate) is entered as Umbra's break
   clause, signed by the break itself — the one clause in the game
-  Odette does not sign, and the ledger says so.
+  Solenne does not sign, and the ledger says so.
 
 > **Amendment 2026-11-26 22:21 PT (§13):** Resolve is retired,
 > absorbed into Faith. Everywhere this section and the tracks doc's
@@ -339,7 +353,7 @@ it holds:
 > unchanged.
 
 **Consent architecture is outside the ledger.** The player's ability
-to decline any proposal, veto Odile's initiation, end any session, and
+to decline any proposal, veto Umbra's initiation, end any session, and
 (the ache precedent, per the adaptation map) stop — is never a clause,
 never priced, never gated by value, and never negotiable. Estate safety
 law outranks the grammar.
@@ -348,13 +362,13 @@ law outranks the grammar.
 
 | System | Direction | Shared data and owner |
 |---|---|---|
-| `depth` | Both | Depth tiers gate proposer pools and Odile's initiation rights (existing rules); a tier's named trigger can be *bound* to a clause via CONTRACT_EVENT (the tracks doc §4.4 bound triggers become clause triggers); Depth-session discounts can be clause obligations (RESOURCE/META). Owner: `depth` owns tiers and triggers; `contracts` owns their ledger representation |
+| `depth` | Both | Depth tiers gate proposer pools and Umbra's initiation rights (existing rules); a tier's named trigger can be *bound* to a clause via CONTRACT_EVENT (the tracks doc §4.4 bound triggers become clause triggers); Depth-session discounts can be clause obligations (RESOURCE/META). Owner: `depth` owns tiers and triggers; `contracts` owns their ledger representation |
 | `conditioning` / `tracks` | contracts → tracks | TRACK_GAIN is the only clause write into conditioning; rate classes are the tracks doc's numbers (4/7/10), multiplied by subspace ×1.5 and Depth ×(1 + 0.25 × tier) in the tracks doc's documented order — `contracts` never re-implements the multipliers |
 | `craving` | Both | Craving-overdue is a STATE_RECEIVED trigger; satisfying a craving through a clause-negotiated service resets the period exactly as a session does (tracks doc §3) |
 | `battle` | Both | Battle contexts fire clauses; clause-sourced entries join the disobedience table alongside craving-sourced ones and are cited by § in the battle log; ABILITY obligations modify verbs the battle module owns — `battle` validates, `contracts` proposes |
 | `economy` | contracts → economy | RESOURCE obligations are the only contract write into gold/items; church/fountain pricing is untouched; striking and signing never cost gold |
 | `vow` | vow → contracts | The vow is recorded as a constitutional clause (§6); `vow` owns Temptation/Resolve arithmetic; `contracts` owns suspension/revival bookkeeping |
-| `session` | Both | SESSION_EVENT triggers fire at session beats; sessions are where Odile-proposed clauses are most often tabled (negotiation scenes hang off session-close) |
+| `session` | Both | SESSION_EVENT triggers fire at session beats; sessions are where Umbra-proposed clauses are most often tabled (negotiation scenes hang off session-close) |
 | Dialogue (core data) | contracts → dialogue | DIALOGUE_ORDER obligations are the data the dialogue ordering rule consumes; the ordering decision stays in core (roadmap §1.2), shells render the order they are given |
 | Presentation / art | contracts → shell | PRESENTATION obligations drive the shell's costume/posture/expression states through the queue machinery; the art bible (docs/art-bible-hoteltales-grammar.md) owns what those states look like |
 | Audio (torori contracts) | contracts → shell | Signing, firing, and the vow's break have signature cues consumed through the torori reaction contracts; the identical-sample rule for trigger snaps (design-hypnosis.md §2) is unchanged |
@@ -398,18 +412,18 @@ weight, OW = obligation weight, RF = restriction factor.
 
 | # | id (chapter) | Proposer | Trigger | Obligation | Options / gates | Value inputs |
 |---|---|---|---|---|---|---|
-| 1 | `untouched-vow` (Charter) | Odette, at the church | INSTANT, on swearing | META (constitutional): suspends every self-play obligation in the ledger; locks self-play actions; partner/enemy conditioning feeds Temptation ×2 per the tracks doc | None; `constitutional`, `unrestrictable`; struck only by the break path | Unpriced (constitutional) |
+| 1 | `untouched-vow` (Charter) | Solenne, at the church | INSTANT, on swearing | META (constitutional): suspends every self-play obligation in the ledger; locks self-play actions; partner/enemy conditioning feeds Temptation ×2 per the tracks doc | None; `constitutional`, `unrestrictable`; struck only by the break path | Unpriced (constitutional) |
 | 2 | `trance-tuition` (Battle) | World (enemy imprint, harvested in town) | BATTLE_EVENT victory-while-tranced | TRACK_GAIN: the imprinted track gains at enemy rate (10) | Option: which track, if two imprints are held; gate: an unharvested imprint exists | TW (battle context) × OW (track weight) |
-| 3 | `yield-covenant` (Battle) | Odile | BATTLE_EVENT grapple-received | ABILITY: Yield empowered — yielded grapples convert damage to Lust + imprint gain at partner rate (7) instead of enemy rate | Gate: Service tier ≥2 (tracks doc §4.2) | TW × OW (ability grant) |
-| 4 | `steered-succumb` (Battle) | Odile | WHILE succumb-band | DIALOGUE_ORDER (combat form): Odile's action menu is offered inside the Succumb band | Gate: Depth ≥4 — one tier ahead of the tier-5 benefit (hypnosis doc §2); at Depth 5 the tier benefit subsumes this clause and it graduates | TW (standing, high — band entry is rare) × OW |
-| 5 | `odile-first` (Table) | Odile | DIALOGUE_TAG conversation-start | DIALOGUE_ORDER: Odile-first options surface first (tracks doc §4.3, as data) | Option: which track's option family leads; gate: dominant track tier ≥3 | TW (tag) × OW |
+| 3 | `yield-covenant` (Battle) | Umbra | BATTLE_EVENT grapple-received | ABILITY: Yield empowered — yielded grapples convert damage to Lust + imprint gain at partner rate (7) instead of enemy rate | Gate: Service tier ≥2 (tracks doc §4.2) | TW × OW (ability grant) |
+| 4 | `steered-succumb` (Battle) | Umbra | WHILE succumb-band | DIALOGUE_ORDER (combat form): Umbra's action menu is offered inside the Succumb band | Gate: Depth ≥4 — one tier ahead of the tier-5 benefit (hypnosis doc §2); at Depth 5 the tier benefit subsumes this clause and it graduates | TW (standing, high — band entry is rare) × OW |
+| 5 | `odile-first` (Table) | Umbra | DIALOGUE_TAG conversation-start | DIALOGUE_ORDER: Umbra-first options surface first (tracks doc §4.3, as data) | Option: which track's option family leads; gate: dominant track tier ≥3 | TW (tag) × OW |
 | 6 | `the-name-she-answers-to` (Table) | World (a track operator) | DIALOGUE_TAG addressed-by-operator | SET_CONDUCT: an address-form duty in that operator's scenes | Option: the form of address, chosen at signing from the operator's closed list; gate: the partnership exists | TW × OW (conduct) |
-| 7 | `craving-confessed` (Table) | Odette | STATE_RECEIVED craving-overdue (any track) | SET_CONDUCT: she raises the craving herself at the next partner conversation, unlocking that partner's service offers | Option: which track, when two are overdue | TW (state) × OW — low; she proposes her own relief |
-| 8 | `next-day-dressing` (Body) | Odile or World | CALENDAR day-start | PRESENTATION: a queued presentation state lands at the day boundary via the queue machinery | Option: the presentation set, from the track's stage list; gate: track tier ≥ the stage's tier | TW (calendar) × OW (presentation) |
-| 9 | `posture-of-the-dominant-track` (Body) | Odile | WHILE in-town | PRESENTATION: the dominant track's idle posture state while in town (e.g. the Service kneeling idle at deep tier, tracks doc §4.2); auto-reverts on leaving town | Gate: dominant track tier ≥3 | TW (standing) × OW |
+| 7 | `craving-confessed` (Table) | Solenne | STATE_RECEIVED craving-overdue (any track) | SET_CONDUCT: she raises the craving herself at the next partner conversation, unlocking that partner's service offers | Option: which track, when two are overdue | TW (state) × OW — low; she proposes her own relief |
+| 8 | `next-day-dressing` (Body) | Umbra or World | CALENDAR day-start | PRESENTATION: a queued presentation state lands at the day boundary via the queue machinery | Option: the presentation set, from the track's stage list; gate: track tier ≥ the stage's tier | TW (calendar) × OW (presentation) |
+| 9 | `posture-of-the-dominant-track` (Body) | Umbra | WHILE in-town | PRESENTATION: the dominant track's idle posture state while in town (e.g. the Service kneeling idle at deep tier, tracks doc §4.2); auto-reverts on leaving town | Gate: dominant track tier ≥3 | TW (standing) × OW |
 | 10 | `seventh-day-observance` (World) | World (church/shrine) | CALENDAR named weekday, in **restriction** position: signable only on that weekday | SET_CONDUCT: attend the shrine service that day; Depth sessions that day price at a discount | Demonstrates the restriction form | TW × OW × RF (0.5) |
 | 11 | `moonwell-tithe` (World) | World (the moonwell) | INSTANT, on signing at the site | RESOURCE: a gold tithe to the site; the next Depth session's cost is reduced | The consideration-of-last-resort form: goods settling what obligations cannot price | TW × OW (resource) |
-| 12 | `trigger-kept` (Depth) | Odette | CONTRACT_EVENT a named Depth trigger is installed | META: the trigger is entered in the ledger as a kept secret — allies may spend it on a snap-out rescue (hypnosis doc §2); a quest leak event auto-drafts its pair clause for negotiation | Priced by the tier of the trigger it guards | TW (contract event) × OW (meta) |
+| 12 | `trigger-kept` (Depth) | Solenne | CONTRACT_EVENT a named Depth trigger is installed | META: the trigger is entered in the ledger as a kept secret — allies may spend it on a snap-out rescue (hypnosis doc §2); a quest leak event auto-drafts its pair clause for negotiation | Priced by the tier of the trigger it guards | TW (contract event) × OW (meta) |
 
 ## 10. Edge and failure behavior
 
@@ -432,7 +446,7 @@ weight, OW = obligation weight, RF = restriction factor.
 - **Swearing the vow with self-play clauses live:** suspension
   semantics (§6) — nothing is struck, everything is logged, and
   revival on a break is exact.
-- **Odile initiates while the vow holds:** she may still initiate
+- **Umbra initiates while the vow holds:** she may still initiate
   *permitted* proposals (nothing self-play); the veto cost and
   Temptation feed follow the tracks doc's arithmetic unchanged.
 - **Subsumption cycles:** impossible by construction — the compiler
@@ -590,9 +604,9 @@ Track composition drives:
 - **Clause pools and proposers:** which clauses and which
   proposers surface is read from track composition, alongside the
   Depth and tier gates already in §5.
-- **The Odette/Odile scene grade:** the duality's presentation
+- **The Solenne/Umbra scene grade:** the duality's presentation
   grade (art bible) is driven by track composition.
-- **Control Share:** track composition is an input to Odile's
+- **Control Share:** track composition is an input to Umbra's
   share of agency, alongside which clauses are live (§1).
 
 ### 13.3 Embodiment thresholds — every threshold is a pair
