@@ -1820,6 +1820,25 @@ the two erosions are never summed or read as one gauge.
 The substrate under both is named at design-party.md
 §9.1 (the curse draw) and noted at §16.7.
 
+**Amendment note 2026-11-27 04:52 PT (cross-reference
+only).** The Owner's ruling of this date makes this
+section's family the curriculum of the **first-night
+dreams** (design-party.md §12.3): in each member's
+dream, Umbra teaches her to pleasure and train
+Solenne in her domain and explains her track's
+**boon and bane** — the threshold pairs stated at
+§14 and §§15.2–15.8, unamended — to the girl and,
+over her shoulder, to the player. The dreams are the
+design's per-path tutorial surface; this note records
+only that use. Nothing Solenne-side changes: the
+dream writes no marks on her tracks, moves no
+threshold or tier, and touches neither quantity this
+section reads; §15.9's scope (Solenne only) stands as
+written, and the member-side quantities the dream
+feeds — witness pressure and member reason erosion —
+live at design-party.md §§2.1, 9.2, and 12.2, never
+summed with this section's.
+
 ---
 ## 16. Amendment 2026-11-26 22:46 PT — Umbra's conditioning: the corrupter is her
 
@@ -2139,6 +2158,45 @@ gated. The party-side ending-depth question
 (design-party.md §4) remains open; this ruling does
 not decide it. §15.9 is not touched by this ruling:
 Solenne's erosion is a different subject.
+
+**Amendment note 2026-11-27 04:52 PT (Owner ruling;
+cross-reference only — this section's text is not
+amended).** The Owner's ruling of this date adds the
+**first-night dreams** (design-party.md §12): on the
+first night after each member joins, Umbra meets her
+in a dream, pleasures her through her own hidden
+desire, teaches her to pleasure and train Solenne in
+her domain, and — at the girl's acknowledgment of
+Umbra's charge over her — awakens a **lust mark**
+that progressively grows her need for Solenne.
+Recorded here because the dream class touches this
+section's boundary and is expressly **not** an
+instance of it: the dream is not a §16.4 scene
+(Solenne is absent; it writes no marks on her; it
+earns no conditioning depth), starvation (§16.2)
+remains the door exactly as ruled — the dream
+precedes the door and does not open her — and the
+lust mark is not conditioning: unstaged, unkeyed by
+neglect, awakened at joining fed or starved alike.
+§16.10's cure reads on depth and erosion as before;
+the mark itself does not un-awaken under equity
+(design-party.md §12.2 states the reading; the
+structural call is recorded there as Pax's). The
+consent law above is leaned on again and stands: the
+dream installs nothing — the girl's embrace is her
+own desire answering, on a justification that is
+hers — and nothing agreed in a dream binds her waking
+life; her no still closes her route unpriced, against
+the dream exactly as against conditioning, the call,
+and the revelation. The dream also sits **before**
+the revelation (design-party.md §10.2) by a placement
+the Owner confirmed 2026-11-27 04:53 PT: she meets
+the caller without yet understanding the call, and
+the later revelation re-names the mark the dream
+left as the call's signature. The party-side
+ending-depth question (design-party.md §4) remains
+open; this ruling does not decide it. §15.9 is not
+touched by this ruling.
 
 ### 16.8 Open tuning — undecided, labelled as such
 

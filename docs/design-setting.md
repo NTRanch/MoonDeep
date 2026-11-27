@@ -394,6 +394,31 @@ anything but their own inclination. The valley keeps
 the book. It does not know the book's guest list was
 written by the girl the book is about.
 
+**The dreams, as the valley cannot witness them
+(cross-reference, 2026-11-27 04:52 PT).** One more
+effect the mechanics docs now carry (design-party.md
+§12): on the first night after each gathered woman
+swears to Solenne's party, the voice that called her
+comes to her in sleep — plainly, in a way waking life
+never permits — pleasures her, teaches her, and
+leaves a mark on her body that darkens as her wanting
+grows. In-world there is no account of this to give:
+the order does not record dreams in the book, a
+sister's restless first nights in a new household
+read as pilgrimage dreams and homesickness, and the
+mark itself, if ever glimpsed, is read as §8's hiding
+reads everything — a scar, a devotion, a lover's
+token. The chronicle's divided sisters keep, among
+their households' many unrecorded facts, this one:
+each of them was met in sleep before she was ever
+touched in waking, by the voice the moonwell let
+speak, wearing the face of the girl she had been
+gathered to. The valley keeps the book. It does not
+know the book's guest list was visited, one by one,
+on their first nights — or that they have been
+carrying the visitor's signature on their skin ever
+since.
+
 ## 7. The surrounding society — how the valley sees the order
 
 The town's view of the Vigil is affectionate, commercial, and
