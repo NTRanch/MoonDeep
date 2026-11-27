@@ -4438,3 +4438,40 @@ What this ruling does **not** amend: Decision 2,
 §15.1, and §16.4. They stand as written, and no
 endstate is entered except along a road every scene
 of which was chosen under the ordinary rules.
+
+---
+
+## 14. Amendment 2026-11-27 09:54 PT — the eye standard in measurable form ratified: the character-referenced ruling superseded (Owner ruling)
+
+**RULED 2026-11-27 09:54 PT (Owner ruling).** The
+measurable eye standard is ratified as drafted, and
+the character-referenced eye ruling of 2026-11-27
+08:06 PT, as refined 08:44 PT ("Solenne's eye
+aesthetic is the directed standard for the cast —
+shape grammar only, colours their own"), is
+superseded as follows:
+
+The cast eye standard is the measurable standard at
+`eye-diagnostic/EYE-STANDARD.md` (in the party
+style-sheet record): per-axis bands for lash
+construction, iris luminosity (luminosity only —
+each girl's hue is her own and is never gated),
+highlight grammar, gaze and iris exposure, aperture
+(10–12% of face height), and aperture roundness
+(band provisional, calibrated from the 2026-11-27
+rounder-eyes strikes). A frame is in-standard when
+it lands inside every ratified band, whoever it
+depicts. Solenne's admitted frames are the
+calibration source of record for the bands' initial
+values; she is the source of the numbers, not the
+definition of the standard. Axes the standard marks
+JUDGED are decided from judged-size crops, with
+their numeric proxies as supporting evidence.
+
+The roundness band stays provisional inside the
+ratified standard: it is set when the three
+rounder-eyes strikes (Solenne, Sable, Tamsin) land
+and are re-ground with the calibration anchor under
+one convention — ratification does not calibrate it,
+and no frame passes or fails on roundness until it
+is set.
