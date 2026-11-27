@@ -388,6 +388,12 @@ effect on Solenne runs entirely through ruled machinery:
 - **Pressure gain rises** while any member is
   conditioned, on the conditioned path and, at the
   cascade's global rate, on all paths (T-50).
+  *(Solenne-side cross-reference, 2026-11-27 03:46 PT:
+  the marks these scenes write now also feed Solenne's
+  **reason erosion** on that path (contracts §15.9) —
+  the cascade therefore thins her deciding as well as
+  quickening her pressure. Member-side machinery in
+  this doc is unchanged by that ruling.)*
 - **The cascade** loosens every other member's
   starvation threshold (T-50: share floor 50% → 60% with
   one member conditioned; the two-cycle requirement
@@ -746,6 +752,12 @@ ratifies it.
   one cycle; Solenne's pressure gain +15% on each
   conditioned path, +5% globally per conditioned member,
   compounding with T-15's ×1.5 while a fixation is live.
+  *(Solenne-side amendment note, 2026-11-27 03:46 PT:
+  T-50's gain numbers are unchanged; contracts §15.9
+  adds reason erosion as the coupled Solenne-side
+  quantity those gains now compound with. This note
+  changes no member-side rule, no witness-pressure
+  term, and nothing in §4 below.)*
 - **Cure:** T-51 — sustained equity (≥ expected share,
   2 consecutive cycles) decays depth −20 per cycle;
   proposer standing recedes below 60; the benefit lapses
