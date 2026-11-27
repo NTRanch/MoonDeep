@@ -15,9 +15,11 @@ completion lane's gates plus an APK/AVD smoke, run against
 Torogao Mobile bumped from its proven 1.14.1 lockfile; evidence
 lane running, record at the hatch-side
 `~/workspace/slint-119-feasibility-20261126/RECORD.md`), **else
-1.14.1**, Torogao's proven lockfile. The pin is *not* settled:
+1.14.1**, Torogao's proven lockfile. ~~The pin is *not* settled:
 a follow-up entry records the final version when the verdict
-lands. §5.1 is recorded resolved-conditionally.
+lands. §5.1 is recorded resolved-conditionally.~~ (Struck
+2026-11-26 23:30 PT — the verdict landed; see the Decision 6
+final-resolution amendment below and §5.1.)
 
 **Amendment 2026-11-26 22:26 PT — Decision 7 ruled: tilt
 input.** Drag/pointer parallax is the baseline; device tilt is
@@ -42,6 +44,25 @@ her inner identity **Odile → Umbra** (Owner ruling; the full
 amendment and mapping are recorded at the head of
 docs/design-contracts.md). This doc's governing text — the
 scene grade's two registers — now reads Solenne and Umbra.
+
+**Amendment 2026-11-26 23:30 PT — Decision 6 FINAL
+RESOLUTION: the Slint pin is 1.19.1.** The feasibility test
+the 22:25 PT conditional ruling waited on has landed:
+verdict **FEASIBLE-WITH-CHANGES** (record at the hatch-side
+`~/workspace/slint-119-feasibility-20261126/RECORD.md`), and
+the change set is landed on Torogao Mobile (branch
+`pax/torogao-mobile-20261126`, commit a460c7b) with the
+completion lane's gates at baseline parity. The four
+changes: (1) torogao-mobile-slint's slint/slint-build
+pinned =1.19.1, no code changes; (2) torogao-tui ratatui
+=0.29.0 → =0.30.2; (3) a vendored fontique 0.12.0 patch
+(fontconfig-dlopen added to its system feature); (4) a
+vendored bindgen 0.73.2 patch (its syn requirement narrowed
+to "2") — both patches drop-when-fixed upstream. Cost: the
+APK grows +12.3% (52,511,283 B against the 46,772,787 B
+1.14.1 build), from skia-safe 0.89 → 0.157. The conditional
+wording above and in §5.1 is struck in place; §5.1 records
+the final resolution.
 
 ---
 
@@ -256,16 +277,37 @@ screenshots at judging size for anything claiming presentation.
    Slint). The exact pin is set at A1's brief from what the
    Torogao Mobile build already proves on primo. Decider: Owner.
    **RESOLVED — CONDITIONAL, 2026-11-26 22:25 PT (Decision 6).**
-   The pin is Slint **1.19.1 if** the Torogao Mobile feasibility
-   test passes — the completion lane's gates (core and facade
-   tests, strict clippy, fmt) plus an APK build and AVD smoke,
-   run on Torogao Mobile bumped from its proven 1.14.1 lockfile;
-   evidence lane running, record at the hatch-side
+   ~~The pin is Slint **1.19.1 if** the Torogao Mobile
+   feasibility test passes — the completion lane's gates
+   (core and facade tests, strict clippy, fmt) plus an APK
+   build and AVD smoke, run on Torogao Mobile bumped from
+   its proven 1.14.1 lockfile; evidence lane running, record
+   at the hatch-side
    `~/workspace/slint-119-feasibility-20261126/RECORD.md` —
    **else 1.14.1**, the proven lockfile. No final version is
    settled by this entry: a follow-up resolution records the
-   pin when the feasibility verdict lands, and A1's brief takes
-   its pin from that entry.
+   pin when the feasibility verdict lands, and A1's brief
+   takes its pin from that entry.~~
+   **RESOLVED — FINAL, 2026-11-26 23:30 PT (Decision 6,
+   final resolution).** The feasibility verdict is
+   **FEASIBLE-WITH-CHANGES** and the pin is Slint
+   **1.19.1**. The four changes, landed on Torogao Mobile
+   (branch `pax/torogao-mobile-20261126`, commit a460c7b)
+   with the completion lane's gates at baseline parity
+   (core 59/59, facade 13/13, workspace tests 440 passed /
+   1 failed — the pre-existing torogao-format jsonfmt
+   failure only — clippy and fmt clean, APK build and AVD
+   smoke pass): (1) torogao-mobile-slint slint/slint-build
+   pinned =1.19.1, no code changes; (2) torogao-tui ratatui
+   =0.29.0 → =0.30.2; (3) vendored fontique 0.12.0 patch —
+   fontconfig-dlopen added to its system feature; (4)
+   vendored bindgen 0.73.2 patch — syn requirement narrowed
+   to "2". Both vendored patches are drop-when-fixed
+   upstream. Cost: APK +12.3% — 52,511,283 B against
+   46,772,787 B at 1.14.1 — from skia-safe 0.89 → 0.157.
+   Evidence: the hatch-side
+   `~/workspace/slint-119-feasibility-20261126/RECORD.md`.
+   A1's brief takes its pin from this entry: **1.19.1**.
 2. **Strip format.** PNG sequences at authoring, packed to a
    texture atlas at build time (recommended — draw-call and
    memory discipline on Android), vs sequences shipped as-is.

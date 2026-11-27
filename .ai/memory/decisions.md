@@ -416,3 +416,24 @@
   another person's desire — §14.6 logic), and
   conditioning is NOT permanent. Decay rates are numeric
   tuning (§16.8). §16.10.
+- SLINT VERSION PIN — FINAL: 1.19.1 (2026-11-26 23:30 PT):
+  Decision 6, final resolution of the 22:25 PT conditional
+  ruling on docs/slint-android-architecture.md §5.1. The
+  Torogao Mobile feasibility lane returned
+  FEASIBLE-WITH-CHANGES (record: hatch-side
+  ~/workspace/slint-119-feasibility-20261126/RECORD.md), so
+  the estate pin is Slint 1.19.1. The four changes, landed
+  on Torogao Mobile branch pax/torogao-mobile-20261126
+  (commit a460c7b) with the completion lane's gates at
+  baseline parity (core 59/59, facade 13/13, workspace 440
+  passed / 1 pre-existing torogao-format jsonfmt failure,
+  clippy + fmt clean, APK/AVD smoke pass): (1)
+  torogao-mobile-slint slint/slint-build pinned =1.19.1,
+  no code changes; (2) torogao-tui ratatui =0.29.0 →
+  =0.30.2; (3) vendored fontique 0.12.0 patch —
+  fontconfig-dlopen added to its system feature; (4)
+  vendored bindgen 0.73.2 patch — syn requirement narrowed
+  to "2". Both patches drop-when-fixed upstream. Cost:
+  APK +12.3% (52,511,283 B vs 46,772,787 B at 1.14.1),
+  from skia-safe 0.89 → 0.157. §5.1's conditional wording
+  is struck in place; A1's brief takes pin 1.19.1.
