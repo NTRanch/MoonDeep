@@ -72,3 +72,21 @@
   splits into the duality registers: Odette warm / cream /
   gold, Odile black / teal-glow. Bible:
   docs/art-bible-hoteltales-grammar.md.
+- TOROGAO RUNTIME ADOPTION (2026-11-26): Owner ruling —
+  MoonDeep adopts Torogao (D-457) as its runtime: hosted,
+  presented, saved, and shipped by Torogao's layers. The
+  simulation remains moondeep-core, engine-free and
+  authoritative; the Bevy shell is not built and MoonDeep's
+  Bevy learning-vehicle condition is retired. The Moonlight
+  Track is RE-HOST PENDING on the new surface (Hands-On
+  maintainers' gated edit). Ardor is commissioned in
+  parallel as the authoring seam. Plan:
+  ~/workspace/moondeep-torogao-adoption-20261126/PLAN.md.
+- TOROGAO ANDROID PATH (2026-11-26): Owner ruling — the
+  Torogao Android path is built as part of the MoonDeep
+  adoption, with MoonDeep as its vehicle and first consumer:
+  a torogao-android host crate in Torogao's own tree,
+  presentation via Slint, packaging generalized from the
+  Torogao Mobile proof (cargo-ndk + aapt2, NativeActivity,
+  embedded-dex discipline). First buildable slice and gates:
+  the adoption plan §4.7 / Rung T1.

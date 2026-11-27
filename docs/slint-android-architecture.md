@@ -230,3 +230,38 @@ screenshots at judging size for anything claiming presentation.
 5. **Desktop Slint scope.** The desktop build is a dev/tuning
    surface only; promoting it to a shipped desktop face would be
    a new decision, not an A-slice side effect. Decider: Owner.
+
+---
+
+## Amendment — 2026-11-26 (Torogao runtime adoption planned)
+
+**Superseded-pending-plan:** §1's shell section (the
+`moondeep-app` Bevy shell as the desktop game face, and this
+doc's framing of `moondeep-slint` as a shell over core alone)
+is superseded pending the adoption plan at
+`~/workspace/moondeep-torogao-adoption-20261126/PLAN.md`
+(hatch-side plan record, 2026-11-26).
+
+Per the Owner's rulings of 2026-11-26 21:29 PT (full Torogao
+runtime adoption for MoonDeep) and 21:30 PT (the Torogao
+Android path is built as part of the adoption, MoonDeep its
+vehicle and first consumer):
+
+- MoonDeep is hosted, presented, saved, and shipped by
+  Torogao's layers (D-457); the simulation remains
+  `moondeep-core`, engine-free and authoritative — the §1 core
+  laws are unchanged and are the plan's foundation.
+- Slint remains the presentation layer — now as the surface of
+  a new torogao-tree host crate, `torogao-android`, which
+  generalizes the Torogao Mobile packaging proof into the
+  engine's own Android path (plan §4). This doc's §§2–4
+  (animation model, screen inventory, build order) stand as
+  the presentation spec the host implements; its A-slices are
+  re-expressed as the plan's rungs T1–T4.
+- The Bevy shell is not built; the roadmap's Bevy learning-
+  vehicle condition is retired for MoonDeep by the same ruling.
+  The Moonlight Track is recorded RE-HOST PENDING (plan §3.2).
+
+This amendment records the rulings; where this doc and the
+plan differ, the plan governs until the plan's rungs land and
+this doc is revised in full.
