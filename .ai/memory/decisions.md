@@ -350,3 +350,47 @@
   13–17, walk part 2 is complete: every design-shape item
   in §14.5/§15.5 is resolved (§15.6, §14.6); only numeric
   tuning remains open. §15.6.
+- UMBRA'S CONDITIONING — THE CORRUPTER IS HER; SHE
+  WORKS THE NEGLECTED (2026-11-26 22:48 PT): Owner
+  commission 22:46 PT, Decision 18 ruled 22:48 PT. No
+  external corrupter exists: Umbra — Solenne's own inner
+  identity — seduces/conditions party members to further
+  Solenne's Lust accrual and corruption down particular
+  paths when conditions go unmet. The opening is
+  NEGLECT: boons (milk servings, Afterglow, service) are
+  finite per cycle, each member carries an attention
+  condition, and a member starved while others are fed
+  is opened to conditioning; equitable distribution is
+  the defence. Conditioning is keyed to ONE kink path by
+  the member's affinity (discovered through her
+  attention — not a hidden-desire line, no clause record)
+  and deepens in stages earned through scenes, never
+  bought. Engaging a scene is the player's choice every
+  time: it writes marks on SOLENNE's tracks (she acted
+  through them), advances her corruption on that path,
+  feeds her Lust accrual, and deepens the conditioning.
+  Each conditioned member carries one standing benefit
+  tied to their path (accrual or boon amplification);
+  benefits stack across paths, never doubled on one.
+  Costs run through ruled machinery only: pressure GAIN
+  rises while any member is conditioned (Decision 16
+  model), each conditioned member raises the others'
+  susceptibility (cascade — neglect compounds), and
+  partner/world-sourced scene entries feed Temptation
+  at the double rate under the Untouched vow (§12.4
+  split). At sufficient depth a conditioned member may
+  stand at the town harvest as a clause PROPOSER —
+  Umbra speaking through them; proposer is not subject,
+  and Decision 2 (Solenne-only subjects in v1) stands
+  untouched. Consent guardrails are hard law:
+  conditioning shapes desire and opportunity, is NOT
+  mind control, and never overrides a refusal; a
+  member's no closes their route unpriced — no penalty
+  beyond the lost route, no mark for the refusal — and
+  "fixation never consents" applies symmetrically (a
+  conditioned state grants Solenne nothing by itself).
+  Open tuning: imbalance measure/thresholds, stage
+  counts, benefit magnitudes, cascade rates. VISIBILITY
+  of conditioning to the player is an Owner decision
+  pending, deliberately unruled here. Written as
+  docs/design-contracts.md §16.

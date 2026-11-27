@@ -1150,3 +1150,227 @@ heal and output numbers, investment step sizes, and
 resolution-sequence timing windows — to be fixed per path
 when its content is authored, under the registry
 discipline of §4.
+
+---
+## 16. Amendment 2026-11-26 22:46 PT — Umbra's conditioning: the corrupter is her
+
+**Commission.** Owner, 2026-11-26 22:46 PT: "so instead of
+a different character corrupting her — how about umbra can
+seduce/condition party members to further her lust
+accrual/corruption down particular paths if certain
+conditions arent met — ie you favor giving the boon to one
+party member — or maybe its a way to give the chance to
+progress the corruption/have interactive sex scenes that
+move along the chosen kink and therein give the player a
+choice to play with multiple and benefit from multiple
+beneficial effects but then also have to balance the
+cost."
+
+**Decision 18 — RULED 2026-11-26 22:48 PT.** Umbra works
+the **neglected**: favouritism — sustained imbalance in
+how the boons are distributed — is the opening, and
+equitable distribution is the defence. This section builds
+the dynamic from the doc's existing machinery only: no
+new currency, no new ledger, no new actor.
+
+### 16.1 No external corrupter
+
+There is no corrupting character in this design. The
+seducer is **Umbra** — Solenne's own inner identity, the
+wanting half of the §13 duality — and conditioning is her
+agency turned sideways: she reaches the party because she
+cannot reach the world directly, and she works through
+the people Solenne feeds, serves, and fights beside.
+What Solenne does through a conditioned member is still
+*her* act, and the ledger reads it that way: marks write
+on her tracks, for what the act was (§13.2). The framing
+is D-1180's, as everywhere in this doc: this is becoming,
+propagated — not damage done to her by a villain, and not
+damage done by her to them (§16.7).
+
+### 16.2 Attention, and the opening
+
+The boons are finite. Per cycle — a day, a rest, a
+harvest round; the cycle's definition is tuning — the
+party-facing outputs of the embodied abilities are a
+limited supply: milk servings (§14.2), the Afterglow's
+benefit (§15.3), service rendered (§15.2). What is given
+to one member is not given to another.
+
+Each party member carries an **attention condition**: an
+expected share of that supply. The imbalance measure is
+abstract here (its window, its expected-share definition,
+and its threshold are tuning, §16.8): a member whose
+received share stays far below their expected share while
+others are fed is **starved**, and a starved member is
+**opened**. Decision 18's shape is exact: the fed member
+is not the door — indulgence opens nothing. The neglected
+one is. And the defence is in the player's hands every
+cycle: distribute equitably and no member starves, no
+door opens, and Umbra has no purchase. Fairness is
+counterplay, stated as design intent, not flavour.
+
+### 16.3 Conditioning — staged, keyed to one path
+
+Umbra works an opened member over time. The conditioning
+is keyed to **one kink path**: the member's **affinity** —
+what they respond to, discovered through her attention as
+the conditioning proceeds — is what keys it. Two
+boundaries are stated plainly:
+
+- An affinity is **not** a per-heroine hidden-desire line
+  and creates **no** clause record for the member. It keys
+  a conditioning, nothing else.
+- Conditioning does **not** make the member a clause
+  subject. **Decision 2 stands untouched: in v1, clause
+  subjects are Solenne only.** (§16.5 gives the member a
+  different role at the harvest — proposer — which is not
+  this one.)
+
+Conditioning deepens in **stages**. A stage is earned
+through scenes engaged (§16.4) — never bought: no Lust
+spend purchases conditioning depth, and §15.1's
+investment law is unchanged (Lust deepens *her* boons; it
+does not buy people). Depth is what §16.5's proposer
+standing and §16.4's stronger effects read.
+
+### 16.4 The player's engagement — scenes are chosen
+
+Interactive scenes with a conditioned member are the
+player's choice, **every time** — and the member's
+(§16.7). Nothing about conditioning auto-plays a scene,
+queues one, or penalizes declining one: a declined scene
+costs nothing and writes nothing.
+
+Engaging a scene does three things, all on Solenne:
+
+- **It writes marks on her tracks**, on the member's
+  path, for what the act was (§13.2). She acted through
+  them; the ledger remembers the shape of *her* wanting.
+- **It advances her corruption on that path** — the
+  path's progression, thresholds, and embodiment pairs
+  (§13.2, §13.3) proceed exactly as if the act had been
+  hers alone, because in the ledger it was.
+- **It feeds her Lust accrual** and deepens the member's
+  conditioning by a stage step (the per-scene step is
+  tuning, §16.8).
+
+The player may engage **multiple** conditioned members —
+one per path — and §16.5's benefits stack across them.
+So do §16.6's costs. That balance is the commission's
+own terms: multiple members, multiple effects, and a
+cost that must be balanced, not a discount for scale.
+
+### 16.5 The benefits — one member, one path, one effect
+
+Each conditioned member carries **one standing beneficial
+effect**, tied to their path, in that path's domain:
+
+- **Accrual amplification:** her Lust accrual on that
+  path's acts rises while the conditioning holds — the
+  §13.3 sensation example's boon-shape (she generates her
+  own fuel faster), sourced from a person instead of a
+  threshold.
+- **Boon amplification:** that path's embodied boon —
+  its output and effect in its domain — is amplified
+  while the conditioning holds.
+
+Which of the two forms a path takes, and every magnitude,
+is tuning (§16.8); the form is ruled here: one member,
+one path, one effect. Stacking is **across** paths —
+several members on several paths compound — and never
+doubled on one: two members keyed to the same path do
+not stack (the second keys elsewhere, or the affinity
+was misread; the registry discipline of §4 governs
+authoring, as everywhere).
+
+At sufficient depth (the stage threshold is tuning), a
+conditioned member may stand at the town harvest as a
+clause **proposer** (§5, §13.2): Umbra speaking through
+them, their proposals drawn from the pools track
+composition surfaces and gated as §5 gates every
+proposer. **Proposer is not subject.** The member
+proposes clauses *on Solenne*; they bear none, sign
+none, and are bound by none. Decision 2 is untouched,
+stated explicitly because this is the point where the
+two roles could be confused.
+
+### 16.6 The costs — ruled machinery only
+
+Every cost below runs through machinery already ruled in
+this doc; conditioning adds no new penalty system.
+
+- **Pressure gain.** A conditioned member is a live
+  wanting-state in her — Umbra's attention, held open.
+  While any member is conditioned, her need-pressure
+  **gain** rises on the conditioned member's path
+  (Decision 16's cross-talk is the model: gain, not
+  stock — no pressure appears from nowhere; it builds
+  faster). More conditioned members, faster gain.
+- **Cascade.** Each conditioned member raises the
+  remaining members' susceptibility: the starvation
+  threshold of §16.2 is effectively easier to cross for
+  the next member. Neglect compounds — a party with one
+  conditioned member is a party whose other members are
+  closer to opening, which is the pressure that makes
+  the player defend the distribution *before* the first
+  door opens, not after.
+- **Temptation under the vow.** Conditioning is not
+  self-play, and its scenes are not hers alone. Where a
+  scene's source reads as partner- or world-sourced
+  under the §12.4 split, its entries fire and feed
+  **Temptation at the double rate** while the Untouched
+  vow holds (§13.5) — Umbra's route around the vow is
+  priced by the vow's own rule, not exempted from it.
+
+### 16.7 Consent guardrails — hard law
+
+Stated plainly, because this section is the one most
+easily misread:
+
+- **Conditioning shapes desire and opportunity. It is
+  not mind control.** It never overrides a party
+  member's refusal, manufactures their agreement, or
+  stands in for it.
+- **A member's no closes their conditioning route,
+  unpriced.** No penalty beyond the lost route itself:
+  no mark is written for a refusal, no cost is charged
+  for it, and nothing in the economy — no Lust spend, no
+  clause, no rite — reopens the route against the no.
+- **"Fixation never consents" (§15.1) applies
+  symmetrically.** A conditioned member's state grants
+  Solenne nothing by itself: it signs nothing, agrees to
+  nothing, and obliges nothing. Every scene is still
+  chosen — by the player, and by the member — under the
+  ordinary rules, outside the state.
+- The consent architecture stays **outside the
+  ledger** (§13.6, §6), here as everywhere: conditioning
+  writes marks only for what Solenne did, never for what
+  a member was made to feel.
+
+### 16.8 Open tuning — undecided, labelled as such
+
+- The imbalance measure: the cycle window, the
+  expected-share definition, and the starvation threshold
+  that opens a member.
+- Conditioning stage counts, the per-scene stage step,
+  and the depth threshold for proposer standing (§16.5).
+- Benefit magnitudes: accrual and boon amplification per
+  path (§16.5).
+- Cascade rates: susceptibility change per conditioned
+  member, and the pressure-gain increase per conditioned
+  member (§16.6).
+- **Visibility — Owner decision pending.** Whether and
+  how the player can see conditioning — a member's
+  state, Umbra's progress on them — is an Owner decision
+  being taken separately. This section rules nothing
+  about it.
+
+**Cross-references.** Attention and the boons: §14.2,
+§15.2, §15.3. Marks and track composition: §13.2.
+Accrual: §13.1, §13.3. Proposers: §5, §13.2; the harvest
+moment: §12.3. The vow split and Temptation: §12.4,
+§13.5. Gain cross-talk: Decision 16 (§15.6). Consent
+outside the ledger: §13.6, §6; fixation never consents:
+§15.1. Decision 2 (Solenne-only subjects) stands,
+reaffirmed at §16.3 and §16.5.
