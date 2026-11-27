@@ -327,6 +327,36 @@ by this option. Magnitudes are tuning, flagged in
 ~/workspace/moondeep-personality-20261127/
 RECORD.md, follow-up section.
 
+**Permission and a nudge — the desires were
+always theirs 2026-11-27 06:48 PT (Owner ruling;
+this note governs the standing laws and §12.1's
+guard).** The Owner generalises the ground of the
+Sable exception to the whole party, in his words:
+*for MoonDeep all the girls have these desires
+aligned to their kink; Umbra is really just giving
+them permission and a nudge.* Canon, party-wide:
+**every member's kink-aligned desires are
+verifiably hers before Umbra ever speaks** — the
+call (§10.1), the dreams (§12), and conditioning
+(§16) alike meet desires that pre-exist them.
+**Umbra installs nothing in anyone.** Her whole
+action, on every girl, is **permission and a
+nudge**: naming the desire the girl already owns,
+licensing it, and giving it a first push. The
+standing laws below gain the principle's positive
+statement, and §12.1's guard gains a note at the
+exception. **The Sable exception is not extended
+by this ruling**: that her dream may *train*, and
+the training carry into waking, remains hers alone
+(§12.1); the other four still wake ignited only,
+and earn everything further awake. Whether the
+party-wide ground should one day generalise the
+carry-over is **not** decided by this ruling; it
+is flagged in the lane record as an open
+consequence, with Pax's read on it, for the Owner.
+Lane record: ~/workspace/moondeep-personality-20261127/
+RECORD.md, follow-up section.
+
 **Standing laws this doc is written under.**
 
 - **Decision 2 stands.** Clause subjects in v1 are Solenne
@@ -336,7 +366,19 @@ RECORD.md, follow-up section.
 - **The studio narrative rule.** Conditioning never
   installs a foreign desire. Each member's conditioning
   surfaces a desire she already has, or dissolves a block
-  keeping her from it. Every member below therefore
+  keeping her from it. The Owner states the
+  rule's positive face (ruling 2026-11-27 06:48 PT):
+  **every member's kink-aligned desires are hers
+  before Umbra ever speaks** — aligned to her kink,
+  pre-existing the call, the dream, and the
+  conditioning alike. **Umbra installs nothing in
+  anyone. What she gives is permission and a nudge**:
+  she names the desire the girl already owns,
+  licenses it — tells her it is permitted, that it
+  is hers to want — and gives it a first push.
+  Everything Umbra does to every girl in this doc
+  is read under that limit: surfacing, licensing,
+  nudging; never planting. Every member below therefore
   carries a **hidden-desire line**, written under the same
   discipline §4.7 of the tracks doc requires of a track:
   the line first, then everything built on it.
@@ -3187,6 +3229,23 @@ her wanting and her craft, it does not hold her
 mouth), §12.2's mark mechanics, and §4's open
 ending-depth item, which this ruling does not
 decide.
+
+**The party-wide ground, and what it does not
+change (Owner ruling 2026-11-27 06:48 PT).** The
+ground this exception stands on — desires
+verifiably hers before Umbra speaks — is not
+Sable's alone: it is every member's (head note;
+standing laws). Umbra gives each of them
+permission and a nudge, and nothing more, exactly
+as she gives Sable. **The exception does not
+follow the ground.** Carry-over training — waking
+changed by what a dream taught — remains Sable's
+alone, as written above; for the other four the
+guard stands entire: their dreams ignite, and
+everything further is earned awake under the
+ordinary rules. The general principle names why
+nothing Umbra does is an installation; it does
+not make every dream a training.
 
 **The middle is the teaching** (§12.3): held inside
 the seduction, Umbra turns the act into instruction —
