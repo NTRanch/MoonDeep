@@ -298,6 +298,35 @@ own terms. Lane record:
 ~/workspace/moondeep-personality-20261127/
 RECORD.md, follow-up section.
 
+**Tamsin's preparations — a light mechanical face
+2026-11-27 06:46 PT (Owner ruling; this note
+governs §1.4 and resolves flag 3 of the
+personality lane).** The Owner rules the middle
+option on flag 3: Tamsin's own grown preparations
+are **not** texture only, and they do **not**
+become a system of their own. They gain a **light
+mechanical face**: a **rest-screen option**,
+offered at rest points from her joining onward,
+with **small, authored effects** — one preparation
+chosen per rest, from the three forms §1.4 already
+names (smoked, brewed, steeped), each working one
+existing member-side quantity and nothing else.
+§1.4 gains the option's full statement. The guards
+are part of the ruling's shape: the preparations
+are **hers**, grown and offered freely; they are
+**not an inventory** and cost no Lust or Faith;
+sharing is an offer any member may decline,
+unpriced and unrecorded (§16.7); they carry **no
+suggestion and install nothing** — §16 conditioning
+never runs through them, and they are never a
+vector on anyone, Tamsin included; **Solenne is
+not a subject** of any preparation — her tracks,
+her need, and her §17 sensitivities are untouched
+by this option. Magnitudes are tuning, flagged in
+§6. Lane record:
+~/workspace/moondeep-personality-20261127/
+RECORD.md, follow-up section.
+
 **Standing laws this doc is written under.**
 
 - **Decision 2 stands.** Clause subjects in v1 are Solenne
@@ -646,6 +675,58 @@ first, never leaves her ground, never gets to be the
 one who is kept safe — which is exactly why her
 off-hours softness matters to her, and why she guards
 it as faithfully as the wall.
+
+**Her preparations — the rest-screen option (ruled
+2026-11-27 06:46 PT).** At a rest point, the rest
+screen carries a row that is hers alone:
+**Tamsin's preparations**. She grows all three
+herself, of the valley, and the option is simply
+whether the camp takes her up on one of them
+tonight. **One preparation per rest**, chosen from
+the three forms she works, each with its one small
+authored effect:
+
+- **Emberleaf, smoked — the circle.** The camp
+  sits with her smoke and her commentary on the
+  light. Tamsin's own **witness pressure (§2.1's
+  proposal) vents by one rest-decay step** beyond
+  the rest's ordinary course (§14.6's shape): her
+  pleasure answers her own wanting, the way equity
+  answers another's. Hers alone — the smoke vents
+  no one else's gauge.
+- **Stillroot, brewed — the camp's sleep.** The
+  brew goes round at the fire and the camp sleeps
+  easy. **Bench temptation (§8) accrues at half
+  rate for the next cycle** for any member benched
+  in that cycle: absence stings less in a camp
+  that rested well. The rate is a shape stated
+  here; its confirmation is tuning (§6).
+- **Moonpetal, steeped — one guest.** The steep
+  is made for one named member, who sits with
+  Tamsin for the quiet hour. That member's
+  **erosion (§9.2) does not advance during the
+  next cycle** — a held line, not a rollback:
+  nothing decays backward, no depth is touched,
+  and this is rest, not purification (§16.10
+  stands entire).
+
+The option's laws are few and stated once. It is
+available from the rest point after her joining
+(§11) onward, at rest points only — the boundary
+where this game's decisions live (§8). No
+preparation stacks with itself: choosing the same
+form at the next rest refreshes its one cycle; it
+does not compound. A member may decline her share
+of any preparation, at no price and with no record
+kept (§16.7); a declined guest steep simply is not
+drunk. Nothing here is a conditioning vector: the
+preparations carry no suggestion, surface no
+desire, and dissolve no block — they are a woman's
+own pleasure and relaxation, shared, and the
+game's conditioning (§16) never runs through
+them. Solenne is never a preparation's subject:
+no preparation touches her tracks, her need
+pressure, or her sensitivities (§17).
 
 **Expression/energy brief (art direction).** Resting
 register: mellow half-smile, heavy-lidded contentment,
@@ -1386,6 +1467,15 @@ Conditioning is telegraphed in Umbra's register (D19,
   accrual and discharge rates, recompense cadence, and
   any swap costs are tuning, owned by the tuning spec
   alongside T-47–T-51; §§7–8 fix shapes only.
+- **Preparation magnitudes (§1.4)** — the option's
+  shapes are ruled (2026-11-27 06:46 PT); its
+  magnitudes (the stillroot brew's accrual rate,
+  the emberleaf vent's step size against §14.6's
+  decay curve) are tuning, owned by the tuning
+  spec alongside T-47–T-51; and the emberleaf
+  effect stands or falls with §2.1's proposal, as
+  witness pressure itself does.
+
 - **The active-count reading (§8)** — four active
   members beside an always-fielded Solenne is Pax's
   reading of the ruling, flagged in §8 for the Owner's
