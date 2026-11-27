@@ -178,6 +178,43 @@ now it is ruled). Lane record:
 ~/workspace/moondeep-personality-20261127/RECORD.md,
 follow-up section.
 
+**Sable's dream — the staging 2026-11-27 06:11 PT
+(Owner ruling; this note governs §12.6's
+staging).** The Owner rules how Sable's
+first-night dream is staged, and names its
+subject: **Being seen**. In her own dream she is
+mid-performance — impressive magic, loud and
+boisterous, entirely herself at full volume — when
+**Umbra appears** and Acknowledges *her*, not the
+performance, in words to the effect of **"I see
+you"** (the Owner's model line; authored as the
+scene's line at §12.6). The performance collapses
+on the spot: sudden meekness, embarrassment —
+§1.3's **Acknowledgment** staged. Umbra comes to
+her, puts **a finger on Sable's lips**, and holds
+her in a stare — and the effect is immediate:
+silent, pliant, aroused, fascinated, the loudest
+girl in the game gone quiet under a held gaze and
+one finger. The Owner names this **the beginning
+of her brainwashing** — and the staging is written
+inside the standing canon, not around it: §12.1's
+beat order stands (the performance is her
+dream-ground before the beats; "I see you" is the
+acknowledgment beat; the finger on the lips
+carries into the mark), and D18's guard stands in
+§12.1's own terms — the dream installs nothing and
+nothing agreed binds waking life — so the
+"beginning" is **ignition** in §12.2's sense: the
+call's first touch, the mark awakening, her cycle
+beginning; §10.2's revelation later re-names it.
+§12.6 gains a staging passage under this note,
+and delivery notes at §7 and §12 record the
+cross-reference (§1.3's trait; §7's lever) —
+delivery and staging only; no beat, question,
+kink wording, or D-numbered text changes. Lane
+record: ~/workspace/moondeep-personality-20261127/
+RECORD.md, follow-up section.
+
 **Standing laws this doc is written under.**
 
 - **Decision 2 stands.** Clause subjects in v1 are Solenne
@@ -1416,6 +1453,21 @@ every response the liturgy names — by hands that
 could bend iron and choose, at every moment,
 exactly how much of that to use. Delivery only;
 §7.5's practice text untouched.
+
+**Delivery note 2026-11-27 06:11 PT (Owner ruling;
+§12.6's staging).** The lever named in the 05:54 PT
+note above has a first showing, and it is not in
+this section: it is Sable's first-night dream
+(§12.6), where Umbra works **Acknowledgment** on
+Sable herself — "I see you," a finger on her lips,
+the held stare — and the loudest girl in the game
+goes silent, pliant, and fascinated. Her talk-down
+practice below is therefore played, from her first
+scene, by a girl who has been on the receiving end
+of the exact instrument she is learning to work —
+and who does not know its name, because in the
+waking game nobody has named it yet. Delivery only;
+§7.3's practice text untouched.
 
 ### 7.1 Wrenna — Dairy — she milks her
 
@@ -2687,6 +2739,26 @@ entered in the register in her precise hand.
 Delivery only; §12.8's structure, question, and
 kink wording untouched.
 
+**Delivery note 2026-11-27 06:11 PT (Owner ruling;
+§12.6's staging).** Sable's dream is staged as
+**Being seen** (§12.6's staging passage, authored
+under the head note of this date): the performance
+at full volume, Umbra's **"I see you"**, the
+collapse into meekness, the finger on the lips and
+the held stare, the pliant fascinated silence.
+Delivery knows what this scene is in the game's
+order of knowledge: **the dream is where §7's
+lever is first shown** — Acknowledgment (§1.3)
+worked on Sable entire, before §7.3's talk-down
+ever puts the same lever in her own hands, and
+long before anyone in the waking game knows the
+lever's name. The player has seen what recognition
+does to her before they see her do the emptying;
+every later talk-down she performs is played by a
+girl the audience watched go silent under one
+sentence. Delivery only; §12.6's beats, question,
+and kink wording stand under the staging passage.
+
 **Ruling.** Owner, 2026-11-27 04:52 PT: "have it for
 moondeep that the first night for each of the party
 members joins, that umbra appears in their dreams,
@@ -3277,6 +3349,87 @@ for everyone else. Her lust cycle has begun, and it
 is being budgeted.
 
 ### 12.6 Sable — Brainwashed — the chapel, after the last office
+
+**The staging — Being seen (Owner ruling
+2026-11-27 06:11 PT).** The scene is staged as
+follows, on the beats as authored below; this
+passage governs the staging, the paragraphs govern
+the machinery.
+
+*The performance.* Her dream-ground first, and she
+fills it the way she fills every room: the chapel
+after the last office is hers alone, and she is
+mid-performance in it — impressive magic worked at
+declaration volume, big voice, big gestures, the
+black mage entirely herself at full volume, playing
+to an empty building the way she plays to a full
+one. This is the girl before anything touches her:
+loud, boisterous, unembarrassed, magnificent. The
+seduction and the teaching (§12.1, §12.3) ride on
+this ground; the performance is what the dream
+lets her be, entire, before it asks her anything.
+
+*The turn.* Umbra is there — in the choir's place,
+wearing Solenne's face, where the authored dream
+below finds her — and she has been there for the
+whole performance. What she says is not praise of
+the magic. Applause Sable could ride; she has
+ridden it all her life. The voice Acknowledges
+*her*: **"I see you."** It is the acknowledgment
+beat of this scene, and it lands where §1.3 says
+it lands: the performance collapses on the spot.
+The great voice stops mid-declaration. What
+replaces it is sudden and total — meekness,
+embarrassment, the load-bearing confidence gone
+out of her all at once, the flustered register
+(§1.3) with nowhere to hide inside her own dream:
+she has been *seen* — the true thing, seen — by
+the one voice that has heard her (delivery note,
+05:54 PT), and there is no volume that covers
+being known.
+
+*The approach.* Umbra comes to her out of the
+choir's place, unhurried, and puts **a finger on
+Sable's lips** — the lips the voice came out of,
+the instrument itself, touched and stilled — and
+**stares at her**, and holds the stare. The effect
+is immediate, and it is the scene's hinge: **silent,
+pliant, aroused, fascinated** — the loudest girl
+in the game gone quiet under a held gaze and one
+finger, the thinking already going elsewhere
+(§7.3's grammar, received instead of worked), her
+whole attention narrowed to the eyes holding hers.
+From inside this fascination she makes her embrace
+— her justification stands as authored below, the
+confessor's theology, hers, intact — and from
+inside it she answers the question as authored:
+*you do. Please.* The answer is the seal (§12.1);
+the finger is still on her lips when she gives it,
+and the mark awakens (§12.2) under the touch — the
+Acknowledgment carried into the mark by the hand
+that made it. The orgasm that breaks the dream,
+and the waking, stand as authored below.
+
+*What this is the beginning of.* The Owner names
+this moment the beginning of her brainwashing, and
+the design writes it in the canon's own terms: it
+is **ignition, not installation** (§12.2). The
+dream installs nothing (§12.1's guard, stated once
+for the whole class); nothing she agrees to here
+binds her waking life; her routes still open and
+close by the ordinary rules, and a refusal spoken
+in any later scene binds exactly as it ever did.
+What begins is the call's first touch on the girl
+whose hidden desire (§1.3) is precisely this — one
+voice, close and kind and certain, that empties
+her and does not give the thoughts back. The
+fascination is her desire answering, not a foreign
+thing placed in her; the mark is the signature the
+answer leaves; and the naming of what began here
+waits, as ruled, for §10.2's revelation, which
+re-names the mark as the call's. Blank is named in
+her teaching below as a station on the way — it is
+not reached here, and nothing here reaches it.
 
 **The dream.** The chapel in the one hour it is ever
 empty: after the last office, before the first, the
