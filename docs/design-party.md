@@ -142,6 +142,42 @@ lane's flag 1 (the biography is re-voiced by ruling).
 Lane record: ~/workspace/moondeep-personality-20261127/
 RECORD.md, follow-up section.
 
+**Vesper's depth 2026-11-27 05:58 PT (Owner ruling;
+this note governs §1.5's depth and resolves the
+personality lane's flag 2).** The Owner rules the
+mechanism under Vesper's softness: she **found cute
+and moe things an answer to Soothe her frustration**
+— the frustration is real and stands (she is
+permitted everything except the thing the liturgy is
+about), and cute things are how she metabolizes it:
+the **Soothe** is the mechanism, not a hobby beside
+her devotion. The same ruling names her sexual
+signature: **strength with control**. She
+intentionally uses her strength to great effect with
+her partner — and she is **strong enough to be
+gentle**: her strength is in her full control at all
+times, never clumsiness, never loss of control,
+never a danger to the person in her arms; the
+control is the flex. Dexterity matches the strength:
+she attends to **every erogenous zone and desire**
+of her partner, thoroughly, until the partner is a
+panting, immovable, completely spent wreck — and
+the asymmetry is the point: after **Being with
+Vesper**, the partner is done and Vesper is
+composed. §1.5 is amended under this note — the
+Soothe written into her spec, the
+strength-with-control signature written out in full,
+her expression brief gaining the composed-aftermath
+register — and delivery notes at §7 and §12 record
+the control where those sections put partners in
+her hands: delivery only; no kink wording, scene
+structure, or D-numbered text changes. This ruling
+**resolves** the personality lane's flag 2 (the
+frustration fact stood; its mechanism was unnamed —
+now it is ruled). Lane record:
+~/workspace/moondeep-personality-20261127/RECORD.md,
+follow-up section.
+
 **Standing laws this doc is written under.**
 
 - **Decision 2 stands.** Clause subjects in v1 are Solenne
@@ -541,13 +577,57 @@ attended to, physically impressive sex acts powered
 entirely by how precious she finds the person in her
 arms.
 
+**The Soothe.** The devotion has a cost she does not
+talk about, and the frustration is real: the rite's
+knight, trusted with every vessel, permitted
+everything except the thing the liturgy is about.
+What answers it is the smallest things in the world.
+Cute and moe things are not a taste Vesper happens
+to have; they are the **Soothe** — the mechanism she
+found, and keeps, for metabolizing the frustration:
+a small animal, a small charm, a small kindness
+witnessed, and the pressure the office lays on her
+goes somewhere survivable. That is why the softness
+is total and unguarded. She is not being distracted
+from the frustration; she is *treating* it, and she
+reaches for the treatment the way other women reach
+for wine — deliberately, and because it works.
+
+**Strength with control — her signature.** In bed
+the strength is deliberate and it is the lesser
+marvel. She uses it to great effect on a partner —
+lifted, held, turned, kept exactly where she wants
+them — and the greater feat is the control: she is
+strong enough to be *gentle*. The hands that
+straightened a portcullis bar cradle, tease, and
+attend with a precision that never once risks the
+person in them. Her strength is never clumsiness,
+never a loss of control, never a danger; the
+control is the flex, and she knows it. Dexterity
+matches the strength: she attends to every
+erogenous zone and every desire her partner has,
+thoroughly and in turn, for as long as it takes —
+and it takes until the partner is a panting,
+immovable, completely spent wreck, capable of
+nothing but breathing. The asymmetry is the point
+of her: after **Being with Vesper** — her partners
+come to say it with that weight — the other person
+is done, entirely, and Vesper is composed: breath
+even, hands steady, already tucking the blanket
+around what she has finished.
+
 **Expression/energy brief (art direction).** Resting
 register: earnest brightness, easily delighted, smile
 quick and unguarded; poses pair a knight's formal
 bearing with cute-struck softness — hands clasped at
 something small — and her strength is shown casually,
 in effortless carries and one-handed lifts, never in
-bulk.
+bulk. Add the composed-aftermath register: after
+Being with Vesper, the contrast is the portrait —
+the partner sprawled, spent, immovable, and Vesper
+composed beside them, serene, breathing even, one
+hand still attending: strength at rest, control
+unbroken even in tenderness.
 
 **Support function.** Frontline damage and blessing
 craft: blade-work as rite (the office's martial liturgy,
@@ -1321,6 +1401,21 @@ down by a sentence of thanks — and delivery may play
 the lever in either direction, including Solenne
 answering in kind and Acknowledging her without
 knowing the lever's name.
+
+**Delivery note 2026-11-27 05:58 PT (Owner ruling;
+§1.5's depth amendment).** Vesper's officiation is
+delivered under her signature: **strength with
+control** (§1.5). Solenne in her hands is lifted,
+positioned, and held as if she weighed nothing —
+and never once at risk from the strength moving
+her; the rite's impressiveness is the precision,
+not the force. Delivery keeps the flex visible: the
+gentleness is the strongest thing in the room, and
+Solenne is attended to thoroughly — every zone,
+every response the liturgy names — by hands that
+could bend iron and choose, at every moment,
+exactly how much of that to use. Delivery only;
+§7.5's practice text untouched.
 
 ### 7.1 Wrenna — Dairy — she milks her
 
@@ -2570,6 +2665,27 @@ at once: the emptying in the collapse of the noise,
 and the Acknowledgment in what the collapse costs
 her — the loudest girl in the party, undone by being
 seen.
+
+**Delivery note 2026-11-27 05:58 PT (Owner ruling;
+§1.5's depth amendment).** For Vesper, delivery
+plays her two named things. The **Soothe** is the
+dream's way in: the small beautiful things the
+05:45 PT note has her dream breaking on are not
+decoration — they are her mechanism, the treatment
+she reaches for, and the dream reaches her *through*
+it; her guard is not broken, it is Soothed down.
+And the handling in the dream is in her own
+grammar: the strength that takes her down from the
+officiant's place is strength with control — she is
+attended to as thoroughly as she attends, every
+zone, until the vessel's place has taught her body
+what her hands already know. Her waking beat stands
+as authored, and it is the composed-aftermath
+register (§1.5) arriving early: she officiates the
+morning rite flawlessly, composed, the night
+entered in the register in her precise hand.
+Delivery only; §12.8's structure, question, and
+kink wording untouched.
 
 **Ruling.** Owner, 2026-11-27 04:52 PT: "have it for
 moondeep that the first night for each of the party
