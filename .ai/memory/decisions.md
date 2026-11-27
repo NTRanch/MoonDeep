@@ -251,3 +251,48 @@
   Faith-priced direct vent would bypass the cost half of
   §13.3's paired boon+cost law — purification buys time, not
   absolution.
+- EMBODIMENT DYNAMICS — THE GENERAL PATTERN (2026-11-26
+  22:36 PT): Owner commission — "add in similar dynamics
+  to the milking for her aligned to the other kink
+  paths" — written as docs/design-contracts.md §15. The
+  §14 shape is stated abstractly as six elements:
+  threshold (embodiment, never a purchase), boon (an
+  embodied ability genuinely useful to her/party),
+  investment (Lust spend on stated axes; deepens the
+  boon, never buys out of the cost), need (use feeds
+  need pressure on the same track — a body state, not
+  marks), fixation (overuse fires an involuntary state
+  in the path's own arena, consuming her turn or scene
+  agency; D-1180 becoming, not damage), resolution (only
+  by the act completing; the player shortens it via an
+  interactive sequence fitted to the act; misses cost
+  only progress). Two standing laws: §14.6 generalized —
+  purification never vents any path's need, it slows
+  accrual only; and fixation never consents — a fixation
+  state signs and grants nothing, consent stays outside
+  (§13.6), with the Untouched vow suspending self-play
+  boons and enemy/world pressure following the §12.4
+  split. Paths covered: Service (boon: taking service as
+  an embodied action — steady wages and the Household /
+  Perfect Service party yield; axes quality and covers;
+  need: to be kept; fixation: the waiting, in Table/town
+  scenes — initiative consumed, kneeling/presenting —
+  because the craving's object is an order-giver and
+  battle already holds the track's chosen expression,
+  the Yield stance; resolution: the player issues the
+  household's orders in sequence) and Doll (boon: coming
+  on command into the Cum-Drunk Afterglow as a battle
+  action; axes potency and readiness; need: to be used;
+  fixation: the offering — a battle turn consumed by
+  fixated self-use/begging, and at the table the
+  dialogue narrowing seized by pressure, one state in
+  the track's two native arenas; resolution:
+  hold-and-release timing, orgasm control being the
+  track's training grammar; vow note: the self-play boon
+  suspends under Untouched, enemy/world pressure follows
+  §12.4). Dairy is §14, the worked exemplar, referenced
+  not duplicated. The tracks doc's shelf candidates
+  (Oral, Bondage, Exhibition, Feet) get no dynamics:
+  not yet paths — §15.4 makes the six-element pattern
+  their admission test at authoring time. Tuning for
+  §15 is listed once, globally, as open (§15.5).

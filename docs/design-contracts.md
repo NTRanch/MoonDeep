@@ -799,3 +799,247 @@ bypass around the cost half of §13.3's paired boon+cost law —
 the player would keep the boon and pay Faith to erase its
 cost. Purification buys time, not absolution: it can slow her
 becoming, and it cannot un-become the flesh.
+---
+## 15. Amendment 2026-11-26 22:36 PT — embodiment dynamics: the general pattern
+
+**Commission.** Owner, 2026-11-26 22:36 PT: "add in similar
+dynamics to the milking for her aligned to the other kink
+paths."
+
+§14 worked one route in full. This section states the shape
+it worked — the general embodiment dynamic — and applies it
+to the other kink paths. It adds no new systems: every
+element below is a law already in this doc, named once here
+so future tracks are authored against the pattern instead of
+re-deriving it.
+
+**Which paths.** §13.2 names the domains marks are of —
+sensation, exhibition, submission, and their kin — and
+defers the fixed track set to registry discipline at
+authoring time. The registry of record
+(design-conditioning-tracks.md §4, which this doc defers to
+throughout) fixes three paths: the **Dairy** track, the
+**Service** track, and the **Doll** track. Dairy is §14, the
+worked exemplar, and is not repeated here. This section
+covers Service (§15.2) and Doll (§15.3). The tracks doc's
+shelf candidates (its §4.5 — Oral, Bondage, Exhibition,
+Feet) are not yet paths: each waits for its own per-heroine
+hidden-desire line, and §15.4 states what the pattern will
+require of them when they are authored. No dynamics are
+authored for them here.
+
+### 15.1 The pattern — six elements and two standing laws
+
+Every kink path carries the same dynamic, in the same order:
+
+1. **Threshold.** Progression on the track (§13.2) crosses
+   an embodiment threshold (§13.3): what she has done
+   becomes something her body *is*. The unlock is an
+   embodiment effect of the track — never a shop skill,
+   never a Lust purchase.
+2. **Boon.** The threshold unlocks an embodied ability: an
+   action she holds in her body, genuinely useful to her
+   or her party. The boon is the threshold's first half.
+3. **Investment.** Once the ability exists, Lust buys
+   investment in it (§13.1's skills-and-upgrades spend),
+   on stated axes only. Investment deepens the boon. It
+   never removes, reduces, or exempts the cost — no spend
+   buys her out of her own body (§14.2's law, generalized).
+4. **Need.** Using the ability feeds a **need pressure**
+   on the same track. The act answers the moment and
+   teaches the body to expect the act. Need is a body
+   state, not a ledger quantity: it is not marks, and it
+   is not spent.
+5. **Fixation.** Overuse builds the pressure until it can
+   fire as an involuntary **fixation state** in the path's
+   own arena: her turn — or her agency in the scene that
+   arena holds — is consumed by the act, fixated. The
+   framing is §13.3's trance precedent and §13.6's law: a
+   turn lost to the body, becoming not damage (D-1180).
+   She is not penalized; she *wants* it, and the wanting
+   takes the turn. That is the problem, and it is also
+   the point.
+6. **Resolution.** The state resolves only by the act
+   completing. There is no resist roll and no shortcut out
+   of a live fixation state. While it runs, the player can
+   work her through it via an interactive sequence fitted
+   to the act — the rhythm-press milking of §14.4 is the
+   exemplar — and landing the sequence advances completion
+   and shortens the state; misses cost only the lost
+   progress, never damage or escalation.
+
+Two standing laws bind every path's dynamic:
+
+- **Purification never vents need (§14.6, generalized).**
+  §14.6 was ruled on the hucow track and applies to all of
+  them: purification (§13.4) burns marks, lowers the
+  track's level, and so slows accrual and lowers fixation
+  susceptibility going forward. Pressure already in the
+  body is vented only by the path's act — voluntary or
+  fixated — and decays slowly at rest. Purification buys
+  time, not absolution, on every path.
+- **Fixation never consents.** A fixation state consumes
+  her turn or her scene agency; it signs nothing, agrees
+  to nothing, and grants nothing to anyone. Consent
+  architecture stays outside the ledger (§13.6, §6) and
+  outside every fixation state: anything a scene would
+  have her agree to still waits for her, outside the
+  state, under the ordinary rules. And where a path's boon
+  is self-play, the Untouched vow suspends it with all
+  self-play (§13.5), while pressure sourced from enemies
+  or the world follows the §12.4 split — it still fires,
+  and feeds Temptation at the double rate.
+
+### 15.2 The Service track — service, and the waiting
+
+The Service track (tracks doc §4.2): the craving to be
+overpowered that matures into the craving to be kept. Its
+arena is the Table and the town — shifts, service,
+negotiation — because the craving's object is an
+order-giver in a household, and households are not
+battlefields. Battle already holds this track's chosen
+expression, the Yield stance: a tactic she elects, with a
+price and a payout. A fixation is not a tactic, so the
+fixation lives where the path lives.
+
+- **Threshold and boon.** At threshold, service becomes
+  something her body knows: she can **take service** as an
+  embodied action in any household setting — work a shift,
+  serve a table, attend a patron — drawing the track's
+  steady wages and its party yield (the tracks doc's
+  Household and Perfect Service benefits: cooking buffs,
+  upkeep, the buff for commands followed) without waiting
+  for a scene to offer the work. The game's econ backbone,
+  held in her hands and posture.
+- **Investment.** Two axes: **quality** — wage tier and
+  buff strength; and **covers** — patrons or tasks served
+  in one service.
+- **Need.** Each service feeds the need underneath the
+  craving's mature form: to be *kept* — taken in hand,
+  given orders in a household that is hers to serve.
+  Working answers the shift and sharpens the want the
+  shift cannot answer.
+- **Fixation — the waiting.** In a service or negotiation
+  scene, fired need consumes her agency in the scene: she
+  kneels, and at deep tiers presents (the track's own
+  disobedience acts), and waits to be told. She stops
+  bargaining, stops choosing; the scene continues around a
+  girl whose initiative is gone until the service
+  completes. Per the standing law above, the waiting
+  consents to nothing: it is her initiative that is taken,
+  not her agreement.
+- **Resolution — giving the orders.** The player works her
+  through it by issuing the household's orders as a
+  sequence, in the order her craving expects them: each
+  order given in sequence advances the service she is
+  fixated in, and completing the sequence completes the
+  service and ends the state. An order out of sequence
+  does not advance her and does not punish. There is no
+  ordering her *out* of it — a command to stop is not in
+  the sequence, because the craving is for the service
+  itself, and the state ends, as every fixation ends, by
+  the act completing.
+
+### 15.3 The Doll track — on command, and the offering
+
+The Doll track (tracks doc §4.3): the craving to be used,
+expressed — by that doc's own design — through the game's
+agency systems rather than its stats. Its fixation
+therefore takes agency wherever agency is being spent: it
+has two native forms, one per arena the track already
+lives in.
+
+- **Threshold and boon.** At threshold, the track's orgasm
+  conditioning becomes embodiment: she can come **on
+  command** and ride the orgasm into the Cum-Drunk
+  Afterglow (tracks doc §4.3) instead of the spent state —
+  as an action she holds, usable in battle: she uses
+  herself, and the party gets the Afterglow (speed,
+  morale) and, at readiness, a girl who is ready again at
+  once instead of finished.
+- **Investment.** Two axes: **potency** — the Afterglow's
+  magnitude and duration; and **readiness** — consecutive
+  uses before she is spent (the refractory period trained
+  away, deepened by spend).
+- **Need.** Each use feeds the need to be used. Her own
+  hands answer the moment and teach the body to expect
+  hands; the pressure is the difference between using
+  herself and being used, and it grows in the direction of
+  the craving.
+- **Fixation — the offering.** In battle, fired need
+  consumes her turn: fixated self-use, and at deep tiers
+  begging (the track's disobedience acts) — which, as the
+  tracks doc already rules, can land on an enemy's morale
+  instead of wasting the turn, if her CHA carries it: the
+  one fixation that can do accidental work. At the table,
+  the same state wears its dialogue form: her option set
+  seizes to the offer-and-please family (the track's
+  dialogue narrowing, taken by pressure) until the craving
+  is answered. Neither form makes her available to anyone:
+  the state consumes her turn or her choices, and grants
+  nothing — an enemy who exploits it acts under the
+  ordinary battle rules, not under anything the state
+  gives him (§13.6).
+- **Resolution — working her through it.** Orgasm control
+  is this track's training grammar, so the player's
+  sequence is a **hold-and-release timing** one: hold to
+  build her, release on the marker. Each clean release
+  advances her toward the orgasm that completes the
+  state; an early or late release costs only progress.
+  The state resolves only by her coming — the act
+  completing.
+- **Vow note.** The boon is self-play. Under the Untouched
+  vow it suspends with all self-play (§13.5): she cannot
+  build this pressure herself while the vow holds.
+  Pressure fed by enemy or world sources is not hers and
+  follows the §12.4 split — it can fire the offering, and
+  feeds Temptation at the double rate.
+
+### 15.4 The shelf — the pattern is the admission test
+
+The tracks doc's extension shelf (Oral, Bondage,
+Exhibition, Feet, and any later candidate) gains no
+dynamics from this section. When one is authored — after
+its per-heroine hidden-desire line exists, per the tracks
+doc's own rule — it is authored against §15.1 as a
+checklist: a threshold that is a pair, a boon worth using,
+investment axes that deepen and never exempt, a need the
+act itself feeds, a fixation in the path's own arena, and
+a resolution by completion with a player sequence fitted
+to the act. A candidate that cannot carry all six does not
+ship as a path; it stays flavour on another track. That is
+the nearest lawful form for every unauthored path, and the
+only one this section grants.
+
+### 15.5 Open tuning — undecided, labelled as such
+
+Tuning for §15 as a whole, decided per path when its
+content is authored, under the same registry discipline as
+§4 — not invented here:
+
+- Each track's need-pressure curve: feed per use, decay at
+  rest, and the level at which fixation can fire.
+- Trigger shape per path: probabilistic once pressure is
+  high, or deterministic at a pressure cap.
+- Investment steps on each path's axes, and whether
+  investment changes the need fed per use (carried open
+  from §14.5).
+- Each resolution sequence's timing: window tolerance, and
+  inputs to complete.
+- Whether a path's fixation can fire in a secondary arena,
+  and at what pressure premium. (Doll's two forms are
+  ruled above as one state in two arenas; whether
+  Service's waiting can ever take a battle turn is open,
+  and defaults to no.)
+- Cross-track pressure: whether one path's fixation bleeds
+  pressure onto another track, or tracks stay sealed.
+
+**Cross-references.** The pattern is §13.3's
+paired-threshold law, generalized from §14's worked route:
+Lust spends (§13.1), track marks (§13.2), purification
+(§13.4), the vow suspension (§13.5), consent outside the
+ledger and becoming-not-damage (§13.6), the no-venting
+resolution (§14.6). Track substance — acts, installs,
+skills, disobedience acts, endings — is the tracks doc's
+§4 throughout; this section adds the dynamic, and amends
+nothing there.
