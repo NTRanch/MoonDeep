@@ -565,6 +565,20 @@ reversed 22:23 PT; Decision 3 at §12.3; Decision 4 at §12.4;
 Decision 5 above). Decisions 6–12 of the 2026-11-26 walk
 belong to the architecture and art-bible docs, not this one.
 
+**Amendment note — 2026-11-27 04:22 PT (Owner ruling:
+party onboarding).** Decision 5's chapter set carries
+a second reading beside its citation one: the
+**Charter chapter is the game's onboarding chapter**.
+Under the ruling recorded in design-party.md §11,
+Solenne begins with exactly one party member, and the
+remaining members join one per chapter thereafter,
+each join introducing exactly one new system face —
+so the clause system of §§3–9 is taught to a party of
+two, and the systems of §§13–17 arrive at the pace
+the joins set. Party scope for clauses is unchanged:
+§12.2 as reversed governs (v1 clauses bind Solenne
+only). This note edits no decision above.
+
 ---
 
 ## 13. Amendment 2026-11-26 22:21 PT — the merged economy model (Decision 1)
