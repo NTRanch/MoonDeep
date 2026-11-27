@@ -684,6 +684,17 @@ boon that pays the enemy, a pregnancy that is a
 manifestation and never a child) carried entirely by the
 existing pattern.
 
+**Shelf proposals advanced — 2026-11-27 (PROPOSAL, not
+ruled).** The three remaining shelf candidates — *Oral*,
+*Exhibition*, *Feet* — are advanced through this template
+and contracts §15.1's six-element pattern, each with its
+per-heroine hidden-desire line for Solenne, in
+docs/design-setting.md §11. They are proposals awaiting the
+Owner's ratification, written in design-setting.md so this
+doc's ruled text stays untouched until a ruling lands; if
+the Owner admits any of them, its spec lands here under the
+Bondage/Breeding pattern above.
+
 ---
 
 ## 5. The Untouched Path — abstinence as hard mode (studio-specified)
