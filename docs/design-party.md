@@ -1919,3 +1919,248 @@ sections were already building.
   record for Owner confirmation: the revelation's
   placement band (Tempted-to-Instrument), and Solenne's
   secondhand-only knowledge of the revelations.
+
+## 11. Amendment 2026-11-27 04:22 PT — the start pair, staggered joins, and the acceleration rule (Owner ruling)
+
+**Ruling.** Owner, 2026-11-27 04:22 PT: "let's have
+solenne start with just one extra party member, a
+child hood friend that's long held a flame for
+solenne, and new party members get added to ease the
+player into managing them all. all kink paths still
+open and can progrss — they just then get accelerated
+once the new party member joins."
+
+Two choices inside this section are **Pax's, flagged
+for the Owner's confirmation** (recorded at the head
+of the lane record): the childhood friend is
+**Wrenna** (§11.1), and the join order is Petra,
+Tamsin, Sable, Vesper (§11.2). Either is a one-name
+or one-line change if the Owner rules otherwise;
+nothing else in the section changes shape.
+
+### 11.1 The start pair — Solenne and her childhood friend
+
+**The opening party is two.** Solenne begins the game
+with exactly one party member beside her. The other
+four of §1 are not absent from the world — §11.2
+places them in the valley, in their posts, unsworn —
+but the party the player manages, feeds, and answers
+for at the first rest screen is Solenne and one woman.
+
+**The friend is Wrenna** (Pax's pick, flagged above).
+The rationale is register and mechanics together: her
+caretaking is the warmest voice in the roster, her
+hands-on tending gives a long-held flame its daily
+shape without a word needing to be said, and the
+healer is the mechanically kindest first companion —
+her system face (§11.2) is care the player already
+understands before any kink system asks to be learned.
+
+**The flame.** Wrenna grew up with Solenne, and she
+has loved her since before either of them had a word
+for it — since before the moonwell, before the vow,
+before Umbra had a register to speak in. In the
+system's terms the flame is three things:
+
+- **It predates the call.** §10.1's call reached
+  Wrenna through the kink-match, as it reached all
+  five — but her *love* is not the call's work and
+  never was. She is the one member whose desire has
+  an **alibi**: it can be dated to before the curse
+  had any hold on either of them. The flame is hers
+  the way her hands are hers.
+- **It is not her hidden desire.** §1.1's
+  hidden-desire line and §7.1's instigator face are
+  unchanged and unamended: the flame is the love;
+  what conditioning surfaces underneath it is still
+  the wish to be on the other side of her own hands.
+  The flame explains why she came and why she stays;
+  it does not replace what Umbra finds in her.
+- **It re-reads §1.1.** She "asked to be it, twice" —
+  the infirmary line now carries both truths at
+  once, as §10.1 taught the whole roster to carry
+  them: she asked because she loved Solenne, and she
+  was called because she hums the note. Neither
+  cancels the other.
+
+**Her revelation is the cruelest variant.** §10.2
+gives every member one revelation; Wrenna's lands
+hardest precisely because of the alibi. For the other
+four, Umbra re-names a desire. For Wrenna, Umbra
+re-names *a love that was real first* — and claims a
+share of its credit anyway: *you would have come for
+her regardless; I only made sure regardless arrived.*
+The contracts guard stands exactly as written for
+her, and §10.2's law is repeated here because she is
+where it matters most: a realization is not
+agreement, the flame manufactures nothing, and her
+no still closes her route unpriced. What the
+revelation can do to Wrenna is only what §10.2 lets
+it do to anyone — accelerate an erosion whose feeds
+were already running. That it runs on the one love
+in the party that predates the curse is the design's
+cruelty, and it is deliberate.
+
+### 11.2 Staggered joins — one member, one lesson, at a time
+
+**The joins are staggered across the chapters** (§12
+of the contracts doc: Charter / Battle / Table /
+Body / World / Depth) so the player learns one
+member-system at a time instead of five at once. The
+start pair opens the Charter chapter; one member
+joins per chapter from Battle onward; Depth is
+join-free — the endgame runs on the full roster the
+player has finished learning. The order is **Pax's
+proposal, flagged** (see the head of this section),
+keyed to system complexity, gentlest lesson first:
+
+| Join | Chapter | The one new system face she teaches |
+|---|---|---|
+| *(start)* Wrenna | Charter | Care as a managed system: healing, craving relief, and the Dairy economy's handling — the gentle first lesson |
+| Petra | Battle | **The equity ledger itself**: expected shares (T-47), boon distribution, the camp economy — the second lesson is accounting for people |
+| Tamsin | Table | **Field control**: holding, rooting, the Anchorhold in battle — the first member whose presence and absence are tactical facts |
+| Sable | Body | **The subtle feeds**: witness pressure (§2.1), the voice-and-trance register, seduction recon — the least mechanical track arrives when the player can read quiet systems |
+| Vesper | World | **Rites and blessings**: blessing craft, sanctified ground, the Breeding endgame — the rite-keeper arrives when rites matter |
+
+**Called is not joined.** §9.1 and §10.1 already
+establish that the call gathered all five to the
+valley before the game opens. Joining is the second
+step, and the two are never conflated: before her
+join, a member is **present** — in her post, in the
+world, visible doing the work §1's support column
+names (Petra at the stores, Sable with the choir,
+Tamsin on the watch, Vesper at the rite office) — but
+**not sworn to Solenne's party**. She can be met,
+known, and watched; she cannot be fielded, fed from
+the ledger, or answered for.
+
+**Pre-join scope, stated plainly.** For an unjoined
+member: no equity share accrues (she is outside the
+T-47 denominator until she joins; the denominator is
+the sworn party, and §8's full-party reading applies
+from the moment the roster is complete); no bench
+temptation (she is not benched — benching is a state
+of members, §11.4); no recompense (there is no
+neglect of a woman the party has not yet taken up);
+and her §3 temptation arc has not started — its
+steadfast stage begins at her joining, with her
+§10.2 revelation pending inside it as §10.2 places
+it. Umbra's §16 conditioning aim at her likewise
+waits for the join: §16 works the sworn party, and
+the unjoined are the call's harvest, not yet the
+conditioner's.
+
+**Each join is a story event**, not a roster edit:
+the woman steps out of her post and into Solenne's
+party in a scene, at a chapter's turning, and the
+system face she teaches is introduced inside that
+scene's terms. What the scene contains is content's
+work; its placement and its one-lesson discipline
+are this section's.
+
+### 11.3 The acceleration rule — open from the start, faster once she is there
+
+**No track waits for its member.** All five kink
+paths (§15 of the contracts doc; §4 of the tracks
+doc) are open and can progress from the first day,
+fed at their base rates by everything that is not a
+party member: enemy pressure (the bestiary's feeds),
+world and table events, the longitudinal
+sensitivities growing in-domain (§17), and Solenne's
+own practice under the clause ledger. A reader who
+takes §11.2's staggering as five locked doors has
+misread it: the staggering rations *companions*, not
+paths.
+
+**Joining accelerates her path.** When a track's
+affinity member joins, the member-sourced feeds for
+that track switch on, all at once, as a set:
+
+- her **instigation** (§7) — Solenne's track now has
+  a dominant practitioner inside the party;
+- **witness pressure** (§2.1, proposal standing as
+  recorded there) keyed to her path;
+- **Umbra's conditioning aim through her** (§16) —
+  the neglected-member machinery now has her inside
+  it;
+- her **recompense risk** (§8), once benching exists
+  (§11.4);
+- her **revelation** (§10.2), pending in her arc
+  from the join.
+
+The acceleration is a **modifier on existing feeds,
+not a new gauge**: nothing in this section adds a
+quantity, a rate, or a multiplier. The member-sourced
+feeds run at the rates the existing sections and the
+tuning spec already own; "accelerated" names the
+observable fact that a path with its member sworn
+moves faster than the same path fed by the world
+alone, because it is fed from inside the party as
+well as outside it.
+
+**The warm-path join.** The rule has a consequence
+the design wants in the open: because no path waits,
+the player's Solenne can be well down a path before
+its member ever joins — and then the member arrives
+to a Solenne *already progressing in her kink*. The
+joiner does not bring Solenne the path; she finds it
+warm. Her discovery scene writes itself out of the
+existing parts: the professional's eye reading marks
+she did not make, need she did not feed, a depth she
+was called to cultivate already growing untended —
+and §10.3's communion, when it comes for that pair,
+is the taking-up of a cultivation already begun by
+the world, not its beginning. The later a member
+joins, the warmer her path may be; that gradient is
+the staggering's second, quieter lesson.
+
+### 11.4 Consistency — the cap, the bench, and the Charter chapter
+
+**The §8 cap bites late.** §8's active-four cap is a
+cap on *sworn members*: Solenne is always fielded,
+at most four members active beside her. Under this
+section's staggering, the sworn roster is two women
+at the Charter chapter (Solenne and Wrenna), three
+after Petra joins, four after Tamsin, five after
+Sable — under the cap at every step, with every sworn
+member active and nobody benched. **Benching first
+becomes possible when Vesper joins** and the sworn
+members reach five: from that rest point on, exactly
+one member is benched, and §8's machinery — bench
+temptation, recompense, the full-party denominator —
+runs as written. Before that point §8 is dormant,
+not contradicted: its denominator reading (the full
+party) means the sworn party of the moment, and it
+reaches the full five exactly when the roster does.
+An unjoined member is never "benched" (§11.2); the
+bench holds only the sworn.
+
+**The Charter chapter is the tutorial chapter.** The
+contracts doc's §12 fixed the chapter set; this
+section gives the Charter chapter its onboarding
+reading: it teaches the clause system to a party of
+two, with the kindest companion, before any later
+chapter's join adds a system to manage. A dated
+cross-reference note is recorded at §12 of the
+contracts doc; no decision text there is amended.
+
+**§4 stands open.** The D18 ending-depth item is
+untouched by this ruling, as it was by §§9–10: the
+start pair, the staggering, and the acceleration
+rule decide nothing about ending depth, and §4's
+question is recorded open exactly as it stood.
+
+### 11.5 What this ruling does not decide
+
+- **The two flagged choices** — Wrenna as the
+  childhood friend, and the join order — are Pax's
+  recommendation and proposal respectively, awaiting
+  the Owner's confirmation; either flips without
+  disturbing the rest of the section.
+- **All numbers stay with the tuning spec**: join
+  pacing inside chapters, base rates, the size of
+  the acceleration the member-sourced feeds produce
+  in practice. This section is structure only.
+- **Join-scene content** is unwritten here by
+  design; §11.2 fixes placement and discipline, not
+  scenes.
