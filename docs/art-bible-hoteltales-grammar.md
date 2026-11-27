@@ -25,6 +25,26 @@ is set by eye, one tier above the step that stops cutting it. The
 estate visual-evaluation doctrine: art is gated by expected-vs-seen
 comparison at judging size, never by numeric proxies alone.
 
+**Amendment 2026-11-26 22:28 PT — Decision 10 ruled:
+dollhouse scope for v1.** V1 carries one dollhouse
+composition — the town. The dungeon keeps its battle
+presentation; a dungeon cross-section dollhouse is deferred
+until the town form is proven. §6.1 is recorded resolved.
+
+**Amendment 2026-11-26 22:28 PT — Decision 11 ruled:
+layered grade.** Scenes ship as one plate per location plus
+grade-mixed layers — glow, shadow, accent, atmosphere — whose
+mix is driven by the duality value from the contracts economy
+(design-contracts.md §13, the corruption tracks); not two
+painted grades. Because the grade is a layer mix, it can move
+mid-scene. §6.2 is recorded resolved.
+
+**Amendment 2026-11-26 22:28 PT — Decision 12 ruled: marker
+style.** Map and dollhouse markers are miniature figures in
+MoonDeep's own proportions — not chibi heads. The estate's
+chibi form is a separate canonical model line and is not
+borrowed as UI shorthand. §6.3 is recorded resolved.
+
 ---
 
 ## 1. The observed grammar (evidence)
@@ -223,14 +243,39 @@ A scene, portrait set, or UI surface is admitted when:
    floor? Recommendation: town only — the dungeon's cross-section
    is a second composition and the town proves the form. Decider:
    Owner.
+   **RESOLVED 2026-11-26 22:28 PT (Decision 10), as
+   recommended:** v1 carries one dollhouse composition — the
+   town. The dungeon keeps its battle presentation; a dungeon
+   cross-section dollhouse is deferred until the town form is
+   proven.
 2. **Graded variants vs layered grade:** scenes can ship as two
    painted grades (Odette/Odile) or as one plate + grade-mixed
    layers. Recommendation: layered grade (Doc 3's model) — two
    painted grades double the plate budget for every location.
    Decider: Owner, with the shell lane's cost evidence.
+   **RESOLVED 2026-11-26 22:28 PT (Decision 11), as
+   recommended:** layered grade. One plate per location plus
+   grade-mixed layers — glow, shadow, accent, atmosphere —
+   whose mix is driven by the duality value from the
+   contracts economy (design-contracts.md §13, the
+   corruption tracks). Not two painted grades. Because the
+   grade is a layer mix, it can move mid-scene.
 3. **Chibi marker style:** the dollhouse markers in the reference
    are chibi heads; MoonDeep's marker set (head icons vs miniature
    figures) is unset. Recommendation: miniature figures in the
    game's own proportions — the estate's chibi form is a separate
    canonical model line and mixing it into the map invites
    confusion. Decider: Owner.
+   **RESOLVED 2026-11-26 22:28 PT (Decision 12), as
+   recommended:** the markers are miniature figures in the
+   game's own proportions. Not chibi heads: the estate's chibi
+   form is a separate canonical model line and is not borrowed
+   as UI shorthand.
+
+With Decision 12, §6 is fully resolved: Decisions 10–12 are
+all ruled. That completes the 2026-11-26 decision walk — all
+twelve Owner decisions are resolved across the contracts,
+architecture, and art-bible docs. The one open thread is
+Decision 6's final Slint pin, which remains conditional on
+the Torogao Mobile feasibility verdict (see
+docs/slint-android-architecture.md §5.1).

@@ -185,3 +185,27 @@
   under package ai.ntranch.moondeep; there is no version
   restart. Ruled ahead of the release-time decision the doc
   originally waited for.
+- DOLLHOUSE SCOPE — TOWN ONLY IN V1 (2026-11-26 22:28 PT):
+  Owner ruling on docs/art-bible-hoteltales-grammar.md §6.1.
+  Resolves §6.1. V1 carries one dollhouse composition, the
+  town. The dungeon keeps its battle presentation; a dungeon
+  cross-section dollhouse is deferred until the town form is
+  proven.
+- GRADE PRODUCTION — LAYERED GRADE (2026-11-26 22:28 PT):
+  Owner ruling on docs/art-bible-hoteltales-grammar.md §6.2.
+  Resolves §6.2. One plate per location plus grade-mixed
+  layers (glow, shadow, accent, atmosphere) whose mix is
+  driven by the duality value from the contracts economy
+  (design-contracts.md §13, the corruption tracks); not two
+  painted grades. Because the grade is a layer mix, it can
+  move mid-scene.
+- MARKER STYLE — MINIATURE FIGURES (2026-11-26 22:28 PT):
+  Owner ruling on docs/art-bible-hoteltales-grammar.md §6.3.
+  Resolves §6.3. Map and dollhouse markers are miniature
+  figures in MoonDeep's own proportions. Not chibi heads:
+  the estate's chibi form is a separate canonical model line
+  and is not borrowed as UI shorthand. With Decisions 10–12,
+  all twelve Owner decisions of the 2026-11-26 walk are
+  resolved; the one open thread is Decision 6's final Slint
+  pin, conditional on the Torogao Mobile feasibility
+  verdict.
