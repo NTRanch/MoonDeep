@@ -32,6 +32,27 @@ ledger mechanics and drops the holder/resister geometry. Clauses accrue
 because she — one of her — wants more. Renegotiation is outgrowing.
 Removal is graduation, not escape.
 
+**Amendment 2026-11-26 22:21 PT — Decision 1 ruled: the merged
+economy model.** The Owner adopted the merged model ("Adopt the
+merged model"), superseding the Desire/Resolve economy this doc
+originally specified. In summary: **Lust** is the single spendable
+wanting-side currency (the **Desire** wallet is retired); **Faith**
+is the vow-side currency and absorbs **Resolve** (retired);
+**Corruption** is formalized as a ledger of marks in per-domain
+tracks with paired boon/cost embodiment thresholds. Amendment notes
+mark §5, §6, §8, and §11 in place; §12.1 is recorded resolved; §13
+carries the full spec and governs where the two could be read two
+ways.
+
+**Amendment 2026-11-26 22:22 PT — Decision 2 ruled: party scope.**
+Party members carry clauses from game start, driven by generic
+(template) desire lines; the Odette-only v1 scope is overruled.
+§12.2 is recorded resolved; §3's subject field is amended.
+
+**Amendment 2026-11-26 22:22 PT — Decision 3 ruled: imprint
+timing.** Imprint clauses are offered at the town harvest moment,
+not at fight end. §12.3 is recorded resolved.
+
 ---
 
 ## 1. Purpose
@@ -85,7 +106,8 @@ to runtime entries by the `contracts` module (§7). The record shape:
 { id            stable slug, estate-original (e.g. "odile-first")
   chapter       one of the fixed chapters below
   proposer      Odile | Odette | World
-  subject       Odette (v1; party subjects are Open Decision 2)
+  subject       Odette or a party member (party scope from game
+                start — Decision 2, ruled 2026-11-26 22:22 PT; §12.2)
   trigger       one trigger-class instance (§4) + parameters
   restriction?  at most one restriction (§4)
   obligation    one obligation-class instance (§4.2) + parameters
@@ -192,6 +214,14 @@ the envelope can still be signed if Odette pays the difference in
 Desire/Resolve — wanting more than the moment affords is allowed; it is
 simply *paid for in the open* (P3).
 
+> **Amendment 2026-11-26 22:21 PT (Decision 1, §13):** the
+> Desire/Resolve envelope described above is superseded. Envelopes
+> are denominated in **Lust** — the single spendable wanting-side
+> currency — or in **Faith** while the vow holds; above-envelope
+> differences are paid in Lust (or Faith). The Desire wallet and
+> Resolve are retired (§13.5). The envelope mechanics themselves —
+> face-value signing inside, paid difference above — are unchanged.
+
 **Counter-proposals.** On any proposal, the other side answers with up
 to **3 counter-proposals** drawn from its pool, filtered (not already
 live, gates met, restriction satisfied today) and required to land in a
@@ -213,6 +243,10 @@ META clause may draft its successor in the same negotiation. A clause
 that is **subsumed** by a newly signed clause (the new clause's trigger
 and obligation strictly cover it) graduates automatically at no cost —
 she did not shed it; she outgrew it into the larger term.
+
+> **Amendment 2026-11-26 22:21 PT (§13):** strike costs are paid in
+> Lust, or in Faith while the vow holds; the 2× asymmetry and free
+> subsumption graduation are unchanged.
 
 ## 6. Behavior — enforcement, the ledger log, and the vow
 
@@ -271,6 +305,13 @@ it holds:
   clause, signed by the break itself — the one clause in the game
   Odette does not sign, and the ledger says so.
 
+> **Amendment 2026-11-26 22:21 PT (§13):** Resolve is retired,
+> absorbed into Faith. Everywhere this section and the tracks doc's
+> vow arithmetic say Resolve, read Faith: the break empties the
+> Faith reserve, and while the vow holds Faith — not a separate
+> Resolve stack — is the economy's denomination. The arithmetic is
+> unchanged.
+
 **Consent architecture is outside the ledger.** The player's ability
 to decline any proposal, veto Odile's initiation, end any session, and
 (the ache precedent, per the adaptation map) stop — is never a clause,
@@ -318,8 +359,8 @@ grammar's shape carried over as a starting point, not a sourced number.
 | Counter-proposals per negotiation | ≤3 | Grammar † |
 | Counter window anchor | proposal value × context factor (factor set by calling event) | Grammar † |
 | Ledger log cap | last 100 entries | Grammar † |
-| Negotiation envelope | per-scene, set by calling event in tuning | Estate |
-| Desire earning | sessions / craving satisfaction / Depth milestones — rates in tuning | Estate; see Open Decision 1 |
+| Negotiation envelope | per-scene, set by calling event in tuning | Estate; denominated in Lust, or Faith under the vow (§13) |
+| Lust earning | sessions / craving satisfaction / Depth milestones / acts — rates in tuning | Estate; supersedes the former 'Desire earning' row — Amendment 2026-11-26 22:21 PT (§13); Decision 1 resolved |
 | Presentation queue | current / next / queued / enforcement-day | Grammar's costume machinery, translated |
 
 ## 9. The starter clause registry (estate-original)
@@ -391,7 +432,7 @@ What a finished `contracts` story shows, headless, in core tests:
   ABILITY (×0.4), strike at 2×; negotiation window asymmetry and the
   ≤3 counter cap; RESOURCE top-up when the obligation pool runs dry.
 - Vow lifecycle: suspension on swearing, revival and the break clause
-  on the next-rest Resolve failure, exact Temptation/Resolve figures
+  on the next-rest Resolve failure, exact Temptation/Faith figures (Resolve read as Faith per the 2026-11-26 22:21 PT amendment, §13)
   matching the tracks doc §5 arithmetic.
 - WHILE apply/revert, including strike-while-active running the revert
   first; fizzle logging with typed reasons; ledger cap at 100 with
@@ -401,22 +442,170 @@ What a finished `contracts` story shows, headless, in core tests:
 
 ## 12. Open decisions
 
-1. **Desire: stored currency or derived readout?** The envelope needs
-   a spendable quantity. Recommendation: *stored* — earned in
-   sessions, craving satisfaction, and Depth milestones; spent on
-   above-envelope signings and strikes; shown on the Body & Tracks
-   wheel beside Resolve. A derived readout cannot be *spent*, and
-   spending is the mechanic. Decider: Owner.
-2. **Party scope.** v1 clauses bind Odette only (mirrors roadmap Fork
-   C and tracks doc fork 3). Party members get clauses only when each
-   has her per-heroine hidden-desire line, per the studio rule.
-   Decider: Owner, before the S6-equivalent brief.
-3. **Imprint clause timing.** Recommendation: offered at the town
-   *harvest* moment (the hypnosis doc's flow), not at fight end — a
-   fight's aftermath is not a negotiation table. Decider: Owner.
+1. **Desire: stored currency or derived readout? — RESOLVED
+   2026-11-26 22:21 PT (Owner: "Adopt the merged model").** As
+   originally posed: the envelope needs a spendable quantity;
+   recommendation was *stored* Desire — earned in sessions, craving
+   satisfaction, and Depth milestones; spent on above-envelope
+   signings and strikes; shown on the Body & Tracks wheel beside
+   Resolve — on the ground that a derived readout cannot be
+   *spent*, and spending is the mechanic. The ruling supersedes
+   the question's terms: under the merged model (§13) the separate
+   Desire wallet is retired — **Lust** is the single spendable
+   wanting-side currency, **Faith** absorbs Resolve, and
+   **Corruption** is a tracked ledger of marks in per-domain
+   tracks. Decisions 2 and 3 were ruled the same evening
+   (§12.2, §12.3, 22:22 PT); Decisions 4–5 below are unaffected.
+2. **Party scope — RESOLVED 2026-11-26 22:22 PT (Owner ruling:
+   party clauses from the start, with generic desire lines).** As
+   originally posed: v1 clauses bind Odette only (mirroring
+   roadmap Fork C and tracks doc fork 3), with party members
+   getting clauses only when each has her per-heroine
+   hidden-desire line, per the studio rule; decider was the Owner,
+   before the S6-equivalent brief. The ruling **overrules the
+   Odette-only v1 scope**: party members carry clauses from game
+   start, driven by **generic (template) desire lines** rather
+   than per-heroine authored hidden-desire lines. A party member's
+   generic desire line is her P2 warrant in template form.
+   Per-heroine authored lines remain a later deepening of the same
+   mechanism, not a v1 gate. §3's subject field is amended
+   accordingly.
+3. **Imprint clause timing — RESOLVED 2026-11-26 22:22 PT
+   (Owner ruling: town harvest).** As originally posed, with the
+   recommendation the ruling adopts: imprint clauses are offered
+   at the town *harvest* moment (the hypnosis doc's flow), not at
+   fight end — a fight's aftermath is not a negotiation table.
+   §5's World-proposer text already describes the harvest flow
+   and stands as written.
 4. **Clause-sourced disobedience under the vow.** Recommendation:
    self-sourced entries suspend with all self-play; enemy/world-sourced
    entries still fire and feed Temptation double. Decider: Owner.
 5. **Chapter set and order.** Charter / Battle / Table / Body / World /
    Depth as proposed in §3; every § citation in every UI uses this
    order. Decider: Owner (cheap now, expensive after content ships).
+
+---
+
+## 13. Amendment 2026-11-26 22:21 PT — the merged economy model (Decision 1)
+
+**Ruling.** Owner, 2026-11-26 22:21 PT: "Adopt the merged model."
+This section supersedes §12.1's question and the Desire/Resolve
+economy assumed by §5, §6, §8, and §11 as originally written. The
+earlier text stands in place, marked by amendment notes; where it
+and this section could be read two ways, this section governs.
+Decisions 4–5 in §12 are unaffected; Decisions 2 and 3 are
+resolved at §12.2 and §12.3 (22:22 PT, same evening).
+
+### 13.1 Lust — the one wanting-side currency
+
+**Lust** is the single spendable currency on the wanting side. She
+earns it by wanting honestly: sessions, craving satisfaction, Depth
+milestones, and acts. It is spent on:
+
+- above-envelope signings (the §5 envelope mechanics are unchanged;
+  the envelope is now denominated in Lust),
+- strikes, at the §5 rate of 2× the clause's current value,
+- skills and upgrades,
+- NPC lustful shortcuts: a lustful act offered in place of a steep
+  price or a required quest. The shortcut is a real alternative,
+  priced in the open like everything else (P3) — and it writes
+  corruption marks for what the act was (§13.2).
+
+The separate **Desire** wallet is retired (§13.5): a second
+spendable wanting-number beside Lust was a hat on a hat. Lust and
+Faith are the two currencies shown on the Body & Tracks wheel.
+
+### 13.2 Corruption — a ledger of marks in tracks
+
+Corruption is not a currency and is never spent or traded. It is a
+**ledger of marks in per-domain tracks** — sensation, exhibition,
+submission, and their kin; the track set is design tuning, fixed by
+the same registry discipline as §4 when content is authored, not by
+this amendment. Every lustful act and every Lust spend writes marks
+into the track(s) of *what the act was*: the ledger remembers the
+shape of her wanting, not just its amount. This is §1's law —
+corruption is a ledger, never a scalar — given its data form.
+
+Track composition drives:
+
+- **Kink-path progression:** each track is a path; marks advance
+  it, and thresholds on it unlock its content (§13.3).
+- **Ending availability:** endings read the *pattern* of the
+  ledger — the composition across tracks — never a raw count of
+  marks or clauses. The §7 no-count-gating law stands untouched:
+  no ending is gated on how much, only on the shape of how she
+  spent.
+- **Clause pools and proposers:** which clauses and which
+  proposers surface is read from track composition, alongside the
+  Depth and tier gates already in §5.
+- **The Odette/Odile scene grade:** the duality's presentation
+  grade (art bible) is driven by track composition.
+- **Control Share:** track composition is an input to Odile's
+  share of agency, alongside which clauses are live (§1).
+
+### 13.3 Embodiment thresholds — every threshold is a pair
+
+Each corruption track carries **embodiment thresholds**: points
+where what she has done becomes something her body *is*. Every
+threshold is a **pair — one boon and one cost, landing together.**
+No threshold is pure upside and none is pure punishment; the body
+keeps the score in both directions.
+
+Canonical example (sensation track): increased breast sensitivity.
+Boon: her Lust accrual rate rises — she generates her own fuel
+faster. Cost: her battle trigger susceptibility rises — certain
+hits and field effects can trigger her mid-battle, costing a turn
+to trance. Both halves are the same fact about her body, read by
+two systems.
+
+### 13.4 Faith — the vow currency and the power battery
+
+**Faith** is the spendable currency of the vow side, earned by
+discipline: rites, kept vows, prayer. Faith does double duty, and
+the double duty is the design:
+
+- **Faith is the battery behind her warrior-monk power.** Her
+  abilities scale with her current Faith reserve; a full reserve
+  is full strength.
+- **Faith is spent on purification rites** that burn corruption
+  marks off the §13.2 ledger. Purification is the only way marks
+  come off, and it is never free in the way that matters: every
+  point of Faith spent purifying is a point no longer backing her
+  power, so she is weaker — a subtler, harder game — until the
+  reserve is rebuilt by discipline. The economy is the difficulty
+  dial, and the player turns it themselves.
+
+### 13.5 Retirements: Desire and Resolve
+
+- **Desire (the wallet) is retired.** Lust (§13.1) is the wanting
+  side's only spendable quantity. The word survives where it names
+  wanting itself (P2, the hidden-desire lines); it names no
+  currency.
+- **Resolve is retired, absorbed into Faith.** Every reference to
+  Resolve in this doc and in design-conditioning-tracks.md — the
+  vow stacks, the next-rest check, the morning-after state — now
+  reads as Faith, with the arithmetic unchanged: the break empties
+  the Faith reserve; Temptation is untouched.
+- **Under the Untouched vow** (the §6 constitutional clause,
+  unchanged): no Lust is earned or spent from self-play, and
+  self-sourced clause entries suspend with all self-play, exactly
+  as before. Faith carries the whole economy: envelopes denominate
+  in Faith, strikes are paid in Faith, and partner-/enemy-sourced
+  entries still fire and feed Temptation at the double rate.
+
+### 13.6 What survives, stated plainly
+
+- **Consent architecture stays outside the ledger** (§6): never a
+  clause, never priced, never gated. Estate safety law outranks
+  the grammar, as before.
+- **Marks are written by her choices and framed as becoming, not
+  damage** (D-1180, §1 head): there is no breaking arc; corruption
+  tracks record what she reached for.
+- **Corruption itself is never spent or traded.** Only Faith burns
+  it down (§13.4), at the price stated there.
+- **The clause value formula is unchanged** — value = triggerWeight
+  × Π restrictionFactors (0.5 each) × Σ obligationWeights, with
+  denial-form ABILITY at 0.4× grant. What changed is only the
+  denomination of its costs: envelopes, above-envelope differences,
+  and strikes are paid in Lust, or in Faith while the vow holds.
+  Subsumption still graduates free; striking still costs 2×.

@@ -105,3 +105,27 @@
   (6) package/version continuity is a release-time concern.
   First buildable slice: T1-S, the torogao-android spike in
   the Torogao tree (branch pax/torogao-android-spike-20261126).
+- CONTRACTS ECONOMY — MERGED MODEL (2026-11-26 22:21 PT):
+  Owner ruling on design-contracts.md §12.1, in the Owner's
+  words: "Adopt the merged model". Resolves §12.1. The
+  Desire/Resolve economy is superseded: Lust is the single
+  spendable wanting-side currency (the Desire wallet is
+  retired); Faith absorbs Resolve and doubles as the battery
+  behind Odette's warrior-monk power; Corruption is a ledger
+  of marks in per-domain tracks with paired boon/cost
+  embodiment thresholds; purification is Faith spent to burn
+  marks, bought with strength. Full spec:
+  docs/design-contracts.md §13 (Amendment 2026-11-26 22:21 PT).
+- PARTY SCOPE — CLAUSES FROM THE START (2026-11-26 22:22 PT):
+  Owner ruling on design-contracts.md §12.2. Resolves §12.2.
+  The Odette-only v1 scope is overruled: party members carry
+  clauses from game start, driven by generic (template) desire
+  lines rather than per-heroine authored hidden-desire lines.
+  Per-heroine authored lines remain a later deepening, not a
+  v1 gate. Recorded at docs/design-contracts.md §12.2; §3's
+  subject field amended.
+- IMPRINT CLAUSE TIMING — TOWN HARVEST (2026-11-26 22:22 PT):
+  Owner ruling on design-contracts.md §12.3. Resolves §12.3.
+  Imprint clauses are offered at the town harvest moment, not
+  at fight end — adopting the doc's recommendation as written.
+  §5's World-proposer harvest flow stands unchanged.
