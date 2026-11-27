@@ -1775,6 +1775,23 @@ guardrails (§16.7), and the open party-side question
 (design-party.md §4) are exactly where they were — this
 amendment is scoped to Solenne, as the ruling is worded.
 
+**Amendment note 2026-11-27 03:59 PT (Owner ruling;
+cross-reference only — the text above is not amended).**
+The trigger channels for overwhelm are not enemy-only.
+Under the instigator-face ruling (design-party.md §7),
+a party member's instigation **in her own domain** — the
+milking by Wrenna's hands, Petra's order, Sable's voice,
+Tamsin's holding, Vesper's conducted rite — reads
+against the same erosion thresholds as an enemy trigger
+and, past them, overwhelms the same way: the act
+completes, the craving loop feeds back, both quantities
+compound. The channel differs; the ledger it reads is
+Solenne's, and it is the same ledger. This note extends
+no threshold, invents no magnitude (tuning owns them,
+as above), and touches no party member: §16.7's law for
+members stands as the scope note there and the 03:59 PT
+note after it record.
+
 ---
 ## 16. Amendment 2026-11-26 22:46 PT — Umbra's conditioning: the corrupter is her
 
@@ -1986,6 +2003,32 @@ still shapes desire and opportunity, is still not mind
 control, and still never overrides a refusal. The
 party-side ending-depth question (design-party.md §4)
 remains open on its own terms.
+
+**Amendment note 2026-11-27 03:59 PT (Owner ruling;
+cross-reference only — this section's text is not
+amended).** The Owner's party rulings of this date give
+each party member an **instigator face** (design-party.md
+§7): she is the dominant of her affinity kink with
+Solenne as the sub, alongside her hidden desire to
+receive it. Recorded here because §16 is where the
+system rule lives: the instigator face is conditioning's
+**visible instrument** — Umbra aims the members'
+instigator faces at Solenne — and it changes nothing in
+this section's law. Members instigate through their own
+desire; the aiming is opportunity, which is §16's own
+word for what conditioning arranges; every instigator
+scene remains a §16.4 scene (chosen, declinable), and a
+member's refusal still closes her route unpriced.
+Solenne's side of an instigator scene runs on her track
+machinery, never on member compulsion. One join is
+cross-referenced at §15.9 (amendment note there): at
+deep reason erosion a member's in-domain instigation is
+a trigger channel for overwhelm, as an enemy trigger is.
+The companion ruling — an active party of four with
+bench temptation discharging as recompense — is
+design-party.md §8 and amends no rule in this doc. The
+party-side ending-depth question (design-party.md §4)
+remains open; neither ruling decides it.
 
 ### 16.8 Open tuning — undecided, labelled as such
 
