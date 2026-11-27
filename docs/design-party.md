@@ -265,6 +265,39 @@ this note. Lane record:
 ~/workspace/moondeep-personality-20261127/
 RECORD.md, follow-up section.
 
+**The Sable exception — her dream may train
+2026-11-27 06:39 PT (Owner ruling; this note
+governs §12.1's guard and §12.6's staging).** The
+Owner resolves, in the same hour it was put, the
+D18 scope question flagged at 06:38 PT: **amend
+the guard for Sable — her dream may train; the
+desires are verifiably hers, so in-dream
+suggestion carries into waking.** §12.1's guard
+gains a Sable-scoped exception, written where the
+guard is stated: what Umbra suggests to Sable in
+§12.6's dream — the heightened and edged pleasure,
+the call-and-response commands, the permission to
+train Solenne — **carries into her waking life**.
+The ground is §1.3's canon: both desires the
+training works — to be fully controlled and only
+obey; to have someone hang on her every word — are
+lifelong and pre-existing, verifiably hers, and
+nothing foreign is installed; the guard's purpose
+is honored by the exception, not breached by it.
+The guard stands **unchanged** for Wrenna, Petra,
+Tamsin, and Vesper, and for Solenne: their dreams
+install nothing and bind nothing in waking life.
+§12.2's ignition vocabulary stands for all five;
+Sable's exception is named as hers at §12.1 and at
+§12.6, whose flagged note is replaced by this
+ruling's record and whose closing passage is
+adjusted to match: for Sable, the mark's awakening
+carries the training with it. §4's ending-depth
+item is not this ruling and remains open on its
+own terms. Lane record:
+~/workspace/moondeep-personality-20261127/
+RECORD.md, follow-up section.
+
 **Standing laws this doc is written under.**
 
 - **Decision 2 stands.** Clause subjects in v1 are Solenne
@@ -1569,6 +1602,20 @@ Solenne hanging on her every word is the fantasy
 the dream showed her, and every session is her
 living inside it. Delivery only; §7.3's practice
 text untouched.
+
+**Delivery note 2026-11-27 06:39 PT (Owner ruling;
+the Sable exception).** The seeding the 06:38 PT
+note describes is, for Sable, stronger than
+seeding: under the exception ruled at §12.1's
+guard, the dream's training **carries into her
+waking life**. Her talk-down is therefore not a
+talent she discovers but a training she *has* —
+present from her first waking scene, in her hands
+the way it was in Umbra's — and delivery plays it
+as fluency, not aptitude: she has done this
+before, from the other side, in the chapel of her
+own dream. Delivery only; §7.3's practice text
+untouched.
 
 ### 7.1 Wrenna — Dairy — she milks her
 
@@ -2884,6 +2931,16 @@ scope question is the Owner's, as its own item,
 and the guard's text stands unamended here.
 Delivery only.
 
+**Delivery note 2026-11-27 06:39 PT (Owner ruling;
+the Sable exception).** The scope question flagged
+in the 06:38 PT note is resolved: the guard is
+amended **for Sable only** (§12.1), her dream may
+train, its suggestions carry into her waking life,
+and the flagged note at §12.6's staging passage is
+replaced by the ruling's record. The other four
+dreams are untouched by the ruling and stand under
+the guard exactly as before. Delivery only.
+
 **Ruling.** Owner, 2026-11-27 04:52 PT: "have it for
 moondeep that the first night for each of the party
 members joins, that umbra appears in their dreams,
@@ -3000,6 +3057,46 @@ is exactly as binding as it ever was. The dream is an
 event that happens to her wanting. It is not a
 contract, and the consent architecture stays outside
 it as it stays outside the ledger (§13.6).
+
+**The exception — Sable (Owner ruling 2026-11-27
+06:39 PT).** The guard above stands for the class,
+with one named exception, and the exception is
+written here, where the guard lives, because it is
+an amendment of the guard and not a footnote to a
+scene. **For Sable, the dream may train.** What
+Umbra suggests to her inside §12.6's dream — the
+heightened pleasure, the slight touches that bring
+her to the edge, the call-and-response permission
+to make Solenne surrender to her voice — **carries
+into Sable's waking life**: she wakes with the
+training in her, as disposition and as craft, and
+§7.3's practice is its waking exercise. The ground
+of the exception is the guard's own purpose. The
+guard exists so that nothing **foreign** is
+installed in a girl — no desire she does not own,
+no agreement manufactured for her. In Sable's dream
+there is nothing foreign to install: both desires
+the training works are **verifiably hers**, lifelong
+and pre-existing, ruled as canon at §1.3 — the
+craving to be fully controlled, so that all she has
+to do is obey, and its mirror, the craving to have
+someone hang on her every word. Suggestion that
+works only a girl's own desires, in her own dream,
+toward her own wanting, does not breach §16.7's law
+or the studio narrative rule; it is their limiting
+case, and the Owner rules it inside the design. The
+exception is **hers alone**: for Wrenna, Petra,
+Tamsin, and Vesper the guard stands exactly as
+stated above — their dreams install nothing, train
+nothing, and bind nothing in waking life — and it
+stands for Solenne, who is in no dream, entire.
+What the exception does not touch: §16.7's refusal
+law in waking life (a refusal Sable speaks awake
+binds exactly as it ever did; the training shapes
+her wanting and her craft, it does not hold her
+mouth), §12.2's mark mechanics, and §4's open
+ending-depth item, which this ruling does not
+decide.
 
 **The middle is the teaching** (§12.3): held inside
 the seduction, Umbra turns the act into instruction —
@@ -3650,14 +3747,25 @@ is suddenly, radiantly, barely holding still.
 
 *What this is the beginning of.* The Owner names
 this moment the beginning of her brainwashing, and
-the design writes it in the canon's own terms: it
-is **ignition, not installation** (§12.2). The
-dream installs nothing (§12.1's guard, stated once
-for the whole class); nothing she agrees to here
-binds her waking life; her routes still open and
+the design writes it in the canon's own terms —
+terms the Owner amended for Sable within the hour
+(the ruling recorded below; the exception stated
+at §12.1's guard). For the class, the beginning is
+**ignition, not installation** (§12.2). For Sable
+it is ignition **and** training: what Umbra
+suggests to her in this dream **carries into her
+waking life** — the edged pleasure, the answered
+commands, the permission to train Solenne — because
+both desires the training works are verifiably hers
+(§1.3) and nothing foreign is installed. **The
+mark's awakening carries the training with it:**
+she does not wake merely wanting, the way the other
+four wake; she wakes *taught*, and §7.3 is where
+the teaching is spent. Her routes still open and
 close by the ordinary rules, and a refusal spoken
-in any later scene binds exactly as it ever did.
-What begins is the call's first touch on the girl
+in any later scene binds exactly as it ever did
+(the exception states its own limits, §12.1). What
+begins is the call's first touch on the girl
 whose hidden desire (§1.3) is precisely this — one
 voice, close and kind and certain, that empties
 her and does not give the thoughts back. The
@@ -3669,28 +3777,27 @@ re-names the mark as the call's. Blank is named in
 her teaching below as a station on the way — it is
 not reached here, and nothing here reaches it.
 
-**Flagged — the guard interaction, recorded
-plainly (2026-11-27 06:38 PT).** The middle staged
-above goes further than the ignition reading the
-passage above closes with, and the distance is
-stated here rather than smoothed. Umbra does not
-only answer Sable's desire in this dream; she
-**suggests** to her — pleasure heightened and
-edged by suggestion, slight touches potentiated
-by a voice — and she **trains** her, in call and
-response, toward training Solenne in her turn.
-§12.1's guard states that the dream installs
-nothing and that nothing agreed in a dream binds
-waking life. Whether in-dream suggestion of this
-depth, worked entirely on desires that are
-verifiably the girl's own (§1.3), sits inside that
-guard or amends it is a **D18 scope question**,
-and it is put to the Owner as its own decision
-item. The scene is written as ruled; the guard's
-text is not amended here, and the ignition
-framing above is not silently widened. Until the
-Owner rules, the interaction stands in the open,
-in this note.
+**The guard, amended for Sable — the record
+(Owner ruling 2026-11-27 06:39 PT).** This passage
+carried, from its authoring at 06:38 PT until this
+ruling, a flagged note stating the interaction
+plainly: the middle above contains in-dream
+suggestion and training, beyond the ignition-only
+reading, and the D18 scope question was put to the
+Owner as its own decision item. The Owner resolved
+it in the same hour, in substance: **amend the
+guard for Sable — her dream may train; the desires
+are verifiably hers, so in-dream suggestion carries
+into waking.** The amendment is written where the
+guard lives (§12.1), the staging's closing passage
+above is adjusted to match, and the flag is
+withdrawn as answered — not struck as if it had
+never stood: the question was real, and it is the
+ruling, not the staging, that moved the guard. For
+the other four members the guard stands unchanged,
+and §12.2's ignition vocabulary stands for all
+five, with Sable's exception named as hers at
+§12.1 and here.
 
 **The dream.** The chapel in the one hour it is ever
 empty: after the last office, before the first, the
