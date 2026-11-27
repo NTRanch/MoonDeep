@@ -209,3 +209,31 @@ CANDIDATE; keeper-chain records are in the Ardor tree
 the Owner's ruling on the round-2 anchors. They are NOT run yet** —
 both derive from the anchor of record, and the round-2 anchors are
 unruled.
+
+## Update 2026-11-26 (late evening) — outfit ruling + round-3 revision
+
+Owner ruling 2026-11-26 22:01 PT on the round-2 anchors: **NOT
+ADMITTED**. The same ruling replaces the outfit canon: the long
+flowing gown is **superseded** by religious cloth in a
+**WARRIOR-MONK register** (the Owner's refinement, same minute —
+martial cut: fitted tabard/surplice panels, sash or rope belt,
+wrapped forearms/legs, prayer-bead/rosary elements, reinforced
+seams/trim; not a conventional nun's habit). Terms: bust **H cup,
+firm**, covered by her top with her exact body shape readable
+through the skin-tight cloth; **matte woven cloth only** (the
+round-2 latex register is cured by wording, not by more gloss);
+**clear garter signs** on her legs; a **micro thong under the
+religious cloth**, shown at a hem/slit/reveal edge. Burgundy +
+cream preserved. Recorded in the Ardor tree
+(`projects/moondeep/canon/odette-identity.json`, commit 7aebc5e).
+
+A round-3 revision chain was run the same evening under the
+ruling (bust + full-body, each with one corrective sibling after
+palette/reveal register failures in the first renders).
+Material register is cured in all four — matte cloth throughout.
+All round-3 outputs are CANDIDATE; keeper-chain records are in
+the Ardor tree (`projects/moondeep/chains/*-r3*.chain.json`,
+commit e95221a).
+
+**Chains (b) Odile and (d) expression ladder remain gated on the
+Owner's ruling on the round-3 anchors. They are NOT run.**
