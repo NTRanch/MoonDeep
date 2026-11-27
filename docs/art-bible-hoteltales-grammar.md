@@ -138,7 +138,7 @@ knight's dress uniform, and per track, the presentation stages
 (tracks doc §3: **3 visual stages per track, early / set / deep**)
 re-costumed in the ornate-detail register: the Dairy stages' fitted
 work clothes gain worked trim and stage-marking tailoring; the
-Service line runs ribbon collar → leather collar → named collar
+Slave line runs ribbon collar → leather collar → named collar
 over the uniform line; the Brainwashed line's toy-belt and softer portrait
 treatments. Stage changes are presentation states in the contract
 system's queue machinery (design-contracts.md §4.2, PRESENTATION) —
