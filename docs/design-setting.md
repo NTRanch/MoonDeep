@@ -92,6 +92,21 @@ live in that weather full-time. Lust attacks, imprints, and
 trance states in the field are the same weather, weaponized by
 what lives in it.
 
+**A world rule — no electricity (Owner ruling, 2026-11-27
+03:52 PT).** The valley has no electricity: no wire, no
+battery, no humming device of any visitor's world exists
+here, and none is coming. What another world does with
+electric toys, this one does with enchantment — moonwell-
+touched instruments that tremble in the hand, hum-stones set
+into wands and rings, small spells of vibration laid on
+ordinary objects by the shrine's enchanters and sold through
+the pilgrimage economy like everything else here. This
+constrains all future device content in MoonDeep: any
+instrument whose real-world form is electric is authored
+here as a spell or an enchanted device, in the fiction's own
+terms, or it is not authored at all. The mechanics that ride
+on it are the Vibration sensitivity's (contracts §17.10).
+
 ## 2. The Order of the Vigil — the warrior-monk rule
 
 Solenne's order — the sisters and brothers of the Vigil — is a
@@ -709,7 +724,26 @@ of them, cannot move an inch unwitnessed.
 
 ## 11. The shelf — proposals awaiting ratification
 
-The three shelf candidates (tracks §4.7) have no ruled
+**Ruling 2026-11-27 03:50 PT (Owner), extension 03:52 PT.**
+The Owner disposed of this section's three proposals: "no
+to feet/ oral as tracks — no feet at all, oral/exhibition/
+anal all change in sensitivity arousal and growing effect
+that has boon/'detriment', those can get rolled in as
+longitudinal sensitivities/arousal." (Daily log
+~/memory/2026-11-27.md, 03:50 PT entry; extension at 03:52
+PT.) **Feet (§11.3) is rejected entirely** and struck.
+**Oral (§11.1) and Exhibition (§11.2) are rejected as
+tracks** and struck; with **Anal** — new, added by the same
+ruling — they are re-founded as **longitudinal
+sensitivities**: growing dimensions beside the tracks, not
+paths, authored at docs/design-contracts.md §17. The 03:52
+PT extension adds six more dimensions to that system
+(impact, blindfolds, gags, worn insertables, restraint
+wear, spell-vibration) under the same law. What follows in
+§11.1–§11.3 is struck text, kept as the record of what was
+refused; the live system is §17's.
+
+~~The three shelf candidates (tracks §4.7) have no ruled
 dynamics. What follows advances each through §4.7's own
 admission pattern — the six elements of contracts §15.1
 (Threshold, Boon, Investment, Need, Fixation, Resolution)
@@ -719,11 +753,11 @@ a character. **Every word of this section is PROPOSAL.**
 Nothing here is canon, nothing here amends tracks §4.7 or
 contracts §15, and each candidate waits on the Owner's
 ratification exactly as Bondage and Breeding waited before
-their admission rulings.
+their admission rulings.~~
 
-### 11.1 PROPOSAL — Oral (the shelf's one line: gag reflex trained away → service economy)
+~~### 11.1 PROPOSAL — Oral (the shelf's one line: gag reflex trained away → service economy)~~
 
-- **Hidden desire — Solenne (PROPOSAL).** Her order's
+- ~~**Hidden desire — Solenne (PROPOSAL).** Her order's
   disciplines are full of holy silence — the vigil's closed
   mouth, the table's measured speech — and Umbra's version is
   the mouth *given a use that ends speech entirely*: filled,
@@ -731,39 +765,39 @@ their admission rulings.
   answer, or decide anything, and is praised precisely for
   the quality of her stillness. It is the vigil's silence with
   the deciding removed from it — kin to Brainwashed's root,
-  at the body's smallest gate.
-- **Act (PROPOSAL).** In subspace: gag-training progression
+  at the body's smallest gate.~~
+- ~~**Act (PROPOSAL).** In subspace: gag-training progression
   (the conditioning-lab prop family), breath-and-throat
   drills against a partner's or a fixture's measure, service
-  practice at the bathhouse's training custom.
-- **Threshold (PROPOSAL).** The gag reflex trained away in
+  practice at the bathhouse's training custom.~~
+- ~~**Threshold (PROPOSAL).** The gag reflex trained away in
   shown stages — the body keeps the score as a *capability*:
   what she can take, and for how long, without the reflex
-  that ends it.
-- **Boon (PROPOSAL).** Deep service as a mastery: she can
+  that ends it.~~
+- ~~**Boon (PROPOSAL).** Deep service as a mastery: she can
   finish what other girls' bodies refuse, and the valley's
   economy prices mastery — the bathhouse's highest service
   tier, a lover's devotion, an enemy's fixation on the girl
-  who did not stop.
-- **Investment (PROPOSAL).** Two axes per the pattern:
+  who did not stop.~~
+- ~~**Investment (PROPOSAL).** Two axes per the pattern:
   *depth* (the reflex's remaining reach) and *endurance*
   (duration held), raising the ceiling, never lowering the
-  per-unit price (Decision 15's law, applied by analogy).
-- **Need (PROPOSAL).** The need of the occupied mouth: an
+  per-unit price (Decision 15's law, applied by analogy).~~
+- ~~**Need (PROPOSAL).** The need of the occupied mouth: an
   unoccupied mouth at high tier reads as *unfinished* — she
   sucks her thumb in her sleep, works her tongue against her
   teeth at table, dreams of being filled at the smallest
-  gate.
-- **Fixation (PROPOSAL).** Arena: battle and table, by the
+  gate.~~
+- ~~**Fixation (PROPOSAL).** Arena: battle and table, by the
   pattern's law (contracts Decision 14 applied by analogy).
   In battle: she goes to her knees toward the nearest
   enemy's groin, her turn spent by the approach. At table:
   the dialogue form — she attends one guest's cup, lap, and
-  person past every custom of the house.
-- **Resolution (PROPOSAL).** A rhythm-and-breath sequence:
+  person past every custom of the house.~~
+- ~~**Resolution (PROPOSAL).** A rhythm-and-breath sequence:
   the player times her swallows to the partner's rhythm;
-  clean timing completes the act and resolves the state.
-- **Economy / agency / presentation / ending (PROPOSAL, per
+  clean timing completes the act and resolves the state.~~
+- ~~**Economy / agency / presentation / ending (PROPOSAL, per
   §4.7's template).** Gold: service fees — reliable-mid,
   between Slave's wages and Brainwashed's gifts. Disobedience
   act: kneeling toward. Presentation (3 stages): lips'
@@ -774,16 +808,23 @@ their admission rulings.
   the valley brings its secrets to the girl whose mouth is
   trusted with everything — she hears what no priest hears,
   because everyone knows where her confidences go to die:
-  nowhere; she has forgotten how to speak them).
-- **Setting ground (PROPOSAL).** The order's silence
+  nowhere; she has forgotten how to speak them).~~
+- ~~**Setting ground (PROPOSAL).** The order's silence
   disciplines give the track its cover exactly as the vigil
   covers Bondage: a sister praised for her silence is a
   sister nobody questions. The order's name for the weather,
-  if it ever needed one: *the closed mouth*.
+  if it ever needed one: *the closed mouth*.~~
 
-### 11.2 PROPOSAL — Exhibition (the shelf's one line: being seen → performance fees, reputation hook)
+**Disposition (Owner ruling, 2026-11-27 03:50 PT).** Oral
+is not a track. It lives on as a longitudinal sensitivity —
+contracts §17.2. The proposal above is struck, not deleted:
+it is the record of the shape that was refused, and its
+service economy, reflex capability, and mouth tells survive
+only as §17.2 re-founds them.
 
-- **Hidden desire — Solenne (PROPOSAL).** She was raised —
+~~### 11.2 PROPOSAL — Exhibition (the shelf's one line: being seen → performance fees, reputation hook)~~
+
+- ~~**Hidden desire — Solenne (PROPOSAL).** She was raised —
   trained — to be *looked at*: the watch at the shrine steps
   is a display, the postcard sister (§7) a portrait the
   valley composes of her. Umbra's version is the wish to
@@ -792,40 +833,40 @@ their admission rulings.
   they secretly already are. The block the conditioning
   dissolves is not modesty — she has little — but
   *permission*: the order owns her image, and the track is
-  her taking the copyright back.
-- **Act (PROPOSAL).** In subspace: presenting and posing
+  her taking the copyright back.~~
+- ~~**Act (PROPOSAL).** In subspace: presenting and posing
   drills before the moonwell's black water as a mirror;
   partners: the parlour's display customs, the bound vigil
   of §10.4 read as audience rather than keeper; enemies:
-  the demo-bout and the crowd the dungeon sometimes gathers.
-- **Threshold (PROPOSAL).** Being seen becomes a *state she
+  the demo-bout and the crowd the dungeon sometimes gathers.~~
+- ~~**Threshold (PROPOSAL).** Being seen becomes a *state she
   can enter and spend*: at threshold, an audience — any
   audience, even an enemy's — steadies her instead of
-  scattering her.
-- **Boon (PROPOSAL).** **The Watched Calm**: while she is
+  scattering her.~~
+- ~~**Boon (PROPOSAL).** **The Watched Calm**: while she is
   being looked at by three or more, her Faith reserve
   rebuilds and her disobedience table quiets — the eyes do
   the holding that Bondage's rope does. (Interaction with
   §10.4's root is deliberate and flagged for the Owner: the
-  two tracks answer *be held* with hands and with eyes.)
-- **Investment (PROPOSAL).** *Reach* (how few eyes count as
+  two tracks answer *be held* with hands and with eyes.)~~
+- ~~**Investment (PROPOSAL).** *Reach* (how few eyes count as
   an audience) and *nerve* (how much she can show before the
-  state is spent), per the pattern.
-- **Need (PROPOSAL).** The need to be seen: unwitnessed days
+  state is spent), per the pattern.~~
+- ~~**Need (PROPOSAL).** The need to be seen: unwitnessed days
   at high tier read as *unhappening* — she drifts to lit
   doorways, arranges herself in the shrine glass, takes the
-  long way past the market at noon.
-- **Fixation (PROPOSAL).** Arena: battle and the town's
+  long way past the market at noon.~~
+- ~~**Fixation (PROPOSAL).** Arena: battle and the town's
   public surfaces. In battle: she presents to the field —
   the craving spending her positioning on being visible to
   the most eyes, friend and foe counted alike. At table:
   the slow migration of her service toward the room's centre
-  and its light.
-- **Resolution (PROPOSAL).** A held-pose timing sequence:
+  and its light.~~
+- ~~**Resolution (PROPOSAL).** A held-pose timing sequence:
   the player holds her in the display through the audience's
   attention markers; breaking early resolves nothing, the
-  pose completes the state.
-- **Economy / agency / presentation / ending (PROPOSAL).**
+  pose completes the state.~~
+- ~~**Economy / agency / presentation / ending (PROPOSAL).**
   Gold: performance fees and the parlour's display book —
   episodic, reputation-scaled (the §4.7 shelf note's
   reputation hook). Disobedience act: presenting to the
@@ -836,16 +877,23 @@ their admission rulings.
   touched by appointment) vs *The Impresaria* (flip: the
   parlour and the fair's judging are hers — she composes the
   valley's looking, and is the only girl in it who is never
-  caught unarranged).
-- **Setting ground (PROPOSAL).** §7's theatre: the town
+  caught unarranged).~~
+- ~~**Setting ground (PROPOSAL).** §7's theatre: the town
   already consumes her image and calls it civic pride. The
   order's name for the weather: *the steps* — "she's always
   on the steps now" — a sentence that is literally about a
-  duty roster and means everything else.
+  duty roster and means everything else.~~
 
-### 11.3 PROPOSAL — Feet (the shelf's one line: worship given and received → court-intrigue recon)
+**Disposition (Owner ruling, 2026-11-27 03:50 PT).**
+Exhibition is not a track. It lives on as a longitudinal
+sensitivity — contracts §17.3. The proposal above is
+struck, not deleted: the Watched Calm, the performance
+economy, and the watched-body tells survive only as §17.3
+re-founds them.
 
-- **Hidden desire — Solenne (PROPOSAL).** The vigil stands.
+~~### 11.3 PROPOSAL — Feet (the shelf's one line: worship given and received → court-intrigue recon)~~
+
+- ~~**Hidden desire — Solenne (PROPOSAL).** The vigil stands.
   For hours, in kit, on stone — and the order's pride is that
   she does not think about her feet at all. Umbra's version
   is the body's own ledger surfacing: she wants the standing
@@ -855,41 +903,41 @@ their admission rulings.
   she wants to kneel at the bottom of someone else's
   standing and give the worship she has never once received.
   Given and received are one desire with two ends, and the
-  track refuses to choose between them.
-- **Act (PROPOSAL).** In subspace: foot-washing rites
+  track refuses to choose between them.~~
+- ~~**Act (PROPOSAL).** In subspace: foot-washing rites
   performed past the liturgy's length, being attended by a
   partner's hands and mouth, attending in return; the
   bathhouse's floor customs; the road-shrine footbath where
   pilgrims' feet are washed by rota — the order's own
-  hospitality, extended.
-- **Threshold (PROPOSAL).** The feet become a *sense organ
+  hospitality, extended.~~
+- ~~**Threshold (PROPOSAL).** The feet become a *sense organ
   of the house*: at threshold she reads a room by its floor
   — who stands where, who is tired, who is lying about being
-  either.
-- **Boon (PROPOSAL).** **The Floor's Knowledge**: recon —
+  either.~~
+- ~~**Boon (PROPOSAL).** **The Floor's Knowledge**: recon —
   read a household's true hierarchy, fatigue, and intent
   from its feet and floors (the §4.7 shelf note's
   court-intrigue hook, given its mechanism: courts are
-  standing ceremonies, and feet cannot lie about standing).
-- **Investment (PROPOSAL).** *Attention* (the recon's depth)
+  standing ceremonies, and feet cannot lie about standing).~~
+- ~~**Investment (PROPOSAL).** *Attention* (the recon's depth)
   and *receptivity* (how much worship restores her — the
-  boon's other end), per the pattern.
-- **Need (PROPOSAL).** The need of the unattended foundation:
+  boon's other end), per the pattern.~~
+- ~~**Need (PROPOSAL).** The need of the unattended foundation:
   unworshipped at high tier she feels the standing *as a
   debt* — her town idle shifts weight, seeks the footbath's
-  hour, dreams at floor level.
-- **Fixation (PROPOSAL).** Arena: table and town. At table:
+  hour, dreams at floor level.~~
+- ~~**Fixation (PROPOSAL).** Arena: table and town. At table:
   she is under it — her turn of service spent at the guest's
   feet, the meal's customs bent around the fact. In battle
   the track's fixation is deliberately *weak* (flagged for
   the Owner: this candidate's native arena is not the field,
   and forcing one would break Decision 14's shape): she
   drops to a knee — to attend, to worship — and the turn is
-  spent at the floor.
-- **Resolution (PROPOSAL).** A washing sequence: the player
+  spent at the floor.~~
+- ~~**Resolution (PROPOSAL).** A washing sequence: the player
   performs the rite's order — water, cloth, attention, rest
-  — and completeness, not speed, resolves the state.
-- **Economy / agency / presentation / ending (PROPOSAL).**
+  — and completeness, not speed, resolves the state.~~
+- ~~**Economy / agency / presentation / ending (PROPOSAL).**
   Gold: the bathhouse's floor-service fees and the recon's
   hire — irregular, information-priced. Disobedience act:
   going to her knees at the wrong feet. Presentation (3
@@ -901,20 +949,26 @@ their admission rulings.
   forever) vs *The Footbath Keeper* (flip: the road-shrine
   is hers — every pilgrim, envoy, and spy in the valley
   begins by kneeling at her basin, and she reads the whole
-  valley from its feet before it has said a word).
-- **Setting ground (PROPOSAL).** Pilgrimage is a *walking*
+  valley from its feet before it has said a word).~~
+- ~~**Setting ground (PROPOSAL).** Pilgrimage is a *walking*
   devotion: the valley's roads, the road-shrines, the
   footbath rota are established customs (§1, §3) the track
   merely extends. The order's name for the weather: *the
-  road in her*.
+  road in her*.~~
+
+**Disposition (Owner ruling, 2026-11-27 03:50 PT).** Feet
+is **rejected entirely** — not a track, not a sensitivity,
+not flavour, not a tell. Nothing of it is carried anywhere:
+no section of any design doc authors feet content in any
+form, and this struck text is the whole of its record.
 
 ## 12. Index of proposals in this doc (for the Owner's walk)
 
 | # | Proposal | Touches |
 |---|---|---|
-| P-S1 | The whole of §11.1 — Oral as a full track (six elements, hidden-desire line, ending pair) | tracks §4.7 shelf; admission would follow the Bondage/Breeding ruling pattern |
-| P-S2 | The whole of §11.2 — Exhibition as a full track (six elements, hidden-desire line, ending pair) | tracks §4.7 shelf |
-| P-S3 | The whole of §11.3 — Feet as a full track (six elements, hidden-desire line, ending pair; battle fixation deliberately weak) | tracks §4.7 shelf; contracts Decision 14's arena shape, by analogy |
+| P-S1 | ~~The whole of §11.1 — Oral as a full track (six elements, hidden-desire line, ending pair)~~ **REJECTED as a track (Owner ruling, 2026-11-27 03:50 PT); re-founded as a longitudinal sensitivity, contracts §17.2** | ~~tracks §4.7 shelf; admission would follow the Bondage/Breeding ruling pattern~~ |
+| P-S2 | ~~The whole of §11.2 — Exhibition as a full track (six elements, hidden-desire line, ending pair)~~ **REJECTED as a track (Owner ruling, 2026-11-27 03:50 PT); re-founded as a longitudinal sensitivity, contracts §17.3** | ~~tracks §4.7 shelf~~ |
+| P-S3 | ~~The whole of §11.3 — Feet as a full track (six elements, hidden-desire line, ending pair; battle fixation deliberately weak)~~ **REJECTED ENTIRELY (Owner ruling, 2026-11-27 03:50 PT) — no feet content anywhere, in any form** | ~~tracks §4.7 shelf; contracts Decision 14's arena shape, by analogy~~ |
 | P-S4 | Exhibition's boon (the Watched Calm) interacts with Bondage's root — two tracks answering *be held* | tracks §4.6 interactions, if P-S2 is admitted |
 | P-S5 | The in-world names (§8, §10, §11) — *the weather*, *arrears*, and the per-track euphemisms — adopted as the fiction's canonical vocabulary | No ruled text; new canon by adoption |
 

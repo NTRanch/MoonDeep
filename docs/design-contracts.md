@@ -880,6 +880,16 @@ hidden-desire line, and §15.4 states what the pattern will
 require of them when they are authored. No dynamics are
 authored for them here.
 
+**Amendment 2026-11-27 03:50 PT (Owner ruling; extension
+03:52 PT).** The shelf candidates named above are
+disposed: **Feet is rejected entirely**; **Oral and
+Exhibition are rejected as tracks** and, with Anal and six
+further dimensions added by the extension, re-founded as
+**longitudinal sensitivities** at §17 below. They are not
+paths, they will not be authored against §15.4's test, and
+no dynamics are authored for them *as tracks* anywhere.
+§15.4's shelf is amended by the note there.
+
 ### 15.1 The pattern — six elements and two standing laws
 
 Every kink path carries the same dynamic, in the same order:
@@ -1114,6 +1124,21 @@ it: it was proposed as a new candidate and carried straight
 through the test — hidden-desire line first (tracks doc
 §4.5), dynamics at §15.8 below. The shelf is unchanged:
 Oral, Exhibition, Feet, and any later candidate.
+
+**Amendment 2026-11-27 03:50 PT (Owner ruling; extension
+03:52 PT).** The shelf this section keeps is emptied of
+its named candidates. **Feet** is struck and rejected
+outright — not admitted, not reclassified: refused.
+**Oral** and **Exhibition** leave the shelf by the other
+door from Bondage's and Breeding's: not admission as
+paths, but reclassification — with **Anal** and the
+extension's six (impact, blindfolds, gags, worn
+insertables, restraint wear, spell-vibration) they stand
+at §17 as longitudinal sensitivities, a growth system
+that is explicitly not this section's pattern: no
+threshold pair, no fixation, no resolution, no ending.
+The admission test above stands unchanged for any later
+candidate; the shelf is now: any later candidate.
 
 ### 15.5 Open tuning — undecided, labelled as such
 
@@ -2052,3 +2077,443 @@ Two negatives, explicit:
 
 The decay's rates — the window that counts as sustained,
 the stages shed per cycle — are numeric tuning (§16.8).
+
+## 17. Amendment 2026-11-27 03:50 PT — longitudinal sensitivities: the dimensions that grow beside the tracks
+
+**Ruling.** Owner, 2026-11-27 03:50 PT: "no to feet/ oral
+as tracks — no feet at all, oral/exhibition/anal all
+change in sensitivity arousal and growing effect that has
+boon/'detriment', those can get rolled in as longitudinal
+sensitivities/arousal." **Extension, 2026-11-27 03:52
+PT:** "same with spanking, blind folds, gags, ben wa
+balls/anal beads/butt plugs/handcuffs, leg spreaders,
+vibrator type spells/ devices in lieu of electricity."
+(Daily log ~/memory/2026-11-27.md, 03:50 and 03:52 PT
+entries.) This section is the two rulings' mechanics.
+
+**Feet is rejected entirely** — not a track, not a
+sensitivity, not flavour, not a tell. Its proposals are
+struck where they stood (tracks §4.7; design-setting.md
+§11.3) and nothing of it is authored here or anywhere.
+
+### 17.1 The model — growth beside the paths
+
+A **longitudinal sensitivity** is a dimension of her body
+and attention that *grows with exposure across the whole
+campaign* and, as it grows, changes how she responds in
+its domain. Nine stand under the two rulings: **Oral**,
+**Exhibition**, **Anal**, **Impact**, **Blindfolds**,
+**Gags**, **Worn Insertables**, **Restraint Wear**, and
+**Vibration** (§§17.2–17.10). What a sensitivity is, by
+contrast with everything around it:
+
+- **Not a track.** No threshold pair, no fixation, no
+  arena, no resolution sequence, no ending, no hidden-
+  desire line to write. A sensitivity never spends her
+  turn and never consents or refuses anything — §15.1's
+  laws are track laws and do not apply. Each sensitivity
+  carries one **growth** reading of its own: a line on
+  the same ledger as the tracks (§13.2's domains already
+  name the shapes of wanting; the ledger gains lines,
+  not a new book). Growth is written by exposure in the
+  dimension's domain, and the feed reads the output —
+  Decision 15's proportionality, read across: a longer,
+  deeper, costlier exposure grows the dimension more
+  than a glancing one.
+- **Not conditioning.** No stages, no affinity keying,
+  no neglect door. §16 is Umbra working on party
+  members; sensitivities are Solenne's body learning.
+  This section authors Solenne's dimensions only;
+  members' sensitivities are unruled and unauthored,
+  and per-heroine lines for other heroines are an Owner
+  question, not an assumption.
+- **What it does instead: it modulates.** A grown
+  dimension shifts sensitivity and arousal response in
+  its domain — how much an act there feeds her, how
+  fast arousal answers it — and it reaches into §15.9:
+  a grown dimension **lowers the overwhelm threshold
+  for triggers delivered in its domain**, because the
+  body has learned to answer before the mind is
+  consulted. Reason erosion stays per-track (§15.9);
+  the dimension changes the price of crossing, in its
+  domain only.
+- **The pairing law.** Every dimension carries a
+  **boon** and a **detriment**, both real, both
+  deepening as growth deepens. A boon whose detriment
+  is cosmetic is mis-authored; a detriment that stops
+  biting at depth is the same failure. The pair is the
+  ruling's shape — "growing effect that has
+  boon/'detriment'" — and it is not optional per
+  dimension.
+- **No cross-bleed of growth** (Decision 16, read
+  across): exposure grows the dimension it belongs to,
+  counted once, by the instrument or domain the
+  exposure belongs to. Effects cross-read — a grown
+  dimension's shift applies wherever its domain is
+  touched, including by another dimension's instruments
+  (§17.8 states the worked case). Growth is single-
+  sourced; sensitivity is not.
+- **Purification does not shrink growth.** Rites burn
+  marks (§13.4); growth is not a mark stock — it is the
+  body's learning, and the shrine can cleanse what she
+  did but cannot unteach her body. (§14.6 and §16.10's
+  negatives are about need and conditioning; growth is
+  neither.) This is why the dimensions are called
+  longitudinal: they are the campaign's one-way record,
+  and their detriments are priced with that permanence
+  in view.
+- **Visibility.** Growth is legible in the ledger
+  (Decision 13's telegraph law) and in Umbra's register
+  (Decision 19): her commentary names a dimension's
+  change in her own voice, and each dimension carries
+  presentation tells (§§17.2–17.10) by which the player
+  — and the valley — can read where she has grown.
+
+### 17.2 Oral — the mouth learns
+
+- **Growth.** Oral acts: service given, being fed, the
+  mouth occupied in subspace, battle, or table scenes.
+  Duration and depth of occupation are the exposure's
+  size.
+- **The shift.** The mouth answers faster and wants
+  sooner: oral stimuli feed arousal at a growing rate,
+  and the gag reflex's retreat is a capability the
+  ledger shows — the struck track proposal's threshold,
+  demoted from a track gate to a sensitivity fact. At
+  depth an unoccupied mouth is a low-grade pressure of
+  its own (the tells below), feeding arousal, never a
+  track's pressure stock — stocks do not move (§17.1).
+- **Boon — deep service, as capability.** She can
+  complete oral acts other bodies refuse: acts that
+  would break off at a reflex complete, and states that
+  require completion resolve. The valley prices the
+  mastery — the bathhouse's service economy, reliable-
+  mid — as the struck proposal had it; the price is the
+  boon's, not a track economy's.
+- **Detriment — the occupied mouth cannot speak.**
+  While her mouth is occupied she gives no commands,
+  sings no chant, negotiates nothing at the Mediation's
+  table; and at growth the unoccupied mouth reads as
+  unfinished — the need is real, and it is loudest
+  exactly where her voice is the defence she has lost.
+  The pairing bites: the dimension that makes her best
+  at the act makes her easiest to overwhelm through it,
+  in silence.
+- **Seen.** Ledger line; Umbra's register on her mouth's
+  readiness; tells — the thumb at her mouth in idle,
+  the tongue against her teeth at table.
+
+### 17.3 Exhibition — the watched body
+
+- **Growth.** Being seen: audiences, display,
+  presenting, fighting observed, the town's theatre
+  (design-setting.md §7). Size scales with the audience
+  and the exposure's completeness.
+- **The shift.** Eyes stop scattering her and start
+  feeding her: arousal gain from witnessed acts grows,
+  and any track's trigger delivered before an audience
+  meets a thinner threshold (§17.1) — watched, she is
+  overwhelmed sooner, in whatever track the act
+  belongs to.
+- **Boon — the Watched Calm, as capability.** While
+  she is observed by three or more, her guard holds:
+  reason erosion from unwatched sources accrues slower,
+  and she *performs* — display earns (performance fees,
+  the reputation hook), as the struck proposal had it.
+- **Detriment — unwitnessed reads as unhappening.** At
+  growth, unwatched days tax her: arousal decays slower
+  to rest, rest itself is poorer, and she migrates
+  toward eyes — in battle a drift to visibility that is
+  a real tactical cost (she is easier to target, poorer
+  at recon), and a habit the valley's enemies learn to
+  feed on purpose. The addiction shape §15.9 names, in
+  this domain: the audience becomes a supplier.
+- **Seen.** Ledger line; Umbra's register on being
+  seen; tells — posture composed for an imagined eye,
+  dress worn *at* the viewer, the shrine-steps idle,
+  arranged.
+
+### 17.4 Anal — the back gate learns
+
+- **Growth.** Anal acts proper — rites, scenes, enemy
+  blessings delivered in the domain. Worn instruments
+  grow §17.8, not this; see the counting rule there.
+- **The shift.** The domain's response turns across
+  growth: early exposure is high-arousal, high-cost —
+  startle, guard, interruption. Grown, the same acts
+  feed arousal at a growing rate and the guard answers
+  slower: less stimulus needed, more felt. Sensitivity
+  in the plain sense.
+- **Boon — capacity.** She can take and *complete*
+  anal acts — including the Breeding track's rites and
+  enemy blessings delivered in this domain — without
+  the failure states an untrained body hits, and a
+  completed act feeds its hosting track at full rate
+  (Decision 15) where an interrupted one feeds
+  partially.
+- **Detriment — the gate that stays open.** Grown, the
+  domain is a standing vulnerability: anal-domain
+  triggers feed pressure and erode reason at the grown
+  rate whether she chose the scene or not, her body's
+  readiness is legible to enemies who know the domain
+  (trigger-knowledge gating, tracks §4.6), and the
+  domain charges a care price — preparation time in
+  camp scenes is a real action cost, and unprepared
+  acts carry their failure states at any growth.
+- **Seen.** Ledger line; Umbra's register on the back
+  gate; tells — posture and hip carriage, the body's
+  own announcement.
+
+### 17.5 Impact — spanking
+
+- **Growth.** Received impact: spanking by hand or
+  instrument, discipline scenes, enemy impact kits
+  flavoured to the domain.
+- **The shift.** Impact converts: the same blow feeds
+  arousal at a growing rate, and pain's power to
+  interrupt — breaking a trance, a held state, a
+  chant — weakens as the conversion grows. At depth,
+  impact alone can carry her across arousal thresholds
+  that once needed a track's act.
+- **Boon — endurance as armour.** What would interrupt
+  fails to: she can be disciplined *through* a scene
+  without losing it, and in battle, stagger-class
+  effects from impact sources are blunted — the body
+  has learned the language and is no longer startled
+  by it.
+- **Detriment — the answer she cannot hide.** Her
+  response to impact is involuntary and legible: a
+  spank lands as arousal whether the scene is hers or
+  an enemy's discipline kit, the body's answers
+  (flush, posture) are presentation an enemy can read,
+  and impact-domain triggers erode reason at the grown
+  rate. She also angles for the hand — a preference
+  tell partners and enemies alike learn to price.
+- **Seen.** Ledger line; Umbra's register on
+  discipline; tells — the flush, the offered posture,
+  the flinch that became an invitation.
+
+### 17.6 Blindfolds — the dark teaches
+
+- **Growth.** Time blindfolded: scenes, the vigil's
+  dark drills, subspace held without sight.
+- **The shift.** Denied sight repeatedly, the other
+  channels take its share: while blind, touch feeds
+  arousal at a growing rate — and a residue persists
+  unblindfolded, her hearing and touch attention
+  permanently sharpened at a lesser rate. The
+  longitudinal part is the residue: the dark stays
+  with her.
+- **Boon — dark competence.** Blind, she is not
+  helpless: she navigates, fights, and serves at
+  near-full function where an unpracticed girl is
+  helpless, and Depth's induction takes her faster and
+  deeper per unit of rite while blind — the moonwell's
+  dark is her trained element.
+- **Detriment — sight, and being seen in the dark.**
+  Being *watched while blind* is this dimension's
+  overwhelm accelerant — she cannot see the eyes her
+  Exhibition growth feeds on, and the two dimensions
+  compound (§17.1's cross-read, stated once here).
+  Sudden unblindfolding mid-scene is a real
+  disorientation state: an enemy who strips the
+  blindfold buys a turn of her confusion. At depth she
+  also sleeps poorly unblindfolded in strange places —
+  a rest tax in camp.
+- **Seen.** Ledger line; Umbra's register on the dark;
+  tells — the listening head-tilt, hands that read a
+  room before her eyes do.
+
+### 17.7 Gags — the voice denied
+
+**Boundary, stated once.** *Gag is not Oral.* Oral
+(§17.2) is the mouth's sensation and appetite — what
+the mouth does and feels. Gags are the voice *denied* —
+what she cannot say. A gag grows this dimension by the
+silencing, whatever it does to her mouth; oral service
+given ungagged grows Oral and not this.
+
+- **Growth.** Time gagged: scenes, discipline, enemy
+  silencing kits. Size reads the silencing's cost —
+  the feed reads the output (§17.1): a gag that costs
+  her words she needed grows the dimension more than a
+  gag worn in play.
+- **The shift.** Silence becomes a place she goes:
+  arousal response to being silenced grows, her
+  nonverbal channels sharpen (she is read better by
+  partners who know her), and at depth the gag drops
+  her toward subspace faster — an induction assist,
+  kin to §17.6's dark.
+- **Boon — fluency without words.** Gagged, she loses
+  almost nothing: her nonverbal signalling is complete,
+  and scenes that would end at "she can't answer"
+  continue. One law is untouched and stated so it
+  cannot be misread: her signals remain fully legible
+  to partners — the dimension never degrades her
+  ability to refuse by signal, and §16.7's consent law
+  is not a sensitivity's to amend.
+- **Detriment — the word she cannot say.** While
+  gagged she cannot negotiate, command, invoke the
+  Mediation, sing — or speak a trigger's antidote
+  (tracks §4.6: an ally who knows a trigger owns its
+  antidote, and hers is spoken). An enemy who gags her
+  buys exactly that silence; and at grown sensitivity
+  the silencing itself arouses her, eroding reason
+  in-domain while her best defence — speech — is the
+  thing denied. The pairing bites hardest here: the
+  better she gets at being gagged, the more it does
+  to her, and the less she can do about it out loud.
+- **Seen.** Ledger line; Umbra's register on silence;
+  tells — the eyes over the gag, a whole conversation
+  in them.
+
+### 17.8 Worn insertables — ben wa balls, anal beads, butt plugs
+
+**Grouping (implementation judgment under the 03:52 PT
+ruling).** One dimension for the three instruments:
+their shared sensation logic is *worn, retained, and
+moved against by her own motion*. They differ in
+flavour, not in what growth means.
+
+**Counting rule (one rule).** Wear grows **this**
+dimension — by time worn and by the activity done
+while worn; removal-and-return cycles (the beads'
+grammar) count at their size. Anal (§17.4) does not
+grow from wear alone; but Anal's grown shift *applies*
+to anally-worn instruments — a girl whose Anal
+sensitivity has grown feels her plug at the grown
+rate. Growth single-sourced; effects cross-read
+(§17.1).
+
+- **Growth.** Hours worn; scenes, expeditions, and
+  labour undertaken while wearing.
+- **The shift.** Retained presence becomes background
+  arousal: a low, continuous feed while worn that
+  grows with the dimension — and motion multiplies it.
+  Battle movement, dancing, riding: the field taxes
+  her composure at the worn rate.
+- **Boon — the carried readiness.** Worn, she is
+  already begun: scenes and rites start partway up her
+  arousal curve, and the pelvic control the wearing
+  trains is the physical substrate of several tracks'
+  completion states — completions from a worn start
+  feed at full rate more reliably.
+- **Detriment — she cannot simply take it out.** At
+  growth, wearing is the default her body expects:
+  unworn days read as absence (restlessness, poorer
+  rest), and the instruments are *discoverable* — an
+  outline, a mishap, a shift at the wrong moment. The
+  town's polite incuriosity (design-setting.md §7) has
+  limits, and discovery writes reputation consequences
+  the player does not choose. In battle, hard impacts
+  and grapples move what she wears: the worn feed
+  spikes involuntarily, a composure tax at the worst
+  moments.
+- **Seen.** Ledger line, with what is currently worn
+  as a state entry; Umbra's register on the carried
+  secret; tells — the composure that costs visible
+  effort, the hand that checks.
+
+### 17.9 Restraint wear — handcuffs and leg spreaders
+
+**Boundary, stated once.** *Restraint wear is not the
+Bondage track.* Bondage (§15.7) is a path — the holding
+as craving, fixation, the Anchorhold. This dimension
+is **habituation**: what repeated restraint does to
+her sensitivity to being restrained, whoever applies
+it and whatever path it serves. She can grow it on
+Slave-table discipline or in enemy capture without a
+single Bondage mark; and Bondage's own acts grow it
+too — being bound is restraint-wear exposure whatever
+scene it rides on, counted once (§17.1).
+
+- **Growth.** Time spent restrained: cuffs, spreaders,
+  bindings worn as equipment.
+- **The shift.** Restraint stops reading as
+  interruption and starts reading as signal: arousal
+  response to being restrained grows, and the
+  struggle-curve inverts — early restraint spikes her
+  guard; grown restraint drops her toward subspace.
+  The body has learned what follows.
+- **Boon — composure in bonds.** Restrained, she
+  keeps her head: skilled acts and negotiation remain
+  available at near-full function where an unpracticed
+  girl panics, and capture scenes resolve toward
+  bargaining instead of damage — she is worth more
+  cooperative, and plays it. From spreader-held
+  postures she can *work*: service and rites completed
+  from restrained positions at full rate.
+- **Detriment — the surrender shortcut.** At growth,
+  being restrained erodes reason in-domain faster than
+  any single sense: an enemy who gets cuffs on her has
+  bought the steepest threshold reduction the
+  sensitivities offer — and she knows it, and fights
+  capture harder than she fights damage, which enemies
+  learn. At home the habituation cuts the other way:
+  unrestrained sleep and unbound scenes read as
+  unfinished at depth — a rest tax, and an asking that
+  is itself the tell.
+- **Seen.** Ledger line; Umbra's register on being
+  held; tells — wrist and ankle awareness, and at
+  depth the offered wrists: a presentation tell, not a
+  fixation — she spends no turn on it until an act
+  chooses it.
+
+### 17.10 Vibration — by spell and enchanted device
+
+**World rule (design-setting.md §1; Owner ruling,
+2026-11-27 03:52 PT).** MoonDeep has no electricity.
+Vibration is delivered by **spells and enchanted
+devices in lieu of electric toys** — hum-stone
+instruments, moonwell-touched wands, laid spells of
+trembling. This dimension's instruments are those,
+exclusively; no device content in MoonDeep is authored
+as electric.
+
+- **Growth.** Exposure to sustained vibration:
+  spell-sessions, enchanted-device scenes, rites that
+  use the hum.
+- **The shift.** Vibration is the world's most tunable
+  stimulus, and her body learns its dialects: arousal
+  gain from vibration grows, and fine discrimination
+  grows with it — she reads pattern and tempo the way
+  a musician does, which is why this dimension pairs
+  with so many others' scenes.
+- **Boon — precision response.** Vibration can be
+  *aimed*: a skilled partner, or her own hand, can
+  drive her arousal with a control no other domain
+  offers — resolution sequences timed to a rhythm
+  resolve more reliably under a vibration assist — and
+  the enchanted instruments work anywhere, needing no
+  fuel and no infrastructure: the valley's one tireless
+  servant.
+- **Detriment — the hum that finds her.** Enchanted
+  vibration is ambient in this world: hum-stones in
+  bathhouse walls, the moonwell's own tremor at Depth,
+  an enemy enchanter's laid spell. At grown
+  sensitivity the world itself stimulates her in
+  places she did not choose — a standing composure tax
+  in enchanted locations — and vibration-domain
+  triggers erode reason at the grown rate with no
+  instrument to take away: a spell cannot be
+  confiscated.
+- **Seen.** Ledger line; Umbra's register on the hum;
+  tells — the stillness she does when a hum starts,
+  listening with the whole body.
+
+### 17.11 Open tuning — undecided, labelled as such
+
+All magnitudes are numeric tuning, owned by the tuning
+spec: growth per exposure, the shift curves, the
+threshold reductions §17.1 promises, the boon and
+detriment rates. The spec's current tranche (T-01–
+T-54) deliberately proposes nothing for the shelf (its
+T-54); a sensitivities tranche is owed there before any
+number in this section is real. Structural thresholds
+above are named qualitatively and nowhere quantified.
+Cross-references: the ledger and its domains, §13.2;
+need and proportionality, §15.1 and Decision 15;
+overwhelm, §15.9; telegraphing, Decisions 13 and 19;
+the instruments' setting ground, design-setting.md §1
+(the world rule) and §11 (the struck proposals, kept as
+record).

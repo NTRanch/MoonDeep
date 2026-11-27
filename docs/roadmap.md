@@ -79,6 +79,14 @@ deterministic, headless-testable:
 - **Tracks are data.** A new track (§4.6 candidates: Oral,
   Exhibition, Feet) is a new record + its per-heroine hidden-desire
   line, not a new subsystem.
+  **Note 2026-11-27 (Owner ruling 03:50 PT, extension 03:52 PT):**
+  the candidate list in this bullet is superseded — Feet is
+  rejected entirely; Oral and Exhibition are not track records
+  but longitudinal sensitivities (design-contracts.md §17),
+  joined there by Anal, impact, blindfolds, gags, worn
+  insertables, restraint wear, and spell-vibration. Sensitivities
+  are data too — a growth record per dimension, not a track
+  record — and the no-new-subsystem point stands for both kinds.
 - **No engine types cross the boundary.** Core speaks in its own
   types; the shell translates. If Bevy were swapped tomorrow, only
   `moondeep-app` dies. (This is also what makes §6's Hands-On levels

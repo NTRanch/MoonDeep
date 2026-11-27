@@ -657,10 +657,10 @@ subspace practice), **install** (the craving + its object), **economy**
 (its gold flavor and reliability profile), **agency expression** (its
 disobedience act and dialogue effect), **presentation** (3 stages max),
 **agency-flip ending**. Named candidates on the shelf, one line each:
-*Oral* (gag reflex trained away, in shown progression → service-blowjob
-mastery economy); *Exhibition* (being
-seen → performance fees, reputation system hook); *Feet* (worship given
-and received → court-intrigue recon skills). Each waits for its own
+~~*Oral* (gag reflex trained away, in shown progression → service-blowjob
+mastery economy);~~ ~~*Exhibition* (being
+seen → performance fees, reputation system hook);~~ ~~*Feet* (worship given
+and received → court-intrigue recon skills).~~ Each waits for its own
 per-heroine hidden-desire line before it ships for that character.
 
 **Admitted from the shelf — *Bondage* (Owner ruling,
@@ -694,6 +694,25 @@ Owner's ratification, written in design-setting.md so this
 doc's ruled text stays untouched until a ruling lands; if
 the Owner admits any of them, its spec lands here under the
 Bondage/Breeding pattern above.
+
+**Disposition — Owner ruling, 2026-11-27 03:50 PT
+(extension 03:52 PT).** The three proposals advanced
+above are disposed, and the one lines at this section's
+head are struck accordingly. *Feet* is **rejected
+entirely** — no track, no sensitivity, no flavour; its
+line is struck and nothing replaces it. *Oral* and
+*Exhibition* are **rejected as tracks**; their lines are
+struck as candidate lines, and the two — with *Anal*,
+new in the same ruling, and six more dimensions from
+the 03:52 PT extension (impact, blindfolds, gags, worn
+insertables, restraint wear, spell-vibration) — are
+re-founded as **longitudinal sensitivities** at
+contracts §17: growth dimensions beside the tracks, not
+paths under this template, and no spec for them lands
+here. This template's waiting rule stands for any later
+candidate; the shelf's named candidates are now none.
+The full struck proposals are kept at
+design-setting.md §11.
 
 ---
 
