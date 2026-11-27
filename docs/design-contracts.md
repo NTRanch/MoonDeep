@@ -732,8 +732,8 @@ The state always resolves the same way: **the milking
 completes.** There is no resist roll and no purify shortcut out
 of a live forced-need state. Purification rites (§13.4) burn
 marks with Faith; whether they also vent accumulated need
-pressure between battles is an open tuning question (§14.5),
-deliberately not decided here.
+pressure between battles was posed as an open tuning question
+(§14.5) and is now **resolved: they do not** (§14.6).
 
 ### 14.4 Player agency — milking her to a rhythm
 
@@ -763,8 +763,10 @@ registry discipline as §4:
   complete.
 - Whether need pressure also builds or presses outside battle,
   or is battle-only.
-- Whether purification rites (§13.4) vent need pressure between
-  battles, and at what exchange.
+- ~~Whether purification rites (§13.4) vent need pressure
+  between battles, and at what exchange.~~ **RESOLVED
+  2026-11-26 22:34 PT — not tuning: purification does not vent
+  need pressure (§14.6).**
 - Whether skill investment changes the need fed per milking.
 
 **Cross-references.** The economy is §13's throughout: Lust
@@ -775,3 +777,25 @@ a Body-chapter track; the milk economy also touches the Table
 chapter's domain — food, service, giving at the table — without
 changing any Table rule: Table content may read this section,
 and this section does not amend Table.
+
+### 14.6 Resolution 2026-11-26 22:34 PT — purification does not vent need
+
+**RESOLVED 2026-11-26 22:34 PT (Owner ruling, adopting Pax's
+recommendation).** The question posed in §14.3 and carried as
+open in §14.5 is decided: **purification rites do not vent
+need pressure directly.**
+
+Purification (§13.4) acts on the ledger. Burning marks off the
+hucow track lowers that track's level, and a lower track level
+slows need accrual and lowers forced-need susceptibility
+going forward — purification governs how fast the pressure
+builds, never the pressure already built. Need pressure
+already in the body is vented only by milking, voluntary or
+forced (§14.3), and decays slowly at rest.
+
+The rationale, recorded with the ruling: marks are a ledger;
+need is a body state. A Faith-priced direct vent would be a
+bypass around the cost half of §13.3's paired boon+cost law —
+the player would keep the boon and pay Faith to erase its
+cost. Purification buys time, not absolution: it can slow her
+becoming, and it cannot un-become the flesh.

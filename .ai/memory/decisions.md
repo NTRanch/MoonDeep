@@ -237,3 +237,17 @@
   investment changes need per milking. The milk economy
   touches the Table chapter's domain without changing its
   rules.
+- PURIFICATION AND NEED — NO VENTING; ACCRUAL SLOWING ONLY
+  (2026-11-26 22:34 PT): Owner ruling, adopting Pax's
+  recommendation, resolving the question left open in
+  docs/design-contracts.md §14.3/§14.5 (now §14.6).
+  Purification rites (§13.4) do NOT vent need pressure
+  directly. Purification acts on the ledger: burning marks
+  off the hucow track lowers the track's level, which slows
+  need accrual and lowers forced-need susceptibility going
+  forward. Need pressure already in the body is vented only
+  by milking (voluntary or forced) and decays slowly at rest.
+  Rationale: marks are a ledger, need is a body state; a
+  Faith-priced direct vent would bypass the cost half of
+  §13.3's paired boon+cost law — purification buys time, not
+  absolution.
