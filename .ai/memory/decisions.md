@@ -90,3 +90,18 @@
   Torogao Mobile proof (cargo-ndk + aapt2, NativeActivity,
   embedded-dex discipline). First buildable slice and gates:
   the adoption plan §4.7 / Rung T1.
+- ADOPTION PLAN DECISIONS — ALL SIX AS RECOMMENDED
+  (2026-11-26): Owner approval of the MoonDeep × Torogao
+  adoption plan (~/workspace/moondeep-torogao-adoption-
+  20261126/PLAN.md), in the Owner's words: "go with your
+  rec". The six plan decisions stand adopted as recommended:
+  (1) MoonDeep's simulation stays its own core, HOSTED BY
+  Torogao — no AUTH-G re-expression of the simulation;
+  (2) the Moonlight Track is re-hosted on the new surface,
+  not retired; (3) torogao-android lives in TOROGAO's tree;
+  (4) the Android device floor is set at Rung T4, from
+  measurements; (5) the audio rung T5 is sequenced before
+  the T6 play gate — pre-T5 builds are labelled silent;
+  (6) package/version continuity is a release-time concern.
+  First buildable slice: T1-S, the torogao-android spike in
+  the Torogao tree (branch pax/torogao-android-spike-20261126).
