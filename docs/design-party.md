@@ -28,6 +28,18 @@ design-conditioning-tracks.md; the tracks doc's §4 specs
 govern what each path *does*, and this doc governs *who
 carries it into the party*.
 
+**Amendment note 2026-11-27 03:59 PT (Owner rulings;
+this doc's status line above is corrected by this note,
+not edited).** Two rulings of this date are recorded in
+this doc and are **Owner rulings, not proposals**: the
+**instigator face** (§7) — each member is also the
+dominant and instigator of her affinity kink, with
+Solenne as the sub — and the **active party of four with
+bench recompense** (§8). Everything else in this doc
+keeps the status the head states. In particular the
+rulings do **not** decide §4: the D18 ending-depth item
+remains open on its own terms, exactly as §4 frames it.
+
 **Standing laws this doc is written under.**
 
 - **Decision 2 stands.** Clause subjects in v1 are Solenne
@@ -405,6 +417,14 @@ effect on Solenne runs entirely through ruled machinery:
   world-sourced scene entries (§16.6): a conditioned
   member is Umbra's priced route around the Untouched
   vow, and the price is the vow's own.
+- **The instigator face (Owner ruling 2026-11-27
+  03:59 PT; §7 below).** The scenes above are worked by
+  a member whose wanting has a second face: she does not
+  only ache to receive her track's kept-pole — she
+  practises her kink **on Solenne**, as its dominant.
+  §7 authors that face per member. It runs on this
+  section's machinery — same scenes, same marks, same
+  rates — and adds no rate of its own.
 
 ---
 
@@ -863,3 +883,329 @@ Conditioning is telegraphed in Umbra's register (D19,
   (§4.2's householder, §4.4's keeper's house), named by
   the campaign's pattern as §15.8 names the Reprieve's
   owner — no new character is invented for an ending.
+- **The 03:59 PT rulings do not decide §4.** The
+  instigator face (§7) and the bench (§8) are ruled and
+  buildable; the ending-depth amendment above them is
+  still the Owner's open item, untouched by both.
+- **Bench and instigator magnitudes** — bench-temptation
+  accrual and discharge rates, recompense cadence, and
+  any swap costs are tuning, owned by the tuning spec
+  alongside T-47–T-51; §§7–8 fix shapes only.
+- **The active-count reading (§8)** — four active
+  members beside an always-fielded Solenne is Pax's
+  reading of the ruling, flagged in §8 for the Owner's
+  one-line correction if he meant four total.
+
+---
+
+## 7. Amendment 2026-11-27 03:59 PT — the instigator face (Owner ruling)
+
+**Ruling.** Owner, 2026-11-27 03:59 PT: "let's have each
+of the party members have the kink of being the
+dominant/instigator for each of the kinks with solenne
+as the sub."
+
+**What the ruling adds.** Every member of §1 was written
+with one face of desire: the hidden desire to *receive*
+her track's kept-pole herself — Wrenna to be milked,
+Petra to be kept, Sable to be emptied, Tamsin to be held,
+Vesper to be filled. The ruling gives each woman the
+**second face of the same kink**: she is also its
+dominant and instigator, and Solenne is her sub. She
+does to Solenne what she aches to have done to her. The
+two faces are one desire read from both ends of the act,
+and neither replaces the other: the woman who milks
+Solenne in the morning is still the woman who wants to
+be on the other side of her own hands by night, and the
+campaign's pressure on her runs through both.
+
+**The reconciliation with §16 — stated, not smoothed.**
+Decision 18's law is **not edited**: conditioning shapes
+desire and opportunity, is not mind control, and never
+overrides a refusal (§16.7). What the ruling changes is
+what the player can *see* Umbra's conditioning do. Until
+now §16's members were acted on — opened by neglect,
+deepened by scenes, standing as proposers at the
+harvest. The instigator face is conditioning's **visible
+instrument**: Umbra aims the members' instigator faces
+at Solenne. She does not install the face and she does
+not fire it; the face is the member's own desire, the
+aiming is opportunity (§16's exact word), and every
+instigator scene is still a scene under §16.4 — chosen,
+declinable, priced by the ordinary rules. Solenne's side
+of these scenes runs on **her** track machinery — need,
+marks, fixation, §15.9's reason erosion — never on
+member compulsion: a member can propose, perform, and
+press; she cannot oblige. What obliges Solenne, when
+anything does, is Solenne's own ledger.
+
+**What instigation does to Solenne — mechanically.**
+An instigator scene is a scene under §2.3's ruled hooks,
+worked from the dominant's side: it writes marks on
+Solenne's track on the member's path at the per-scene
+rate already cited there (T-48), feeds that track's
+need in proportion to the act's output (Decision 15),
+and counts toward the cascade and the vow pricing
+exactly as §2.3 states. The ruling adds one join, stated
+plainly because it is the sharp end: **the §15.9 join.**
+Reason erosion (§15.9) is read off Solenne's ledger
+regardless of who supplies the trigger. An enemy trigger
+is one channel; a trusted member's instigation, in her
+domain, at deep erosion, is another — and past the same
+named tier thresholds it **overwhelms the same way**: she
+acts on the triggered kink, the act completes, the
+craving loop feeds back. A friend's hands are not a
+safer channel than an enemy's at that depth; the design
+says so in the open, and §5.3's telegraphing is how the
+player sees it coming. This join amends no text in
+§15.9 or §16.7; it is recorded here and cross-referenced
+in contracts §16.7's amendment notes.
+
+**Escalation along the arc (§3's stages, read for the
+instigator face).**
+
+- **Stage 0 — Steadfast.** The face is present as
+  professional contact only: Wrenna handles Solenne's
+  milk as the infirmary sister, Petra assigns Solenne
+  duties as the quartermaster, Sable sings her down from
+  a fixation scare as the cantor, Tamsin rigs her
+  Anchorhold as the warden, Vesper officiates her rites
+  as the rite-keeper. The hands are already on Solenne;
+  the wanting behind them is inert.
+- **Stage 1 — Tempted.** She seeks the contact: asks to
+  do the milking herself, checks Solenne's service
+  personally, requests to be the voice that talks her
+  down, volunteers to rig and to witness, assigns
+  herself to Solenne's rites. Her instigation is still
+  deniable — duties, all of it — and she knows it is
+  not only duties.
+- **Stage 2 — Instrument.** She proposes and performs
+  instigator scenes (§16.4: declinable at no cost): the
+  milking done *to* Solenne as an end in itself, the
+  order given for the order's sake, the talk-down
+  carried past steadiness into emptying, the tie held
+  past the drill, the rite conducted on Solenne by its
+  keeper. Each engaged scene writes its marks (T-48)
+  and deepens her by its step.
+- **Stage 3 — Proposer.** Her instigation gains standing:
+  the scenes she works on Solenne are the rehearsal for
+  the clauses she tables at the harvest, and at depth
+  her register presenting them is Umbra's (§5.3). She is
+  no longer only a door Umbra opens; she is a practitioner
+  Umbra points.
+
+### 7.1 Wrenna — Dairy — she milks her
+
+Wrenna's instigator practice is the milking itself, done
+by the woman who knows the body best: hands, schedule,
+dosage, the professional's calm over the worshipper's
+attention (§1.1's own tell, now with somewhere to go).
+Her scenes teach Solenne that her fullness is a clinical
+fact another woman organises her day around — and, as
+her depth grows, that the organising is the pleasure:
+servings measured, letdown coaxed, the infirmary's
+rhythm imposed on Solenne's body by its keeper. At the
+§15.9 join, a full milking at deep Dairy erosion is her
+overwhelm channel: Solenne's body answers the hands
+before her deciding is consulted.
+
+### 7.2 Petra — Slave — she keeps her
+
+Petra's instigator practice is keeping: she gives
+Solenne the orders, sets her rota, holds her waiting,
+inspects the work. Where §3.2's scenes had Solenne
+practising the keeper's side by proxy, the instigator
+face makes it direct — Solenne is *kept by Petra*, in
+miniature and then not in miniature: kneeling to the
+quartermaster's inspection, waiting on the
+quartermaster's word, the household's discipline
+arranged around Solenne by the woman who runs it. At the
+§15.9 join, Petra's order in-domain at deep Slave
+erosion fires the obedience response the way an enemy
+trigger does — the voice Solenne obeys is the voice that
+feeds her.
+
+### 7.3 Sable — Brainwashed — she talks her down
+
+Sable's instigator practice is the talk-down: her
+cantor's voice, trained to carry a chapel and to stop
+deciding in anyone who listens, turned on Solenne
+deliberately. §3.3 already carried the seed — talk-downs
+she *gives* — and the ruling names it her face: she
+empties Solenne the way she begs to be emptied, offer
+and please, the deciding stopping under her voice. Her
+scenes are §2.3's heaviest per mark in effect if not in
+number, because her channel is the track's own. At the
+§15.9 join, her voice at deep Brainwashed erosion is the
+trigger: Solenne comes, or blanks toward the act, on the
+word of the woman who sings the offices.
+
+### 7.4 Tamsin — Bondage — she binds and holds her
+
+Tamsin's instigator practice is the rigging: she ties
+Solenne, sets her Anchorhold, holds her ground for her —
+the warden as rigger and witness (§3.4's seed, named).
+Her scenes carry a warden's authority into the rope:
+this is discipline, this is duty, this is *allowed*, and
+the marks they write land under that authority. She is
+also the party's restraint-safety surface in fiction —
+the one who checks knots and circulation — which makes
+her instigation the most trusted and therefore, at the
+§15.9 join, the hardest to refuse from inside: the hands
+Solenne's body trusts to hold her are the hands holding
+her when the holding stops being a drill.
+
+### 7.5 Vesper — Breeding — she officiates her rite
+
+Vesper's instigator practice is officiation: she
+conducts Solenne's breeding rite — consecrates the
+ground, directs the manifestation, names the charges in
+order, stands as the office over Solenne's body. Her
+scenes are the fertility office's grammar turned on
+Solenne by its keeper, and they obey the track's arena
+law entire (§15.8): at the table her officiation writes
+no conceptions; in battle the rite she conducts is the
+fight's own. As proposer she was already the most
+dangerous of the five because her clauses read as duty;
+as instigator she is the one who can make the rite
+*happen to* Solenne with the shrine's seal on it. At the
+§15.9 join, the rite she conducts at deep Breeding
+erosion is the channel: Solenne presents to the liturgy
+she was raised in, from the hands of the woman who keeps
+it.
+
+---
+
+## 8. Amendment 2026-11-27 03:59 PT — the active party of four, and the bench (Owner ruling)
+
+**Ruling.** Owner, 2026-11-27 03:59 PT: "lets have 4
+total party members able to be active members at any
+time — like how final fantasy had a ton but only 4
+active or maybe it was 3 — whatever number ff7 had, with
+being not in the active party causes temptation of party
+Members to subject solenne to their shared kinks as
+recompense."
+
+**The reading — FLAGGED for the Owner's correction.**
+Pax's reading, stated to the Owner in chat and recorded
+here as the reading this section is built on: the
+**roster** is the five members of §1 (and may grow,
+FF-style, past them); **Solenne is always fielded**; at
+most **four members are active** alongside her at any
+time — with the current roster, exactly one member is
+benched. The alternative reading — four total *including*
+Solenne, three members active and two benched — is a
+one-line correction: if the Owner rules it, every
+"four" in this section reads three, and the bench holds
+two. Nothing else in the section changes shape.
+
+**The active/reserve system.** A member is **active**
+(fielded: she fights, travels, witnesses, and receives
+her boons in the field's ordinary course) or **benched**
+(at camp: she does not witness, her support function is
+unavailable in the field, and the party feels her
+absence exactly as §1's support column prices it — a
+benched Wrenna is a party that heals less). Benching
+does **not** remove a member from the attention economy:
+the T-47 expected-share denominator stays the full party
+(Solenne and all five), because that is the ruling's
+engine — a benched member's share is the hardest to
+deliver, and the design wants that difficulty in the
+open, priced at the rest screen, not dissolved by
+shrinking the denominator. **Swapping** happens at
+**rest points only** — the camp/rest boundary where the
+cycle turns and the ledger is read (structural call,
+recorded here: the roster is a decision made where
+decisions in this game are made, never mid-field, never
+mid-scene). Swap costs, if any, are tuning.
+
+**The bench rule — benched time is neglect with no
+witness venting.** §2's loop gives an active member two
+pressures and two answers: witness pressure (§2.1's
+proposal) fed by what she sees, vented by equity; and
+starvation (§2.2's ruled door) answered by her share.
+The bench removes the vents and keeps the wanting. A
+benched member **accrues bench temptation** for as long
+as she is left out: she does not witness (no §2.1 feed —
+the bench is not fed by scenes she isn't at), but her
+expected share still falls due, her support still goes
+unthanked by use, and her kink — both faces of it — goes
+unexercised while the campaign happens without her.
+Bench temptation is this doc's ruled accrual under the
+03:59 PT ruling; it is **not** §2.1's witness pressure
+and does not ratify that proposal — the two are
+distinct gauges with distinct drivers (witnessing vs
+exclusion), and if witness pressure is later ratified
+the tuning spec numbers both. Accrual magnitudes,
+caps, and stage thresholds are tuning, owned by the
+tuning spec; this section fixes the shape only.
+
+**Recompense — the instigator face with a grievance.**
+Bench temptation discharges as **recompense**: the
+benched member subjects Solenne to their shared kink —
+an instigator scene or event (§7's face, §7's
+machinery) that the *member* initiates, on her return or
+at the camp she was left in, scaled by how long she was
+left out. Recompense is not a tantrum and not a
+punishment system: it is the bench's price made fiction —
+she was excluded from the campaign's shared life, and
+she collects her share of it from Solenne's body, in her
+own domain, by her own desire. Its shapes, per member:
+
+- **Wrenna** claims Solenne for the infirmary: an
+  examination, a milking "overdue by the schedule she
+  keeps" — care as the pretext she no longer bothers to
+  make convincing, the healer collecting the patient she
+  was denied.
+- **Petra** issues Solenne a rota: a service shift owed
+  to the house, presented as camp discipline catching
+  up — the quartermaster billing the expedition for the
+  labour it left unbought, payable in obedience.
+- **Sable** requests Solenne sit the offices with her —
+  a private rite she has been saving through every bench
+  day — and talks her down in it: the confessor
+  collecting the one confession she was never given, in
+  the voice that empties.
+- **Tamsin** calls a drill: posture inspection, the
+  Anchorhold set and held past drill length — the warden
+  left off the watch taking her watch out on the one
+  body she is entitled to hold.
+- **Vesper** summons Solenne to a rite the bench kept
+  her from officiating in the field and conducts it on
+  her at camp: the rite-keeper collecting the
+  officiation she was owed, with the shrine's grammar
+  entire.
+
+**Caps.** Recompense targets **Solenne only**, in the
+**member's own domain only** — no member collects in
+another's kink, and no recompense touches another
+member, the camp, or the player's resources beyond the
+scene itself and its ordinary track consequences on
+Solenne (marks, need, erosion — §2.3's and §7's ruled
+machinery, no surcharge invented here). One discharge
+per return: the accrual vents in the event, it does not
+bank into a debt ledger. Recompense is never a
+punishment mechanic against the player; it is a scene
+the fiction owes a woman the player left behind, and its
+cost is exactly the corruption it works on Solenne —
+which the player can watch coming and choose to prevent.
+
+**Telegraphing — a recompense is never a surprise.**
+Decision 19's discipline (§5.3) extends to the bench in
+full: bench temptation **reads on the roster screen**
+beside the member's attention row, in the same visible
+bands as §5.3's gauges, and her portrait treatment
+carries the bench's own creep — Umbra's register arriving
+from the *camp* side, the teal edge on a woman who isn't
+even in the field. Her requests escalate in dialogue at
+rest (to be fielded, to be fed, then — the tell the
+player learns to dread — she stops asking). A recompense
+event is **announced at the rest screen a cycle before
+it lands**, in her voice and Umbra's register both, the
+way §16.9's rationale demands of everything Umbra does:
+the counterplay is priced in the open — field her, feed
+her share, answer the wanting with equity (§16.10's
+cure reads on bench temptation as it reads on depth) —
+and a player who watches a benched woman's gauge climb
+for three cycles and does nothing has chosen the scene
+she collects.
