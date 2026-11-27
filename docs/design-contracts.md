@@ -1336,6 +1336,18 @@ section defines its own arena up front. At cap outside
 battle she is distracted, per Decision 14, and the state
 waits for the field.
 
+**Arena amendment — walk closure, Owner ruling
+2026-11-27 01:28 PT.** The arena is **battle + table**.
+At table she can **present** — offer herself in the
+table's own grammar — and the presenting vents Need like
+a filling does. But the table writes **nothing**: no
+conception, no enemy blessing, no gestation charge.
+There is no enemy at the table, and the ledger only
+writes for the enemy act. Battle remains the only place
+conceptions are written, blessings paid, and the
+gestation charged; the table is a pressure valve, not a
+second supplier.
+
 - **Threshold and boon.** At threshold, receptivity
   becomes something her body knows how to *do*: she can
   **receive** as an embodied battle action — she presents
@@ -1382,6 +1394,10 @@ waits for the field.
   slows its accrual without venting it (§15.1's standing
   law): only being filled vents this pressure — or the
   manifestation that completes what the fillings started.
+  One valve stands beside the filling: the table
+  presenting (the arena amendment above) vents pressure
+  without writing anything — no conception, no charge —
+  relief that leaves the ledger exactly as it found it.
 - **Fixation — the presenting.** At cap in battle, fired
   need consumes her turns in the act itself: she presents
   to the nearest enemy and the receiving runs to
@@ -1399,17 +1415,46 @@ waits for the field.
   it, and the wanting takes the turns. That is the
   problem, and it is also the point.
 - **Resolution — the quickening rite.** This path's
-  fixation is not its resolution; the gestation is. When
-  the quickening's charge completes (tracks doc §4.5), the
-  manifestation is armed, and it resolves only by the rite
-  completing, at the shrine or an induction site: the
-  player performs the **quickening rite** as a sequence
-  fitted to the act — present the vessel, name the charges
-  in the order they were written (each conception, in the
-  order she let it happen), open the vessel, receive the
-  manifestation. A step out of order does not advance the
-  rite and does not punish; there is no shortcut and no
-  resist roll, as everywhere in §15.1. At the rite's
+  fixation is not its resolution; the gestation is. The
+  timing is the Owner's, ruled at the walk closure
+  (2026-11-27 01:36 PT), verbatim: "every time she's bred
+  the nephilm gestation speeds up - it requires faster
+  and more Complex intervention and if failed then it
+  blesses the enemy party if it doesn't meet appearance
+  requirements and isn't consecrated then the next battle
+  it gestates even faster". Written as mechanics: each
+  conception **accelerates** the gestation — it advances
+  the quickening's *speed*, not only its charge (tracks
+  doc §4.5) — so a much-bred vessel comes due sooner than
+  a lightly charged one. When the manifestation comes
+  due, it does not wait politely: it demands the
+  **intervention** — the quickening rite, performed at
+  the shrine or an induction site — and the intervention
+  it demands is **faster and more complex each time**:
+  each successive manifestation's rite is a harder
+  deadline than the last. The player performs the rite as
+  a sequence fitted to the act — present the vessel, name
+  the charges in the order they were written (each
+  conception, in the order she let it happen), open the
+  vessel, receive the manifestation. The ordered steps
+  stand, and there is no shortcut and no resist roll, as
+  everywhere in §15.1 — but the rite is now a **deadline
+  with escalating failure costs**, not a purely
+  player-timed act. A **failed intervention blesses the
+  enemy party** instead: the blessing the nephilim would
+  have bestowed lands on the other side, at gestation
+  scale — the payout flows to the enemy, as this track's
+  boon always threatened to. And if the manifestation
+  comes due where its **appearance requirements are
+  unmet** or the ground **is not consecrated**, it does
+  not fire and does not discharge: it **defers**, and the
+  next battle it gestates **even faster** — the deferral
+  compounds the acceleration, so an unmet manifestation
+  is a debt that grows teeth. (This supersedes the
+  admission draft's armed-and-patient timing — "a step
+  out of order does not advance the rite and does not
+  punish" — for the intervention as a whole; within an
+  intervention, the sequence law is unchanged.) At the rite's
   completion the nephilim **spiritually appears** — a
   manifestation, never a child, never a body, never a
   party member (the boundary is written at tracks doc
@@ -1426,8 +1471,10 @@ waits for the field.
   reads it aloud, step by step, before it pays. The
   advancement lands as marks on her **dominant track**
   (the tracks doc's §4.6 dominance — which may be Breeding
-  itself): *her* kink path, the one the ledger says is
-  hers, read at the moment of manifestation. It is a
+  itself; **ties break to Breeding**, confirmed at the
+  walk closure, 2026-11-27): *her* kink path, the one the
+  ledger says is hers, read at the moment of
+  manifestation. It is a
   mark-write, not a pressure transfer — Decision 16 is
   untouched, because marks are not pressure.
 - **Vow note.** The boon is not self-play — the act is
@@ -1442,16 +1489,19 @@ waits for the field.
   (§12.4) — the vow prices the world's route into her; it
   does not close it.
 
-**The two deep endpoints.** The ruling names two, and
-they are this track's ending flags (tracks doc §4.5). Both
-are corruption endpoints read from the ledger's *pattern*
-(§13.2) — never from a raw conception count, per §7's
-no-count-gating law: the count scales manifestations; it
-does not gate endings. Purification (§13.4) is the
-player's counterplay to both, priced in Faith as
-everywhere: burning Breeding marks down before the pattern
-sets is how a campaign declines these endings, and the
-declining is itself a cost the economy feels.
+**The deep endpoints.** The admission ruling names two,
+and the walk closure (2026-11-27) adds a third, authored
+by the Owner; together they are this track's ending flags
+(tracks doc §4.5). The first two are corruption endpoints;
+the third is the track's one **positive** ending. All are
+read from the ledger's *pattern* (§13.2) — never from a
+raw conception count, per §7's no-count-gating law: the
+count scales manifestations; it does not gate endings.
+Purification (§13.4) is the player's counterplay to the
+corruption pair, priced in Faith as everywhere: burning
+Breeding marks down before the pattern sets is how a
+campaign declines those endings, and the declining is
+itself a cost the economy feels.
 
 - **The Inversion — Umbra outer, Solenne inner.** Gated
   on Breeding dominant *and* Umbra ascendant: sustained
@@ -1521,12 +1571,49 @@ declining is itself a cost the economy feels.
   or any other — signs her into this. The blankness is
   not something a state did to her mid-scene; it is where
   the road she kept choosing ends.
+- **The Blessed Womb** *(working name — Pax's proposal,
+  flagged as such, not an Owner ruling)* **— the positive
+  ending.** Owner-authored at the walk closure
+  (2026-11-27 01:33 PT), verbatim: "for breeding a
+  positive ending is that she comes to have a blessed
+  womb that can trigger gestation from men or Women and
+  is ordained as a saint and granted permission to travel
+  to the various headquarters of her order to be bred to
+  hearts content to afford the blessings of the neohilim
+  on her order". Written as mechanics: the road the other
+  two endings read as corruption, the order reads as
+  **sanctity**. Her womb is **blessed** — and the blessing
+  widens the ledger's oldest rule: gestation can be
+  triggered by **men or women**, so conception sources
+  widen beyond enemies — the enemy act is no longer the
+  only road into the vessel. She is **ordained as a
+  saint** and **granted permission to travel** to the
+  various headquarters of her order, to be **bred to her
+  heart's content** — the craving licensed, itinerant,
+  and celebrated — so that the nephilim's blessings are
+  afforded **on her order**: the blessings that were the
+  scarcest supply in the game (§16.2) become something an
+  institution distributes through her. Where the
+  Inversion hands the outer life to Umbra and the
+  Reprieve takes the choosing away, this ending keeps
+  *her* — Solenne, choosing — and changes the world's
+  verdict on what she chose: the vessel the monastery
+  kept unused is the order's holiest instrument, used.
+  The nephilim boundary is untouched: what she carries
+  and what manifests remain ethereal, here as everywhere.
+  **Gate: open.** No gate was ruled for this ending; the
+  design invents none. Its pattern threshold is an open
+  tuning item below, not a decision smuggled into prose.
 
 **Open tuning.** Numeric only, under §15.5's discipline:
 the blessing's magnitude and duration, the
-conception-to-charge curve, the manifestation advancement
+conception-to-charge curve, the per-conception
+acceleration curve and the intervention's escalating
+complexity ladder, the appearance requirements'
+definition, the manifestation advancement
 per conception, the Inversion's Control Share threshold,
-the Reprieve's pattern thresholds, and the quickening
+the Reprieve's pattern thresholds, the Blessed Womb's
+gate (open — unruled, see above), and the quickening
 rite's sequence windows — fixed when its content is
 authored, not invented here.
 

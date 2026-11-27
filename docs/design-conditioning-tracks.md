@@ -507,11 +507,19 @@ inside the arrangement, not the arrangement's name.
   ethereal pregnancy, tracked as the **quickening**
   sub-meter: how charged the vessel is, advanced per
   conception (contracts §15.8's vessel-depth investment
-  scales the charge). At completion the gestation is
-  *armed*: the manifestation waits on the quickening rite
-  (contracts §15.8), performed at the shrine or an
-  induction site — the pregnancy completes on consecrated
-  ground, never mid-battle.
+  scales the charge). Each conception also **accelerates**
+  the gestation — speed, not only charge (Owner ruling,
+  walk closure 2026-11-27): the more she is bred, the
+  sooner the manifestation comes due. When it comes due
+  it demands the quickening rite (contracts §15.8) as an
+  intervention under deadline — faster and more complex
+  each successive time — performed at the shrine or an
+  induction site, on consecrated ground, never mid-battle.
+  A failed intervention blesses the **enemy party**
+  instead; a manifestation that comes due with its
+  appearance requirements unmet, or on unconsecrated
+  ground, defers — and the next battle it gestates even
+  faster, the deferral compounding.
 - **The nephilim — the boundary, stated plainly.** What
   she carries is ethereal and spiritual, and what manifests
   is a **manifestation, not a person**: the nephilim has no
@@ -566,22 +574,36 @@ inside the arrangement, not the arrangement's name.
   (rite-fees, the quickening rite performed as a service —
   the craving's table form), the rite-keeper (partner
   source, and the liturgy's teacher), a sanctified-goods
-  buyer at the market who fences blessed spoils.
-- **Ending flags.** This track's pair breaks the
-  kept-vs-agency-flip shape the other tracks carry: both
-  of Breeding's endings are corruption endpoints, the two
-  deep states the Owner's ruling names, and there is no
-  agency-flip ending for the vessel — what the flips give
-  the other girls (the barn, the house, the loft) this
-  track gives to nobody, because its endings are about who
-  is left inside her, not about what she runs. ***The
-  Inversion*** (Umbra becomes the outer identity and
-  Solenne the inner — the duality flipped and locked;
-  contracts §15.8 carries the mechanics) vs ***The
-  Reprieve*** (the subjugation: she and Umbra both
+  buyer at the market who fences blessed spoils. The
+  table is also this track's second arena (Owner ruling,
+  walk closure 2026-11-27; contracts §15.8): at table she
+  can present to **vent the need** — but the table writes
+  no conceptions, pays no blessing, and charges no
+  gestation. Only battle writes.
+- **Ending flags.** This track's set breaks the
+  kept-vs-agency-flip shape the other tracks carry: its
+  first two endings are corruption endpoints, the two
+  deep states the Owner's admission ruling names, and
+  there is no agency-flip ending for the vessel — what the
+  flips give the other girls (the barn, the house, the
+  loft) this track gives to nobody, because its endings
+  are about who is left inside her, not about what she
+  runs. ***The Inversion*** (Umbra becomes the outer
+  identity and Solenne the inner — the duality flipped
+  and locked; contracts §15.8 carries the mechanics) vs
+  ***The Reprieve*** (the subjugation: she and Umbra both
   subjugated, blissfully blank, an obedient pleasure doll
   to their owner — a permanent reprieve from every decision
-  she ever had to make; contracts §15.8).
+  she ever had to make; contracts §15.8). A **third**
+  ending joins them at the walk closure (Owner-authored,
+  2026-11-27): the **positive** ending — working name
+  ***The Blessed Womb*** *(Pax's proposal, not ruled)* —
+  her womb blessed, gestation triggerable by men or
+  women, herself ordained as a saint and licensed to
+  travel her order's headquarters, bred to her heart's
+  content, spreading the nephilim's blessings through the
+  order (contracts §15.8; its gate is an open item, none
+  ruled).
 
 ### 4.6 Track interactions
 

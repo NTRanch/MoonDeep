@@ -543,3 +543,61 @@
   five tracks: Dairy, Slave, Brainwashed, Bondage,
   Breeding), each carrying a dated refresh note; the
   founding text survives in git history.
+
+- WALK CLOSURE — BREEDING'S SIX FLAGGED CHOICES
+  (2026-11-27 01:27–01:37 PT): the six choices flagged
+  by the Breeding authoring lane were walked and ruled.
+  (1) **Advancement target — AS AUTHORED, confirmed:**
+  the nephilim's lustful-event advancement lands on her
+  **dominant track**, ties break to Breeding, written
+  as marks — Decision 16 untouched (contracts §15.8).
+  (2) **Enemy blessing — AS AUTHORED, confirmed:** the
+  full blessing — healed whole, might/ward up,
+  fear/charm immunity — for the remainder of that fight
+  only (contracts §15.8). (3) **Arena — OWNER
+  AMENDMENT:** battle + table. At table she can present
+  to vent Need, but the table writes **no conceptions**
+  — no enemy blessing, no gestation charge; battle is
+  the only place conceptions are written (contracts
+  §15.8, tracks §4.5). (4) **Third ending —
+  OWNER-AUTHORED:** alongside *The Inversion* and *The
+  Reprieve*, a **positive ending** — verbatim: "for
+  breeding a positive ending is that she comes to have
+  a blessed womb that can trigger gestation from men or
+  Women and is ordained as a saint and granted
+  permission to travel to the various headquarters of
+  her order to be bred to hearts content to afford the
+  blessings of the neohilim on her order". The blessed
+  womb (gestation triggerable by men or women —
+  conception sources widen beyond enemies), ordination
+  as a saint, licensed pilgrimage to the order's
+  headquarters, bred to her heart's content, the
+  nephilim's blessings spread through the order
+  (contracts §15.8, tracks §4.5). Working name *The
+  Blessed Womb* is **Pax's proposal, flagged, not
+  ruled**; **no gate was ruled** — the gate is an open
+  tuning item, none invented. (5) **Vow split — AS
+  AUTHORED, confirmed:** Decision 4 applied — the
+  voluntary receive suspends the Untouched vow
+  (self-sourced); enemy finishers suffered still write
+  conceptions, the vow holds, Temptation feeds at the
+  double rate (§12.4) (contracts §15.8). (6)
+  **Manifestation timing — OWNER-AUTHORED, replaces
+  the admission draft's armed/rite-only timing:**
+  verbatim: "every time she's bred the nephilm
+  gestation speeds up - it requires faster and more
+  Complex intervention and if failed then it blesses
+  the enemy party if it doesn't meet appearance
+  requirements and isn't consecrated then the next
+  battle it gestates even faster". Each conception
+  **accelerates** the gestation (speed, not only
+  charge); the manifestation, when due, demands the
+  quickening rite as an intervention **faster and more
+  complex each time**; a **failed intervention blesses
+  the enemy party**; unmet appearance requirements or
+  unconsecrated ground **defers** it, and the next
+  battle it gestates **even faster** (compounding). The
+  ethereal-only nephilim boundary and the rite's
+  ordered steps stand (contracts §15.8, tracks §4.5).
+  With this walk, all five tracks' flagged choices are
+  closed; only numeric tuning remains.
