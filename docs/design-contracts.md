@@ -942,6 +942,20 @@ Two standing laws bind every path's dynamic:
   or the world follows the §12.4 split — it still fires,
   and feeds Temptation at the double rate.
 
+**Amendment note 2026-11-27 03:46 PT (Owner ruling) —
+reason erosion.** The two standing laws above are not
+edited; the ruling adds a state they did not name. Enemy-
+and world-sourced pressure at deep susceptibility can now
+also fire as **overwhelm** — a state distinct from
+fixation, defined at §15.9: she acts on the triggered
+kink despite herself. "Fixation never consents" stands
+exactly as written, and overwhelm inherits its boundary:
+the state signs nothing, agrees to nothing, and grants
+nothing to anyone. What the ruling changes is narrower
+and larger at once: her *act* can be compelled by her own
+accumulated wanting; her *agreement* still cannot be
+manufactured by any state.
+
 ### 15.2 The Slave track — kept, and the waiting
 
 The Slave track (tracks doc §4.2): the craving to be
@@ -1170,6 +1184,19 @@ decide is numeric tuning only, listed at the end.
   world triggers raise pressure faster on high tracks:
   susceptibility is a property of pressure **gain**, never
   of fire chance.
+
+  **Amendment note 2026-11-27 03:46 PT (Owner ruling;
+  Decision 13's text above is not edited).** For Solenne,
+  susceptibility is no longer gain alone: §15.9 adds
+  **reason erosion** as a second, coupled quantity, read
+  per track from the same ledger (marks, conditioning
+  tier) plus the encounter's pressure and guard state.
+  Decision 13's "never of fire chance" survives in the
+  form that matters: overwhelm is not a probability roll
+  either — it fires deterministically when a named tier
+  threshold and a matching trigger coincide, and both are
+  visible before they fire (Decision 13's telegraph law,
+  extended to the new quantity).
 - **Decision 14 — arena-only firing (22:40 PT).** Pressure
   is a body state and exists everywhere she goes, decaying
   at rest (§14.6). A forced state fires **only in its
@@ -1204,6 +1231,19 @@ decide is numeric tuning only, listed at the end.
   even to cap; the fixation then fires on her return to
   its arena, per Decision 14. The Yield stance stays what
   §15.2 ruled it: a tactic she elects, not a fixation.
+
+  **Amendment note 2026-11-27 03:46 PT (Owner ruling;
+  Decision 17's text above is not edited).** Enemy-
+  triggered **overwhelm** (§15.9) is not the waiting, and
+  this decision's bar on battle *fixation* does not reach
+  it: at deep Slave reason erosion, a voice-trigger of the
+  Bridle Wraith's class can compel an immediate obedience
+  response in battle. The waiting itself still fires only
+  at the table, exactly as ruled. This distinction —
+  overwhelm as a separate state, not a relocation of the
+  fixation — is Pax's implementation of the ruling,
+  flagged with the reconciliation at §15.9 for the
+  Owner's confirmation.
 
 **Closing note.** With Decisions 13–17, walk part 2 is
 complete: every design-shape item in §14.5 and §15.5 is
@@ -1617,6 +1657,99 @@ gate (open — unruled, see above), and the quickening
 rite's sequence windows — fixed when its content is
 authored, not invented here.
 
+### 15.9 Amendment 2026-11-27 03:46 PT — reason erosion: susceptibility's second quantity (Solenne only)
+
+**Ruling.** Owner, 2026-11-27 03:46 PT: "enemy actions can
+and do trigger such an overwhelming, addicting overpowering
+solenne abandons reason more as she becomes more
+susceptible, revealing her increasingly progressing
+kink(s) corruption." (Daily log ~/memory/2026-11-27.md,
+03:46 PT entry.) This subsection is the ruling's mechanics.
+It amends the framing of §15.1 and §15.6 for **Solenne
+only**; it touches no party member, and §16.7's law for
+party members stands unamended (scope note there).
+
+**The model — two coupled quantities, both visible.**
+Susceptibility on each track is now read as a pair:
+
+1. **Pressure gain rate** — Decision 13's quantity,
+   unchanged: how fast enemy and world triggers feed the
+   track's need pressure. Its magnitudes are the tuning
+   spec's (its T-14 proposal owns the gain shape).
+2. **Reason erosion** — new. A per-track, derived readout
+   — not a currency, not a stock, nothing spent or traded:
+   how thin her deciding stands against that track's
+   wanting. It is read from what the ledger already holds
+   (the track's marks and conditioning tier — the
+   accumulation axis) together with the encounter's live
+   state (current pressure, guard state where the track
+   has one). Both axes are visible, per Decision 13's
+   telegraph law: the player watches the resistance
+   ledger thin as the kink advances. That watching *is*
+   the corruption reveal the ruling names.
+
+**Overwhelm.** When a track's reason erosion crosses a
+named tier threshold and a matching enemy trigger lands,
+the effect stops moving pressure and **overwhelms**: she
+acts on the triggered kink despite herself — the act her
+fixation grammar already names for that track (the
+offering, the presenting, the holding, the obedience
+response), fired by the enemy's trigger rather than by
+her own pressure cap. The structural threshold bands —
+Guarded / Cracked / Addicted / Overpowered — are stated
+in the bestiary's escalation ladder (design-enemies.md
+§5); their numeric cutoffs are tuning, owned by the
+tuning spec alongside T-14, and are **not** invented
+here. Overwhelm is deterministic at the threshold
+(Decision 13's no-roll law), arena-shaped by the track's
+own grammar, and resolved by the act completing, like
+fixation (§15.1 element 6).
+
+**The craving loop — overwhelm is addicting.** Being
+overwhelmed feeds the loop that made it possible: the
+completed act feeds need pressure on its track (Decision
+15's proportionality: the feed reads the output, and an
+overwhelm's output is a full act), and writes marks and
+imprint under the existing rules (§13.2, §12.4). Each
+overwhelm therefore raises both quantities for the next:
+gain climbs with the marks, and reason stands thinner
+for having been outvoted. This is the progression the
+player is shown: not a monster growing stronger, but a
+girl whose susceptibility compounds — by her own ledger,
+at visible rates, with the counterplay priced in the
+open (purification lowers marks and tiers, and so raises
+future reason; guard rebuilds and rest restore the
+encounter axis; neither vents pressure already in the
+body, §15.1's standing law).
+
+**The reconciliation — FLAGGED, pending Owner
+confirmation.** This ruling sits against two sentences
+the design used to state flatly — the bestiary's refusal
+line (struck there, 2026-11-27) and the gain-only reading
+of Decision 13 (amendment-noted at §15.6, its text
+unedited). Pax's reconciliation, recorded here as the
+ruling's reading and **not** as settled canon until the
+Owner confirms it: the overwhelm is consistent with the
+studio narrative rule (P2; tracks doc head) because what
+outvotes her reason is **her own hidden desire** — Umbra
+answering the trigger. Conditioning never installed a
+foreign desire, and no enemy installs one now; at depth,
+her desire is simply stronger than her reason. The enemy
+supplies the occasion and the channel; the wanting that
+compels the act was always hers. If the Owner reads the
+ruling otherwise, this paragraph is the one to strike.
+
+**Boundaries the ruling does not cross.** Overwhelm
+signs nothing: signing remains Solenne's act (§1, P1),
+no clause is agreed, struck, or priced by any state,
+and the consent architecture for terms stays outside
+the ledger (§13.6, §6). Decision 2 stands (clause
+subjects are Solenne only). §16 is untouched in
+substance: conditioning of party members, its consent
+guardrails (§16.7), and the open party-side question
+(design-party.md §4) are exactly where they were — this
+amendment is scoped to Solenne, as the ruling is worded.
+
 ---
 ## 16. Amendment 2026-11-26 22:46 PT — Umbra's conditioning: the corrupter is her
 
@@ -1817,6 +1950,17 @@ easily misread:
   ledger** (§13.6, §6), here as everywhere: conditioning
   writes marks only for what Solenne did, never for what
   a member was made to feel.
+
+**Scope note 2026-11-27 03:46 PT (cross-reference only;
+this section's text is not amended).** The Owner's
+reason-erosion ruling of this date governs **enemy
+effects on Solenne** and is implemented at §15.9 (with
+amendment notes at §15.1 and §15.6). It does not amend
+anything in this section: for party members, conditioning
+still shapes desire and opportunity, is still not mind
+control, and still never overrides a refusal. The
+party-side ending-depth question (design-party.md §4)
+remains open on its own terms.
 
 ### 16.8 Open tuning — undecided, labelled as such
 
