@@ -379,7 +379,7 @@ law outranks the grammar.
 
 | System | Direction | Shared data and owner |
 |---|---|---|
-| `depth` | Both | Depth tiers gate proposer pools and Umbra's initiation rights (existing rules); a tier's named trigger can be *bound* to a clause via CONTRACT_EVENT (the tracks doc §4.4 bound triggers become clause triggers); Depth-session discounts can be clause obligations (RESOURCE/META). Owner: `depth` owns tiers and triggers; `contracts` owns their ledger representation |
+| `depth` | Both | Depth tiers gate proposer pools and Umbra's initiation rights (existing rules); a tier's named trigger can be *bound* to a clause via CONTRACT_EVENT (the tracks doc §4.5 bound triggers become clause triggers); Depth-session discounts can be clause obligations (RESOURCE/META). Owner: `depth` owns tiers and triggers; `contracts` owns their ledger representation |
 | `conditioning` / `tracks` | contracts → tracks | TRACK_GAIN is the only clause write into conditioning; rate classes are the tracks doc's numbers (4/7/10), multiplied by subspace ×1.5 and Depth ×(1 + 0.25 × tier) in the tracks doc's documented order — `contracts` never re-implements the multipliers |
 | `craving` | Both | Craving-overdue is a STATE_RECEIVED trigger; satisfying a craving through a clause-negotiated service resets the period exactly as a session does (tracks doc §3) |
 | `battle` | Both | Battle contexts fire clauses; clause-sourced entries join the disobedience table alongside craving-sourced ones and are cited by § in the battle log; ABILITY obligations modify verbs the battle module owns — `battle` validates, `contracts` proposes |
@@ -862,11 +862,14 @@ sensation, exhibition, submission, and their kin — and
 defers the fixed track set to registry discipline at
 authoring time. The registry of record
 (design-conditioning-tracks.md §4, which this doc defers to
-throughout) fixes three paths: the **Dairy** track, the
-**Slave** track, and the **Doll** track. Dairy is §14, the
+throughout) fixes four paths: the **Dairy** track, the
+**Slave** track, the **Doll** track, and the **Bondage**
+track. Dairy is §14, the
 worked exemplar, and is not repeated here. This section
-covers Slave (§15.2) and Doll (§15.3). The tracks doc's
-shelf candidates (its §4.5 — Oral, Bondage, Exhibition,
+covers Slave (§15.2), Doll (§15.3), and Bondage (§15.7 —
+admitted from the shelf by Owner ruling, 2026-11-27
+00:48 PT). The tracks doc's
+remaining shelf candidates (its §4.6 — Oral, Exhibition,
 Feet) are not yet paths: each waits for its own per-heroine
 hidden-desire line, and §15.4 states what the pattern will
 require of them when they are authored. No dynamics are
@@ -1047,8 +1050,8 @@ lives in.
 
 ### 15.4 The shelf — the pattern is the admission test
 
-The tracks doc's extension shelf (Oral, Bondage,
-Exhibition, Feet, and any later candidate) gains no
+The tracks doc's extension shelf (Oral, Exhibition,
+Feet, and any later candidate) gains no
 dynamics from this section. When one is authored — after
 its per-heroine hidden-desire line exists, per the tracks
 doc's own rule — it is authored against §15.1 as a
@@ -1060,6 +1063,13 @@ to the act. A candidate that cannot carry all six does not
 ship as a path; it stays flavour on another track. That is
 the nearest lawful form for every unauthored path, and the
 only one this section grants.
+
+One candidate has passed the test since: **Bondage**,
+admitted by Owner ruling (2026-11-27 00:48 PT) — its
+hidden-desire line written at the tracks doc's §4.4, its
+spec beside the other tracks, its dynamics at §15.7 below.
+It is struck from the shelf this section keeps: the shelf
+is now Oral, Exhibition, Feet, and any later candidate.
 
 ### 15.5 Open tuning — undecided, labelled as such
 
@@ -1174,6 +1184,94 @@ resolution-sequence timing windows — to be fixed per path
 when its content is authored, under the registry
 discipline of §4.
 
+### 15.7 The Bondage track — held, and the holding
+
+**Commission.** Owner, 2026-11-27 00:48 PT: "definitely
+make bondage one." Bondage leaves the tracks doc's shelf
+and stands as the fourth path. Its spec is the tracks
+doc's §4.4, on the hidden-desire line written at that
+section's head — the admission §15.4's test requires, in
+the order §15.4 requires it: the line first, then the
+dynamics, against §15.1 as a checklist.
+
+The Bondage track (tracks doc §4.4): the craving to be
+*held* — restraint she outwardly endures as one more
+discipline and inwardly craves as the one place she is
+allowed to stop deciding. Its arena is wherever she is
+bound: the rope loft and the parlor's display in town, and
+in battle the held ground itself — a bound girl does not
+move, so this path's battle presence is positional: she is
+placed, and the fight happens around the anchor she makes
+of herself.
+
+- **Threshold and boon.** At threshold, restraint becomes
+  something her body knows how to *use*: she can take the
+  **Anchorhold** — bound hand and foot to a fixed point (a
+  post, a ring, the party's own ward-anchor), she holds a
+  position perfectly and cannot be moved, knocked down,
+  grappled off it, or interrupted while she holds. What the
+  party gets is a fixed point that cannot be taken from
+  them: her wards and channels complete, her position is
+  cover that does not break, and at deep tiers an enemy who
+  comes for the bound girl has walked into the fight's most
+  defended ground. A free body can always be driven off;
+  hers cannot. The restraint is the weapon — the track's
+  old shelf name for this was the rope-bunny inversion, and
+  the inversion survives honestly: the girl the rope holds
+  is the girl the enemy cannot move.
+- **Investment.** Two axes: **endurance** — how long she
+  can hold before the body, not the will, calls it done
+  (the vigil's length, the channel's completion); and
+  **depth** — what the holding can carry (ward strength,
+  the tier of channel or rite the stillness can sustain
+  without breaking).
+- **Need.** Each holding feeds the need to be held. The
+  rope answers the moment — the deciding stops — and
+  teaches the body to expect the stopping; an unbound day
+  at high pressure is a day of a girl touching her own
+  wrists, restless in a freedom she did not ask for. The
+  pressure is the difference between holding herself still,
+  which costs her will every minute, and being held, which
+  costs nothing and gives it back.
+- **Fixation — the holding.** Fired need consumes her
+  turn or her scene agency in the act itself: she binds
+  herself — or, where the rope is another's work, settles
+  into it and stops answering — and stays, fixated on being
+  held, until the holding completes. In battle it wears the
+  track's own shape: she takes the Anchorhold unbidden, on
+  ground of the craving's choosing, not the player's — a
+  fixed point planted where she wanted to be held, which
+  the party must now fight around. Per the standing law
+  above, the holding consents to nothing: it takes her
+  movement, not her agreement — a bound girl in fixation
+  has signed nothing, and anyone who would use her state
+  acts under the ordinary rules, not under anything the
+  state gives them (§13.6).
+- **Resolution — working the knots.** The player works her
+  through it by working the tie itself: a knot sequence,
+  each knot attended in the order the rope was laid —
+  check, ease, hold, release — advancing the completion of
+  the holding she is fixated in. A knot worked out of order
+  does not advance her and does not punish. There is no
+  cutting her out of it: a cut rope ends a tie, not a
+  fixation, and the state ends, as every fixation ends,
+  only by the act completing — the holding finishing its
+  full course, and the rope coming off a girl who has been
+  held *enough*.
+- **Vow note.** The boon has two sources, and the vow
+  reads them differently. Self-tied holding is self-play:
+  under the Untouched vow it suspends with all self-play
+  (§13.5), and she cannot build this pressure herself while
+  the vow holds. Being bound by a partner, a keeper, or the
+  world is not hers: that pressure follows the §12.4 split —
+  it can fire the holding, and feeds Temptation at the
+  double rate.
+
+**Open tuning.** Numeric only, under §15.5's discipline:
+this track's need curve and cap, endurance and depth step
+sizes, and the knot sequence's timing windows — fixed when
+its content is authored, not invented here.
+
 ---
 ## 16. Amendment 2026-11-26 22:46 PT — Umbra's conditioning: the corrupter is her
 
@@ -1217,7 +1315,8 @@ The boons are finite. Per cycle — a day, a rest, a
 harvest round; the cycle's definition is tuning — the
 party-facing outputs of the embodied abilities are a
 limited supply: milk servings (§14.2), the Afterglow's
-benefit (§15.3), service rendered (§15.2). What is given
+benefit (§15.3), service rendered (§15.2), the vigil kept
+(§15.7). What is given
 to one member is not given to another.
 
 Each party member carries an **attention condition**: an
@@ -1399,7 +1498,7 @@ discipline as §4:
   telegraphed in Umbra's register (Decision 19; §16.9).**
 
 **Cross-references.** Attention and the boons: §14.2,
-§15.2, §15.3. Marks and track composition: §13.2.
+§15.2, §15.3, §15.7. Marks and track composition: §13.2.
 Accrual: §13.1, §13.3. Proposers: §5, §13.2; the harvest
 moment: §12.3. The vow split and Temptation: §12.4,
 §13.5. Gain cross-talk: Decision 16 (§15.6). Consent

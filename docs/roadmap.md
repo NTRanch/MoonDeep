@@ -54,12 +54,12 @@ deterministic, headless-testable:
 | `conditioning` | Per-track conditioning (0–100, tiers 0–5 at 20/40/60/80/100), the three sources (Self 4 / Partner 7 / Enemy 10 per interval) and their residue rules |
 | `craving` | Per-track craving clocks: period `max(1, 6 − tier)` days, unmet escalation (voice lines → +10% Lust gain per unmet track → disobedience-table entry at double-period) |
 | `depth` | The Depth ratchet (tiers 1–5), tier benefits (Echoes, Second Sight, Whisper Motes, The Wielded Bar, Two Hands on the Wheel), named triggers, susceptibility compounding, enemy imprinting and trigger variants, the one-time Unraveling |
-| `economy` | Gold flows: church tiered removal (50 g base tier shape from the design basis), fountain partial reduction, track income flavors (Dairy sales, Slave wages, Doll gifts/tribute) |
+| `economy` | Gold flows: church tiered removal (50 g base tier shape from the design basis), fountain partial reduction, track income flavors (Dairy sales, Slave wages, Doll gifts/tribute, Bondage fees) |
 | `expedition` | The expedition clock: Lust per character 0–100, raised **only** by landed lust-channel attacks, **never decays in the field**; HP as a fully separate axis with separate services |
 | `party` | Party state, per-character Lust/profiles, shared-source Depth resonance |
 | `rng` | The run's seeded RNG stream: every roll (disobedience, benefit, spark) draws at a defined tick point; sessions and battles replay exactly from seed |
 | `session` | Subspace sessions: intervals, source selection, benefit engine (gold 55%; stat glimpse 12% + 1%/interval spent, one glimpse converting permanent at a tier crossing; skill spark 5% + 1%/interval beyond the third, duplicates → permanent stat +1), subspace multipliers (conditioning ×1.5 in subspace; Depth amplifier ×(1 + 0.25 × Depth tier)) |
-| `tracks` | The three track specs as data (Dairy, Slave, Doll) + the §4.5 extension frame — a track is a record (act, install, economy, agency expression, presentation stages ≤3, endings), not a code path |
+| `tracks` | The four track specs as data (Dairy, Slave, Doll, Bondage) + the §4.6 extension frame — a track is a record (act, install, economy, agency expression, presentation stages ≤3, endings), not a code path |
 | `vow` | The Untouched Path: vow state, Resolve stacks (+2% XP, +1% crit per stack, cap 10; one stack spendable to auto-pass a disobedience roll), Temptation (0–100; +2 landed lust attack, +3/day per unmet installed craving, +5 per subspace entry, +1 per vetoed Odile-first dialogue), the next-rest Resolve check and the break/re-swear rules, milestone boons by campaign thirds (Stillwater Mind, The Untempted Eye, Crown of Resolve + Untouched ending + Odile Mode unlock) |
 | `world` | Campaign state: day clock, town/dungeon structure, ending evaluation (per-track agency-flip endings, *Fully Hers* composite at 3+ tracks tier 4+, Depth-gated endings, Untouched ending) |
 
@@ -76,7 +76,7 @@ deterministic, headless-testable:
 - **Typed refusals.** Illegal transitions (self-play while sworn,
   cleansing a track with no imprint residue, spending Resolve at zero
   stacks) return typed errors, never panics or silent no-ops.
-- **Tracks are data.** A new track (§4.5 candidates: Oral, Bondage,
+- **Tracks are data.** A new track (§4.6 candidates: Oral,
   Exhibition, Feet) is a new record + its per-heroine hidden-desire
   line, not a new subsystem.
 - **No engine types cross the boundary.** Core speaks in its own
@@ -177,10 +177,10 @@ slice that lands under its floor has not landed.
   the studio build machine and in the development sandbox.
 
 ### S1 — Data layer: tracks, dialogue, tuning as assets
-- Track specs (§4.1–4.3 + extension frame), dialogue records, and
+- Track specs (§4.1–4.4 + extension frame), dialogue records, and
   tuning load from data files through the asset pipeline; hot reload
   in debug builds.
-- **Acceptance:** headless test — core builds all three tracks from
+- **Acceptance:** headless test — core builds all four tracks from
   the shipped data files and rejects a malformed record with a typed
   error naming the field; shell test — editing a tuning value in the
   data file changes core behavior without recompilation (debug).

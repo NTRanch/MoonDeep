@@ -450,3 +450,18 @@
   carries the mapping. Mechanics keep their names (take
   service, the Yield stance, Household / Perfect Service).
   Quoted Owner words keep the old name.
+- FOURTH TRACK — BONDAGE ADMITTED FROM THE SHELF
+  (2026-11-27 00:48 PT): Owner ruling — "definitely make
+  bondage one." Bondage leaves the extension shelf and
+  stands as the fourth conditioning track: spec at
+  docs/design-conditioning-tracks.md §4.4 (Track
+  interactions renumbered §4.5, the extension template
+  §4.6), dynamics at docs/design-contracts.md §15.7,
+  authored against the §15.1 six-element pattern in full.
+  Admission followed the shelf's own order: Solenne's
+  per-heroine hidden-desire line written first, at §4.4's
+  head — the stillness she performs as discipline, craved
+  as imposed rest. The boon is the Anchorhold: bound to a
+  fixed point she cannot be moved, knocked down, or
+  interrupted — restraint turned to the party's fixed
+  point. Remaining shelf: Oral, Exhibition, Feet.

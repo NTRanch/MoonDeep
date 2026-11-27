@@ -168,7 +168,7 @@ matrix stays shippable.
 
 Each spec: the act, what it installs, tier effects, benefits, the craving's
 disobedience act, presentation stages, and the town/NPC surface. Extension
-tracks (§4.5) prove the frame is general: any kink that fits *act → craving
+tracks (§4.6) prove the frame is general: any kink that fits *act → craving
 → economy* can be added without new systems.
 
 ### 4.1 The Dairy Track — breasts → the hucow (studio-specified)
@@ -307,7 +307,77 @@ inside the arrangement, not the arrangement's name.
   it) vs *The Trainer* (agency flip: she teaches the bathhouse's girls —
   the doll runs the dollhouse).
 
-### 4.4 Track interactions
+### 4.4 The Bondage Track — rope → the held girl (Owner-admitted 2026-11-27)
+
+- **Hidden desire — Solenne.** The discipline she is proudest
+  of is stillness: the vigil kept motionless, the posture held
+  past comfort because the rule asks it. Umbra's version is
+  simpler — she wants the stillness *imposed*, the rope to do
+  the holding so her will can stop performing it and rest
+  inside it: restraint she outwardly endures as one more
+  discipline and inwardly craves as the one place she is
+  allowed to stop deciding. (Written 2026-11-27 under §4.6's
+  rule: no track ships for a heroine before her line exists.)
+- **Acts.** In subspace she practices on herself — wrist and
+  ankle ties, a training harness, breath-and-stillness drills
+  against the rope's patience; partners tie her (formal rope
+  work, suspension at deep tiers, being left bound as a
+  household fixture); a rope-frame fixture is the lab's
+  version. Enemy source: binding and net traps, grapples that
+  end in restraint, captor scenes survived.
+- **What it installs.** The craving to **be held** — not
+  touched, not used: *held*. Progression runs sensation first
+  (the rope's pressure becomes comfort, then sought), then
+  duration (she settles instead of struggling, then asks with
+  her posture to be left longer), then surrender of the clock
+  (at deep tiers she stops tracking how long; time in rope is
+  the track's own country). Fullness' analogue is
+  **looseness**: an unbound body at high tier reads as
+  unfinished — she fidgets, touches her wrists, dreams of
+  knots.
+- **Economy.** The track the old shelf note said "pays in
+  freedom" — and it does, but freedom has a gold face: keepers
+  pay to have her held (a bound vigil kept in a patron's hall,
+  a prisoner-display at the parlor), and her escape work is
+  hireable (she tests other people's locks, wards, and cells —
+  the only track whose income is other people's restraint).
+  Deliberately *episodic where Slave's wages are steady*: big
+  fees, irregularly, when someone wants a girl who can be
+  bound beautifully or a lock proven honestly.
+- **Benefits.** Paired stat: VIT (a body trained to endure) /
+  DEX (hands that know knots from inside them). Skills:
+  **Anchorhold** (the boon as loadout skill — contracts §15.7
+  carries its dynamic: rooted, she cannot be moved, knocked
+  down, or interrupted while she holds), **Slipknot** (escape
+  any mundane restraint, once per expedition — the track's
+  signature irony, kept honest by the craving: the girl who
+  can always leave is the girl who stays), **Read the Rope**
+  (recon: read a restraint, trap, or captor's rigging at a
+  glance — its maker's skill and its weakness).
+- **Disobedience act.** Touching her wrists together and
+  holding them out — offering them. At deep tiers: kneeling
+  into the posture of a tie she isn't in, and waiting to be
+  made real.
+- **Presentation.** Rope-marks as a portrait detail at set
+  stage (faint, worn proudly), harness and rope-belt outfit
+  line, posture stages (early: she stands straighter, as if
+  already held; set: wrists carried together at rest; deep:
+  the offered-wrists idle in town).
+- **Town surface.** The ropemaker's loft (new operator: the
+  Rigger — rope and fittings sold, formal tying as a partner
+  service, partner-conditioning source), the parlor's
+  prisoner-display (satisfies the craving without a
+  self-session), a lock-and-ward shop whose keeper hires her
+  escape tests.
+- **Ending flags.** *The Held* (kept bound in a keeper's
+  house — displayed, cherished, and let out exactly as often
+  as the arrangement says; the peace of a girl whose
+  stillness is finally someone else's job) vs *The Rigger*
+  (agency flip: the loft is hers; nobody in town is tied
+  without her hands or her leave, and her own rope hangs by
+  her own door, for her own asking).
+
+### 4.5 Track interactions
 
 - **Dominance.** Her highest track is her *dominant* track: it owns the
   majority share of her disobedience table, her deep-tier dialogue
@@ -327,7 +397,7 @@ inside the arrangement, not the arrangement's name.
   and allies who know it own the antidote (satisfy or soothe her before
   the disobedience table does it for them).
 
-### 4.5 Extension template (future tracks)
+### 4.6 Extension template (future tracks)
 
 Any kink that fits the frame slots in with no new systems: **act** (the
 subspace practice), **install** (the craving + its object), **economy**
@@ -335,11 +405,20 @@ subspace practice), **install** (the craving + its object), **economy**
 disobedience act and dialogue effect), **presentation** (3 stages max),
 **agency-flip ending**. Named candidates on the shelf, one line each:
 *Oral* (gag reflex trained away, in shown progression → service-blowjob
-mastery economy); *Bondage* (the rope-bunny inversion: escape-artist and
-contortion skills — the track that pays in *freedom*); *Exhibition* (being
+mastery economy); *Exhibition* (being
 seen → performance fees, reputation system hook); *Feet* (worship given
 and received → court-intrigue recon skills). Each waits for its own
 per-heroine hidden-desire line before it ships for that character.
+
+**Admitted from the shelf — *Bondage* (Owner ruling,
+2026-11-27 00:48 PT).** Bondage is struck from the candidates
+above: it is a full track at §4.4, its dynamics at contracts
+§15.7, on Solenne's hidden-desire line written at §4.4's
+head. Its shelf note survives here as the record of its first
+shape — *the rope-bunny inversion: escape-artist and
+contortion skills — the track that pays in freedom* — and
+§4.4 keeps the inversion (Slipknot) while ruling the
+craving's object to be the holding, not the escape.
 
 ---
 
@@ -417,7 +496,7 @@ it's why Temptation has to be felt rather than merely counted.
 ## 6. Surfaces and production notes
 
 - **UI.** One new screen: the **Body & Tracks wheel** — her portrait,
-  three (later more) track dials with tier pips, craving clocks, Depth
+  four track dials with tier pips, craving clocks, Depth
   pips, and — only while sworn — the Temptation needle. In combat nothing
   new is drawn: cravings express through the existing Battle-Lust bar and
   disobedience system, which is the point — this system lives inside the
