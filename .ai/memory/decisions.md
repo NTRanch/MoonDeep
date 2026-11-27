@@ -155,3 +155,33 @@
   contracts §12 is fully resolved (Decisions 1–5); Decisions
   6–12 of the walk belong to the architecture and art-bible
   docs.
+- SLINT VERSION PIN — CONDITIONAL (2026-11-26 22:25 PT):
+  Owner ruling on docs/slint-android-architecture.md §5.1.
+  Resolves §5.1 conditionally. The estate pin is Slint 1.19.1
+  IF the Torogao Mobile feasibility test passes (the
+  completion lane's gates plus an APK/AVD smoke, run on
+  Torogao Mobile bumped from its proven 1.14.1 lockfile;
+  evidence lane running, record at the hatch-side
+  ~/workspace/slint-119-feasibility-20261126/RECORD.md), ELSE
+  1.14.1, Torogao's proven lockfile. No final version is
+  settled: a follow-up entry records the pin when the
+  feasibility verdict lands.
+- TILT INPUT — DRAG BASELINE, TILT OPPORTUNISTIC ONLY
+  (2026-11-26 22:26 PT): Owner ruling on
+  docs/slint-android-architecture.md §5.3. Resolves §5.3.
+  Drag/pointer parallax is the baseline every build supports;
+  device tilt is an opportunistic enhancement only, never
+  required for any beat.
+- DESKTOP SLINT SCOPE — DEV/TUNING SURFACE ONLY
+  (2026-11-26 22:27 PT): Owner ruling on
+  docs/slint-android-architecture.md §5.5. Resolves §5.5.
+  MoonDeep's desktop Slint build is a dev/tuning surface
+  only; promoting it to a shipped desktop face is a separate
+  future decision.
+- PACKAGE/VERSION CONTINUITY — CONTINUE THE DEMO LINE
+  (2026-11-26 22:27 PT): Owner ruling on
+  docs/slint-android-architecture.md §5.4. Resolves §5.4.
+  The Slint shell continues the Bevy demo's version line
+  under package ai.ntranch.moondeep; there is no version
+  restart. Ruled ahead of the release-time decision the doc
+  originally waited for.

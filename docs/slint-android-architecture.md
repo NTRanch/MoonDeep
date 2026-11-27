@@ -8,6 +8,34 @@ or its slice gates for the Bevy shell; where this doc's slices (A1–
 A4) meet the roadmap's slices (S0–S9), the core work is shared and
 counted once.
 
+**Amendment 2026-11-26 22:25 PT — Decision 6 ruled
+CONDITIONALLY: the Slint version pin.** The estate pin is Slint
+**1.19.1 if** the Torogao Mobile feasibility test passes (the
+completion lane's gates plus an APK/AVD smoke, run against
+Torogao Mobile bumped from its proven 1.14.1 lockfile; evidence
+lane running, record at the hatch-side
+`~/workspace/slint-119-feasibility-20261126/RECORD.md`), **else
+1.14.1**, Torogao's proven lockfile. The pin is *not* settled:
+a follow-up entry records the final version when the verdict
+lands. §5.1 is recorded resolved-conditionally.
+
+**Amendment 2026-11-26 22:26 PT — Decision 7 ruled: tilt
+input.** Drag/pointer parallax is the baseline; device tilt is
+an opportunistic enhancement only, never required for any
+beat. §5.3 is recorded resolved; §2.3's parallax bullet already
+states this and now stands as ruled, not proposed.
+
+**Amendment 2026-11-26 22:27 PT — Decision 8 ruled: desktop
+Slint scope.** MoonDeep's desktop Slint build is a dev/tuning
+surface only; promoting it to a shipped desktop face is a
+separate future decision. §5.5 is recorded resolved.
+
+**Amendment 2026-11-26 22:27 PT — Decision 9 ruled:
+package/version continuity.** The Slint shell *continues* the
+Bevy demo's version line under `ai.ntranch.moondeep`; there is
+no version restart. §5.4 is recorded resolved, ahead of the
+release-time ruling it originally waited for.
+
 ---
 
 ## 1. Architecture — one core, two shells
@@ -70,6 +98,8 @@ per-crate `packaging/` with `build-apk.sh` + `AndroidManifest.xml`
 as `ai.ntranch.moondeep` 0.1.0 (the Bevy demo APK), and the Slint
 shell succeeds it as the Android build of record under the same
 package id; version continuity at release time is Open Decision 4.
+(Decision 4 was ruled early — 2026-11-26 22:27 PT, Decision 9 of
+the walk: the version line continues; see §5.4.)
 
 ## 2. The interactive animation model
 
@@ -138,7 +168,9 @@ possible.
 - **Parallax.** Background depth layers offset against the
   character plane — by drag on touch devices, by pointer position
   on desktop. Device tilt is opportunistic only (Open Decision 3):
-  drag is the baseline every build supports.
+  drag is the baseline every build supports. (Ruled
+  2026-11-26 22:26 PT, Decision 7: tilt stays opportunistic,
+  never required; see §5.3.)
 
 ### 2.4 The scene grade — duality as a render parameter
 
@@ -216,6 +248,17 @@ screenshots at judging size for anything claiming presentation.
    deliberate events (the roadmap Fork B discipline, applied to
    Slint). The exact pin is set at A1's brief from what the
    Torogao Mobile build already proves on primo. Decider: Owner.
+   **RESOLVED — CONDITIONAL, 2026-11-26 22:25 PT (Decision 6).**
+   The pin is Slint **1.19.1 if** the Torogao Mobile feasibility
+   test passes — the completion lane's gates (core and facade
+   tests, strict clippy, fmt) plus an APK build and AVD smoke,
+   run on Torogao Mobile bumped from its proven 1.14.1 lockfile;
+   evidence lane running, record at the hatch-side
+   `~/workspace/slint-119-feasibility-20261126/RECORD.md` —
+   **else 1.14.1**, the proven lockfile. No final version is
+   settled by this entry: a follow-up resolution records the
+   pin when the feasibility verdict lands, and A1's brief takes
+   its pin from that entry.
 2. **Strip format.** PNG sequences at authoring, packed to a
    texture atlas at build time (recommended — draw-call and
    memory discipline on Android), vs sequences shipped as-is.
@@ -223,13 +266,26 @@ screenshots at judging size for anything claiming presentation.
 3. **Tilt input.** Drag/pointer parallax is the baseline; device
    tilt is opportunistic where sensors and permissions allow,
    never required for a beat. Decider: Owner at A2.
+   **RESOLVED 2026-11-26 22:26 PT (Decision 7), as written
+   above:** drag/pointer parallax is the baseline every build
+   supports; device tilt is an opportunistic enhancement only,
+   never required for any beat.
 4. **Package/version continuity.** The Slint shell succeeds the
    Bevy demo APK under `ai.ntranch.moondeep`; whether its first
    release continues the demo's version line or restarts it is a
    release-time ruling. Decider: Owner, at first release.
+   **RESOLVED 2026-11-26 22:27 PT (Decision 9), ahead of first
+   release:** the Slint shell *continues* the Bevy demo's
+   version line under `ai.ntranch.moondeep`; there is no version
+   restart. The first Slint release takes the next version on
+   the demo's line.
 5. **Desktop Slint scope.** The desktop build is a dev/tuning
    surface only; promoting it to a shipped desktop face would be
    a new decision, not an A-slice side effect. Decider: Owner.
+   **RESOLVED 2026-11-26 22:27 PT (Decision 8), as written
+   above:** the desktop Slint build is a dev/tuning surface
+   only; promoting it to a shipped desktop face is a separate
+   future decision, not an A-slice side effect.
 
 ---
 
