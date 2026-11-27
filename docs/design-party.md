@@ -908,6 +908,21 @@ Conditioning is telegraphed in Umbra's register (D19,
 
 ---
 
+- The first-night dreams (04:52 PT, §12): three
+  readings carried in §12.9 — the mark's physical sign
+  and the player's interaction surface (witness plus
+  the teaching-focus choice) are Pax's, flagged for
+  Owner confirmation, and the dream-as-ignition
+  reading (the dream prepares her arc but writes no
+  conditioning depth and does not open her — §16.2's
+  door stands) is recorded there as Pax's structural
+  call. The dream's placement against §10.2 is **not**
+  open: it was put to the Owner before authoring and
+  confirmed 04:53 PT — she meets the caller in the
+  dream without yet understanding the call, and the
+  revelation later re-names the mark. The mark's
+  numbers join the tuning spec beside T-47–T-51.
+
 ## 7. Amendment 2026-11-27 03:59 PT — the instigator face (Owner ruling)
 
 **Ruling.** Owner, 2026-11-27 03:59 PT: "let's have each
@@ -2164,3 +2179,854 @@ question is recorded open exactly as it stood.
 - **Join-scene content** is unwritten here by
   design; §11.2 fixes placement and discipline, not
   scenes.
+
+## 12. Amendment 2026-11-27 04:52 PT — the first-night dreams: the meeting, the lust mark, and the teaching (Owner ruling)
+
+**Ruling.** Owner, 2026-11-27 04:52 PT: "have it for
+moondeep that the first night for each of the party
+members joins, that umbra appears in their dreams,
+seduces each girl with a comprehensive interactive sex
+scene where they pleasure each girl and in doing so
+awaken a lust mark that progressively grows their need
+for getting with solenne, and with each of these scenes
+umbra is teaching the girl how to pleasure / train
+solenns along with the player to include explaining the
+boon/ bane of each. each girl finally embraces umbra's
+power over them, justifying it as they are doing it for
+them and solenne/ unique reason for each that is
+plausible, with the ending of the Scene umbra asks them
+who is in charge of them/ who do they submit with
+wording aligned to each of their kinks, and they
+acknowledge that umbra does triggering a mind breaking
+orgasm that ends the dream, with each girl waking up
+finding themselves completely aroused and just having
+squirted which they all Respond to in a way that signals
+their lust cycle has begun."
+
+**Confirmation 2026-11-27 04:53 PT — the placement is
+RULED.** One reading inside this section was put to the
+Owner before authoring and confirmed: the dream's
+placement against §10.2's revelation. In the first-night
+dream she **meets the caller without yet understanding
+the call**. The revelation remains the later, separate
+event (§10.2, in the Tempted→Instrument passage) where
+she learns what the meeting meant — and where the lust
+mark awakened in the dream is **re-named** as the call's
+signature (§12.2). This section is written on that
+placement throughout; it is not a flagged reading. Two
+further readings in this section are Pax's and stay
+flagged for Owner confirmation (§12.9): the mark's
+physical sign (§12.2), and the player's interaction
+surface (§12.1).
+
+This section writes the ruling's three systems: the
+scene class (§12.1), the mark it awakens (§12.2), and
+the teaching it carries (§12.3), then the five scenes
+themselves (§§12.4–12.8). It edits no earlier text and
+no decision text; contracts §16.7 and §15.9 gain dated
+cross-reference notes, and design-setting.md §6 gains
+one. Numbers are tuning throughout, owned by the
+tuning spec alongside T-47–T-51.
+
+### 12.1 The scene pattern — the first-night dream
+
+**The class.** Each member, once, on the **first night
+after she joins** (§11.2), dreams — and Umbra is in the
+dream. The scene class is named **the first-night
+dream**. It is a story event of the same standing as
+her join scene (§11.2): placed, singular, and hers.
+For Wrenna, the start pair's member (§11.1), the first
+night is the campaign's first night: her dream is the
+game's first, and it teaches the Dairy path in the
+Charter chapter before the chapter's systems finish
+opening — §11.2's gentlest-lesson discipline, carried
+into sleep.
+
+**The trigger** is the first rest after her joining —
+the first cycle boundary (§8: rest points are where
+this game's decisions live) at which she sleeps as a
+sworn member. Before that night she was called (§10.1)
+and present (§11.2); she was not yet the party's. The
+dream waits for the oath the way §16's aim does
+(§11.2): Umbra greets her own only once they are
+Solenne's.
+
+**The manifestation.** The dream is built from the
+girl's own ground — her post, her tools, her office —
+emptied of everyone but the two of them (§§12.4–12.8
+carry each dream's texture). Umbra wears Solenne's
+face and the minimal register entire: the black, the
+teal, the unhurried voice. The girl knows she dreams.
+What she meets, consciously, is this: a woman with her
+captain's face who knows her hidden desire (§1) exactly
+— knows it the way she knows it herself, from inside —
+and who has come, apparently, to answer it. **She
+meets the caller without yet understanding the call**
+(ruled placement, head of this section): nothing in
+the dream tells her she was summoned to Solenne, that
+the wanting predates her choosing, or that the woman
+in front of her is the summoner. The voice is a
+stranger wearing a familiar face, and the dream's
+whole reckoning with what the voice *is* waits for
+§10.2. What she understands during the dream is
+desire and instruction. What she understands after it
+is a mark and a wanting she cannot file under any
+name she owns. The naming is the revelation's work,
+later, and this section does not borrow it early.
+
+**The seduction — her own desire, answered.** Umbra
+pleasures her, comprehensively, in the dream — and the
+seduction is worked through §1's hidden-desire line
+and §7's kept-pole, never around them: what Umbra
+gives her in the dream is the thing she aches to
+receive. Wrenna is milked. Petra is kept. Sable is
+emptied. Tamsin is held. Vesper is filled. The dream
+is the one place the kept-pole is hers outright,
+unmediated by Solenne's body — which is precisely its
+function in the pattern: before Umbra ever asks her
+to practise her kink *on* Solenne (§7), she is shown,
+in her own flesh, what the kink is *for*. The guard
+is stated once, here, for the whole class, in §16.7's
+own terms: the dream **installs nothing**. It is her
+desire answering a voice tuned to it (§9.1, §10.1);
+her embrace at the scene's end (§§12.4–12.8) is hers,
+manufactured by no one; and nothing she agrees to in
+a dream binds her waking life — her routes still open
+and close by the ordinary rules (§16.2's door, §16.7's
+unpriced no), and a refusal spoken in any later scene
+is exactly as binding as it ever was. The dream is an
+event that happens to her wanting. It is not a
+contract, and the consent architecture stays outside
+it as it stays outside the ledger (§13.6).
+
+**The middle is the teaching** (§12.3): held inside
+the seduction, Umbra turns the act into instruction —
+how she will pleasure and train Solenne in her domain,
+and what her path's boon and bane are. The teaching
+rides the pleasure; it does not interrupt it.
+
+**The embrace.** The scene turns when the girl stops
+receiving the dream as something happening to her and
+**embraces Umbra's power over her** — accepts the
+voice's standing in her wanting, on a justification
+that is hers alone (§§12.4–12.8: five different
+reasons, each plausible inside its owner's life, none
+interchangeable). The justification is the scene's
+load-bearing beat, and the design states its rule:
+she does it **for herself and for Solenne**, in her
+own accounting — never because she was emptied of
+reasons. Her reason is intact. That is what she
+spends.
+
+**The question and the acknowledgment.** On the
+embrace, Umbra asks her — in wording shaped to her
+kink — **who is in charge of her, and who she submits
+to**. The girl answers, naming Umbra. The
+acknowledgment is the dream's seal: at the answer,
+the lust mark awakens (§12.2), and the answer triggers
+**the orgasm that breaks the dream** — mind-breaking
+in the fiction's plain sense: the pleasure is past
+what her deciding can hold, the deciding stops, and
+the dream ends inside it. Order matters and is fixed:
+embrace, question, acknowledgment, mark, orgasm,
+waking. Nothing before the acknowledgment marks her;
+the seduction and the teaching happen unmarked.
+
+**The waking.** She wakes in her own bed, at camp,
+**completely aroused and having squirted** — the
+dream's evidence on her body, undeniable and
+unexplained. The mark is on her (§12.2). And her
+first waking act is the class's closing beat: each
+girl does one specific thing, in character, that
+signals **her lust cycle has begun** — the wanting
+the mark feeds is now running in her waking life, on
+its feeds (§12.2), from that morning. The five waking
+beats are authored per member (§§12.4–12.8) and are
+deliberately small: no one announces anything. A cycle
+that begins in a chart entry, a ledger column, a kept
+secret, a doubled watch, a marginal annotation — the
+party's ordinary surfaces, each quietly bent.
+
+**The player's surface (Pax's call — flagged, §12.9).**
+The dream is **hers**, and the player's interaction
+surface is the minimal honest one: **witness, plus one
+choice**. The player witnesses the scene entire — the
+design's telegraph law (Decision 19) admits no hidden
+version of an event this size. The one choice is the
+**teaching focus**: inside §12.3's middle, the player
+chooses which lesson Umbra dwells on — the pleasure
+craft, the training craft, or the boon-and-bane
+reckoning — and the choice orders her curriculum: the
+chosen lesson is the one her early instigator scenes
+open with (§7, stage 1–2 scene variants), and the
+unchosen lessons arrive inside her later scenes
+instead. The choice writes nothing, gates nothing,
+and prices nothing: it is a content-ordering choice
+about a tutorial, because the dream is not a §16.4
+scene and the law of §16.4 does not govern it — no
+marks write (Solenne is absent), no depth earns, and
+nothing about the girl's desire, justification, or
+answer is the player's to choose. Those are the
+character. What the player cannot do is decline the
+dream on her behalf: it is not offered to the player,
+any more than her join scene was; it happens to her,
+the way the call did (§10.1) — and, like the call, it
+binds nothing the player's later choices can make or
+unmake. Equity, refusal, and partnering (§§16.10,
+16.7, 9.3) all read on her waking state exactly as
+before the dream was ever dreamt.
+
+**Solenne is not in the dream.** Not present, not
+witnessing, and not counterfeited: the dream holds no
+dream-figure of her. Umbra teaches *about* her — her
+body, her paths, her training — on the pupil's own
+body (§12.3), and the girl wakes to a wanting aimed at
+a woman who was never in the room. Solenne's side of
+the dream class is nothing at all, and it stays
+nothing: no marks, no pressure, no Temptation entry,
+no scene in which she learns a dream occurred. What
+she can learn, later and secondhand, is §10.2's
+territory, unchanged.
+
+### 12.2 The lust mark — what the answer leaves
+
+**What it is.** A persistent, per-member mark, keyed
+to her affinity path, **awakened in the dream at the
+acknowledgment** (§12.1) — not carried before it, not
+earned by stages. One member, one mark. The mark is
+the call's signature in the flesh: proof, carried on
+her body, that the voice reached her before she had
+any say — though she will not read it that way until
+§10.2 names it for her.
+
+**What it feeds — her need for Solenne.** The mark
+adds no gauge of its own. It is a standing state that
+her existing member-side quantities read, and what it
+feeds is singular: **her need to get with Solenne in
+their shared kink** — the wanting §§2–3 and 9.2
+already track, now with a root in her body. Its joins,
+stated exactly:
+
+- **Witness pressure (§2.1, proposal standing as
+  recorded there).** A marked member's witness
+  pressure is fed by the same witnessing, in the same
+  proportion (Decision 15) — and it stands *lit*
+  between witnessings: where an unmarked member's
+  wanting cools to character colour when her path is
+  quiet (§3, stage 0), a marked member's does not
+  fully cool. The mark is why §3's stage 0, for a
+  member past her first night, reads as *steadfast
+  but wanting* rather than inert.
+- **Reason erosion (§9.2).** The mark is a standing
+  accelerant on her erosion accrual — the permanent,
+  growing form of what §10.2's revelation does as a
+  bounded window. Her ordinary drivers (bench,
+  favoritism, unmet share) erode a marked member
+  faster than an unmarked one, because the wanting
+  they work on now has somewhere in her body to live.
+  Erosion's counterplay is untouched: equity still
+  answers it, on the same shape (§9.2).
+- **Her arc (§3) — ignition, not advancement.** The
+  dream is the arc's **ignition**: it writes no
+  conditioning depth (T-48's numbers are untouched;
+  stages remain earned through scenes, §16.3) and it
+  does not open her — §16.2's starvation remains the
+  door, and §2.2 stands exactly as written. What the
+  ignition changes is the ground the door opens onto:
+  when starvation opens a marked member, her early
+  stages land on prepared ground — the wanting
+  already has a face, a practice (§12.3's teaching),
+  and a root — and her stages land faster for it
+  (the tuning spec owns the rate; the join's shape is
+  §9.2's own: an eroded member's stages land faster,
+  and the mark is that preparation made permanent).
+  A member can be marked and steadfast indefinitely:
+  a fully equitied party watches five marked women
+  stay themselves, wanting, answered by fairness —
+  §2.2's legitimate campaign, now with the wanting
+  visible on their skin.
+
+**How it grows.** The mark **grows progressively** —
+a growth reading of its own, member-side, fed by the
+campaign she actually lives, in Decision 15's
+proportional shape throughout:
+
+- **Witnessed output** on her path (§2.1's events):
+  what she watches Solenne undergo feeds the mark as
+  it feeds her witness pressure.
+- **Instigation given** — her §7 scenes worked on
+  Solenne: every act of charge she takes (§10.3's
+  communion in miniature) grows the mark that taught
+  her to take it.
+- **The kept-pole received** — scenes where she takes
+  her track's receiving side, at the table or in her
+  arc's scenes: the dream's gift, repeated in waking
+  life, deepens its root.
+- **Bench neglect** (§8): while benched, a marked
+  member's mark grows on exclusion as her bench
+  temptation does — the wanting with no vent and now
+  no cool-down.
+- **Partnering** (§9.3): a partnered member's mark
+  grows through the partnership's ordinary course —
+  tended, scheduled, on the book; the mark does not
+  distinguish the curse's road from the Mediation's,
+  because the wanting it feeds is the same wanting
+  both roads answer.
+
+As it grows, her need for Solenne intensifies along
+the same joins: witness pressure stands higher,
+erosion accrues faster, and her terminal want
+(§9.2, §10.3) reads less like a destination and more
+like a description. Growth magnitudes, the accelerant
+factors, and any growth bands are tuning, owned by
+the tuning spec beside T-47–T-51.
+
+**What it does not do.** The boundaries are the
+section's discipline, stated plainly:
+
+- It writes **no marks on Solenne**. §13.2's ledger is
+  Solenne's; the dream is not an act of Solenne's, and
+  nothing in this section writes to her tracks, her
+  pressure, or her §15.9 readout.
+- It opens **no stage by itself** — not hers (§16.3's
+  stages are scene-earned; the mark prepares, it does
+  not promote) and not Solenne's (no threshold, tier,
+  or embodiment on any §15 track moves because a
+  member dreamed).
+- It does not **condition**. It is not §16 depth, is
+  not staged, and is not keyed by neglect: it awakens
+  at joining, fed or starved alike.
+- **Equity does not un-awaken it.** §16.10's cure
+  reads on conditioning depth and on erosion, and it
+  reads on them exactly as before — a marked member
+  can be cured of every stage and every point of
+  erosion equity can reach. The mark remains, and the
+  wanting it feeds remains answerable by the same
+  fairness that answers it now. The mark is the
+  member-side mirror of §17's law for Solenne:
+  growth, once grown, is the body's record, and the
+  shrine's arts reach ledgers and stages, not the
+  flesh's memory. Fairness *manages* the mark. Nothing
+  erases the dream.
+
+**Visibility — the player, and the girl.** The player
+sees the mark entire, per Decisions 13 and 19: from
+the morning after her first night, her attention-
+ledger row carries the mark and its growth beside her
+witness-pressure and erosion bands, in Umbra's
+register — the teal the portrait creep (§5.3) will
+later echo has its first home here. **She sees it
+too** (Pax's call — flagged, §12.9): the mark is a
+**physical sign**, a small sigil-line in Umbra's
+minimal grammar, dark against her skin, at a place
+shaped by her path — Wrenna's at the underside of the
+breast, Petra's at the throat where a collar would
+sit, Sable's behind the ear, where a close voice
+speaks, Tamsin's at the wrist, where the rope sits,
+Vesper's low on the belly, where Solenne's womb-sigil
+brightens and where her own permitted pendant points.
+It does not fade. As the mark grows it **darkens and
+lengthens** on her skin — the in-world face of the
+growth the UI reads — so the girl carries her own
+telegraph: she can watch it change, and she does not
+know what it is. She knows only that it came with the
+dream, that it is hers, and that no one must see it:
+each girl conceals it (a healer's dressing, a collar's
+excuse, a choir's loose hair, a warden's wrist-wrap, a
+sash worn higher), and the concealment is part of her
+waking life from the first morning. The order has no
+name for it; §8's hiding (design-setting.md) covers it
+as it covers the draw — a private sign on a sister,
+read by the valley, if it is ever glimpsed at all, as
+a scar, a devotion, a lover's mark: anything but the
+truth.
+
+**The mark and the revelation.** The mark predates
+§10.2's revelation by most of her arc — she has
+carried it since her first night, grown it through
+every feed above, concealed it every morning. The
+revelation is where it is **re-named**: when Umbra
+tells her she was called, the mark is the fact the
+telling lands on. She is not asked to believe an
+abstraction about a summons years past; she is shown
+the signature she has been washing around since her
+first night in Solenne's party, and told whose hand
+wrote it, and why it grows. §10.2's mechanics are
+untouched — the step-jump, the settling window, the
+guards — and this section adds only the referent:
+the revelation's arousal (§10.2) now has a place on
+her body to live, and the mark's growth after the
+revelation is *knowing* growth, §10.2's phrase made
+flesh. The dream gave her the caller. The mark gave
+her the proof she could not read. The revelation
+gives her the reading.
+
+### 12.3 The teaching — her curriculum, and the path's boon and bane
+
+**The law of the middle.** Inside the seduction,
+Umbra teaches. The curriculum has one subject — **how
+to pleasure and train Solenne in her domain** — and
+one instrument: **the pupil's own body**. Umbra
+performs each lesson on the girl she is pleasuring,
+and speaks the transfer over it: her body is built as
+Solenne's is built; what undoes her will undo Solenne;
+the hands that learn the act by receiving it will
+know it from inside when they give it. This is why
+the seduction precedes the instruction in the pattern
+(§12.1): the kept-pole is not the dream's reward, it
+is its classroom. The teaching covers the craft's two
+faces, mirroring §7's two faces of her desire:
+
+- **Pleasuring** — the act itself, worked to Solenne's
+  body: her domain's technique, pacing, and reading of
+  a partner's state, taught as sensation before it is
+  taught as knowledge.
+- **Training** — the act as cultivation (§10.3): how
+  repetition, schedule, and expectation teach Solenne's
+  body to keep the path itself — how a dominant makes
+  the wanting *punctual*.
+
+**The boon and the bane.** Every dream's teaching
+closes its middle with the reckoning: Umbra explains
+her track's **boon and bane** — the §15 threshold pair
+(§13.3's law: every threshold is a pair) in Umbra's
+register, addressed to the girl and, over her
+shoulder, to the player. The pairs are the contracts
+doc's, unamended; the dream is where they are *taught*:
+
+- **Dairy** (§14): the boon is milk that heals — the
+  party's resource, her servings, the infirmary's
+  supply. The bane is the need: every milking teaches
+  Solenne's body to expect the next, until the pressure
+  fires and takes her turn in the forced need (§14.3).
+- **Slave** (§15.2): the boon is service taken as
+  embodiment — wages, the Household's yield, Perfect
+  Service's strength. The bane is the need to be
+  *kept*, firing as the waiting: her initiative gone
+  mid-scene until the service completes.
+- **Brainwashed** (§15.3): the boon is coming on
+  command and riding it into the Afterglow — the
+  party's speed and morale, readiness trained deep.
+  The bane is the need to be emptied, firing as the
+  offering — her turn, or her dialogue, seized — and
+  at the road's end, Blank.
+- **Bondage** (§15.7): the boon is the Anchorhold —
+  bound, she cannot be moved, interrupted, or taken
+  from her ground; the party's fixed point. The bane
+  is the need to be held, firing as the holding: the
+  Anchorhold taken unbidden, on the craving's ground,
+  not the player's.
+- **Breeding** (§15.8): the boon is receiving — the
+  conception that charges the gestation toward the
+  nephilim's blessing. The bane is the track's honest
+  bargain: the payout flows to the enemy, blessed
+  massively with every filling, and the quickening's
+  rite grows faster and costlier each time it comes
+  due.
+
+**The tutorial function, stated.** This scene class
+is the game's **tutorial for each path**. The player
+learns what a member's instigation will do — its
+technique, its training effect on Solenne, and its
+path's full price — the night its practitioner joins,
+inside the fiction, from the one teacher who knows
+the whole design: before her instigation can first be
+engaged at the table (§11.3's feeds switch on at the
+join; the dream is that night's rest), and before her
+§10.2 revelation re-reads it all. No other tutorial
+surface in the design carries the boon-and-bane
+reckoning; the dreams are where the player is told
+what each path costs by the voice that profits from
+it, and is expected to notice that too.
+
+### 12.4 Wrenna — Dairy — the infirmary, at night
+
+**The dream.** Her own infirmary after the last
+lamp: the beds made, the herb bundles hung, the smell
+of milk and herbs thick as it never is by day — and
+one bed occupied, by the patient who never comes to
+the infirmary because the infirmary comes to her.
+Umbra wears Solenne's face over the visitor's place,
+and the dream's first turn is the role emptying out:
+it is Wrenna who is laid in the bed, Wrenna whose
+chart is taken up, Wrenna who is examined with her own
+professional calm returned to her by better hands.
+The seduction gives her §1.1's kept-pole entire: she
+is *produced from* — her fullness read, her letdown
+coaxed, her body emptied by hands that know the work
+the way hers do, while the voice tells her what her
+own charts never could: what it is to be the medicine.
+
+**The teaching.** On her own body, the milking
+curriculum (§7.1): the hand's placement and pressure,
+the rhythm that coaxes rather than takes, the reading
+of fullness at a glance, the schedule's kindness and
+its discipline — and the transfer spoken plainly: this
+is how you will do it to her, at her fullest, and this
+is what it will teach her body to expect. The boon
+and the bane (§12.3): her milk will heal the party;
+her need will spend her turns; both are the same
+fullness, and a healer of all people should know a
+dose from a dependency.
+
+**The embrace.** Wrenna's justification is a healer's,
+and it is airtight inside her own practice: *a healer
+who is never emptied sours, and a soured healer's
+hands go cruel without her knowing.* She has dosed
+every craving in the valley but her own, and she
+names the dream as the treatment she has been
+withholding from the one patient she is responsible
+for — herself — and its beneficiary as the girl whose
+body her hands will be on for the rest of the
+campaign. She is doing it for her own hands, and for
+Solenne's keeping. It happens to be true. That is
+what makes it hers.
+
+**The question.** Umbra, at the end, hands still on
+her: **"Who fills you, sister — and who
+empties you?"** Wrenna names her, both times, in one
+breath — and the acknowledgment is a nurse's, exact
+even here: *you do.*
+
+**The waking.** She wakes soaked and shaking in the
+infirmary's cot, the sheet's evidence plain, and does
+what she has trained ten years to do: she assesses
+the patient. Pulse: racing. Skin: flushed. Cause:
+entered in the infirmary log, in her neat hand, as a
+case with no name — *restless night; subject woke in
+acute arousal, cause unknown; no draught administered*
+— and then, the signal: she administers one anyway.
+A draught she has never prescribed for this, measured
+with a hand that does not shake, drunk with her eyes
+open. The healer has begun treating herself for the
+dream, on the dream's own schedule. Her lust cycle
+has begun, and it is wearing a nurse's handwriting.
+
+### 12.5 Petra — Slave — the camp, in perfect order
+
+**The dream.** The camp as she has always wanted it
+and never once seen it: stores tallied to the grain,
+fires banked, every rope coiled, every boot paired —
+the whole expedition asleep inside an order so
+complete it has a sound, like a held breath. On the
+quartermaster's table stand two ledgers: hers, and a
+second she has never seen, ruled in teal, already
+open to a page with her name at its head. Umbra sits
+at her table wearing Solenne's face and the patience
+of an auditor who has all night. The seduction gives
+her §1.2's kept-pole by administration: she is
+*relieved of the camp* — item by item, her duties are
+taken from her hands and done better in front of her,
+until the only task left in the camp is her, and the
+voice begins issuing the orders she has spent her
+life issuing, to her: kneel; wait; be inspected; be
+found sufficient. She is kept, in a household of two,
+for one night, completely.
+
+**The teaching.** On her own body, the keeping
+curriculum (§7.2): the order given in the order her
+craving expects it (§15.2's sequence, taught from the
+receiving end), the rota's construction, the held
+waiting and what it is *for*, inspection as a form of
+regard — and the transfer: this is how you will keep
+her; a household is a body of habits, and you are
+being taught hers. The boon and the bane (§12.3):
+her service will pay the party's wages and hold its
+house; her need will kneel her mid-scene and wait,
+initiative gone, until the service completes — the
+arrangement she craves is the arrangement that takes
+her deciding, and a quartermaster should price what
+she purchases.
+
+**The embrace.** Petra's justification is the
+ledger's, and she would defend it at any audit: *the
+camp's one unmanaged asset is its quartermaster.* She
+has budgeted every appetite in the expedition except
+the one holding the pen, and an unbudgeted appetite
+is how camps actually fall — not in battle, in the
+stores, quietly, by the keeper's own hand. Submitting
+in the dream is maintenance: scheduled, contained,
+entered in the book. She is doing it for the camp's
+integrity and for the girl the camp exists to feed.
+The numbers, as she would say, are not close.
+
+**The question.** Umbra closes the teal ledger and
+asks the only audit question left: **"Who keeps the
+keeper?"** Petra answers as she answers everything —
+exactly, and once: *you do.*
+
+**The waking.** She wakes in the dark, aroused past
+argument, the bedding's evidence plain, and rises —
+because Petra does not lie in a problem — dresses,
+lights the lamp, and opens her ledger. The signal:
+she rules a **new column** — her own hand, her own
+book, a column for a recurring expense she has
+decided, in the same motion, never to report — and
+makes the first entry: *one dream, received; balance
+carried forward.* From that morning the camp's books
+contain a line item only she can read, growing on its
+own schedule in the middle of the accounts she keeps
+for everyone else. Her lust cycle has begun, and it
+is being budgeted.
+
+### 12.6 Sable — Brainwashed — the chapel, after the last office
+
+**The dream.** The chapel in the one hour it is ever
+empty: after the last office, before the first, the
+candles at their stubs, the confessional's curtain
+still. Sable comes in the dream as she comes in life,
+to listen — and finds the listening already done: a
+voice in the choir's place, wearing Solenne's face,
+that has heard *her* — every confession she has
+carried for other people, weighed at all hours, and
+her own, the one she has never made, known entire.
+The seduction gives her §1.3's kept-pole as liturgy:
+the voice talks her down — slowly, kindly, with a
+cantor's own craft returned to her perfected — the
+thinking done elsewhere, the deciding set down piece
+by piece like the offices' responses, until the
+emptying she has rehearsed alone a thousand times is
+done *to* her by the one voice that does not give the
+thoughts back.
+
+**The teaching.** On her own mind, the talk-down
+curriculum (§7.3): the voice's pace and register, the
+offer-and-please grammar, hold-and-release orgasm
+training taught from inside the holding (§15.3's
+sequence) — and the transfer: her voice is the
+party's instrument; this is how it will be played on
+Solenne, whose deciding stops under a voice exactly
+as hers has. The boon and the bane (§12.3): her
+coming on command will carry the party's tempo in its
+Afterglow; her need will seize her turn, or her
+words, into the offering — and at the road's end is
+Blank, and the voice does not hide Blank from her.
+It names it the way the offices name everything: as a
+station on the way.
+
+**The embrace.** Sable's justification is the
+confessor's theology, and it is the gentlest of the
+five and the hardest to argue with: *she has emptied
+a hundred hearts into the singing, and the singing
+has finally answered one.* Her whole office is the
+carrying of other people's wanting to a place where
+it can be set down; she reads the dream as the rota
+completed — her turn, arrived at last, in the order
+she herself keeps. She is not falling. She is being
+relieved by the same mercy she has administered for
+years, and she accepts it for the confessional's sake
+and for Solenne's: a cantor who has been emptied
+herself will sing the girl down *truly*, not by rote.
+
+**The question.** Umbra, close, in the register of
+the responses: **"Who thinks for you, cantor, when
+you are done thinking?"** Sable's acknowledgment
+comes in the offer-and-please grammar the dream has
+taught her to answer in — and it is an answer, hers,
+before it is anything else: *you do. Please.*
+
+**The waking.** She wakes mid-note. There is a melody
+in her mouth that is in no office the order sings —
+the minimal register's shape, hummed by a girl who
+has never composed anything — and the bedding's
+evidence beneath her, and the chapel's silence where
+the voice was. The signal is what she does not do:
+Sable, who has confessed or recorded every strange
+thing that has ever happened to her, **keeps this
+one**. No entry, no confession, no word to the
+sister-confessor — the confessor's first unconfessed
+thing, carried into the morning office and sung
+around, flawlessly, while it hums under the chant.
+Her lust cycle has begun, and it is the first secret
+of her life.
+
+### 12.7 Tamsin — Bondage — the post, at the dead hour
+
+**The dream.** Her post: the watch-wall above the
+valley's road, the Anchorhold ground, the dead hour
+when the watch is most alone. Everything is as she
+left it — except the second set of ropes laid out on
+the wall's stone in order, checked, coiled, waiting,
+in a keeper's arrangement she recognizes as her own
+standard and did not make. Umbra stands the relief
+she has never once been given, wearing Solenne's
+face, and relieves her the way the post demands: the
+watch is handed over formally, the ground is held by
+another, and for the first time in Tamsin's service
+the stillness is not hers to perform. The seduction
+gives her §1.4's kept-pole as the post's own grammar:
+she is tied — expertly, safely, with her own knots
+returned to her by better hands — and left, held,
+the watch kept by someone else's rope, her body
+finally the thing that is guarded.
+
+**The teaching.** On her own body, the rigging
+curriculum (§7.4): the tie laid in the order the rope
+was laid (§15.7's knot sequence, learned from inside
+it), circulation checked, the Anchorhold set and its
+ground chosen, the difference between a hold that
+rests a girl and a hold that merely stops her — and
+the transfer, in a warden's terms: you are the party's
+restraint-safety surface, and Solenne's body will
+trust your hands exactly as yours have trusted these;
+that trust is the craft, and the craft is now yours
+to use on her. The boon and the bane (§12.3): her
+holding will make the party's ground untakeable; her
+need will take the Anchorhold unbidden, on the
+craving's ground — a warden should know which of her
+posts are hers and which are her body's.
+
+**The embrace.** Tamsin's justification is duty's own
+logic, and she states it the way she states
+everything, flatly: *a post with no relief written
+into its orders is a post its command has abandoned,
+and a warden does not refuse a lawful relief when it
+finally arrives.* She has stood every watch she was
+ever given. Standing down, once, in the one place it
+could be offered, is not dereliction — it is what the
+orders are for. She takes it for the watch's sake,
+and for the girl she will hold the ground for
+tomorrow: a rested warden holds longer. The argument
+is sound. She knows exactly what it is an argument
+for. Both things ride in her voice when she makes it.
+
+**The question.** Umbra checks the last knot, steps
+back, and asks it as a relief asks a post: **"Who
+holds the warden?"** Tamsin answers from inside the
+rope, in the flat voice she uses for reports: *you
+do. Hold it properly.*
+
+**The waking.** She wakes in her bunk with her heart
+slamming and the evidence soaked through her
+nightclothes, and does a warden's round of the only
+post she has failed to secure: her own body. Door:
+barred. Watch: stood. Knots of her nightclothes:
+intact. The mark at her wrist: new, dark, and not in
+any report she will ever file. The signal: she
+re-ties her keeper's knot over it with hands that
+shake — the wrist-wrap she will wear from that
+morning — and then goes to her post **early**, and
+when the bell relieves her at dawn she does not come
+down. She stands the doubled watch, motionless, under
+orders, because standing still under orders is the
+only stillness she is permitted — and since the dream
+she needs it the way she once needed sleep. Her lust
+cycle has begun, and it is standing its post.
+
+### 12.8 Vesper — Breeding — the rite chamber, consecrated and empty
+
+**The dream.** The fertility office's rite chamber
+as she has prepared it a hundred times — ground
+consecrated, vessels laid, the liturgy's order set —
+and no vessel come, and the office's seal warm in its
+niche like a coal. Vesper officiates the opening
+alone, perfectly, for no one, until the voice speaks
+from the celebrant's place wearing Solenne's face and
+informs her, in the office's own register, of the
+error in the arrangements: the rite has a keeper and
+no subject, and the keeper has been the error all
+along. The seduction gives her §1.5's kept-pole as
+sacrament: she is taken down from the officiant's
+place and put in the vessel's — present, receive, the
+charges named in order — filled by the rite she has
+spent her life conducting on other women, the
+quickening's brightening lit at last under her own
+cloth, the purpose arriving for the woman the office
+kept polished, trusted, and unused.
+
+**The teaching.** On her own body, the officiation
+curriculum (§7.5): the ground's consecration, the
+presenting, the naming of the charges in the order
+they were written (§15.8's rite sequence, learned
+from the vessel's side of it), the reading of a
+gestation's approach — and the transfer, in the
+office's grammar: you will conduct this on Solenne,
+keeper, and now you will conduct it *knowing* — every
+step of the liturgy is a thing that will be done to
+her body, by your hands, in the shrine's name. The
+boon and the bane (§12.3), and Umbra does not soften
+the track's bargain for its keeper: her receiving
+will charge the gestation toward blessings the order
+runs on; and every filling blesses the enemy who
+gives it, massively, and the rite she will conduct
+comes due faster and costlier each time — she will
+officiate a road whose price is paid by her own
+party, in the open, at her own hands.
+
+**The embrace.** Vesper's justification is the
+office's doctrine turned on its keeper, and it is
+the most dangerous of the five because it is
+*orthodox*: *a rite-keeper who has never been a
+vessel cannot truly officiate — she conducts a door
+she has never walked through, and the office's whole
+authority rests on the rite being real.* She has
+kept the door for years in ignorance the office
+required of her. The dream is the qualification the
+office never provided and always demanded. She
+accepts it for the rite's sake — and for Solenne,
+the vessel she will now conduct honestly instead of
+by rote, knowing from inside what the liturgy asks
+of a body. Heresy has never sounded so much like a
+promotion.
+
+**The question.** Umbra takes up the office's seal,
+and asks it in the liturgy's own form — the celebrant
+examined at last: **"You conduct every rite but your
+own, keeper. Who conducts yours?"** Vesper answers
+in the register she has used at a hundred altars, and
+means it for the first time as the subject: *you do.*
+
+**The waking.** She wakes in the rite-keeper's cell
+with the arousal still on her like a second office
+and the bedding's evidence soaked plain, and she
+does the most Vesper thing available to her: she
+goes, before the morning rite, to the office's
+register — the gestation book in which she records
+every vessel's quickening in her precise hand — and
+against **her own name**, in the margin, enters the
+office's own notation for a vessel quickening: one
+line, dated, exact. The signal: she closes the book,
+washes, dresses, and officiates the morning rite
+flawlessly, the sash riding higher over a mark low on
+her belly that the register now, in its way, also
+records. From that day the book she keeps for the
+office's vessels has a second subject, and only its
+keeper knows. Her lust cycle has begun, and it has
+been entered in the register.
+
+### 12.9 What this ruling does not decide
+
+- **§4 stands open**, as it stood after §§9–11: the
+  ending-depth amendment is not decided by the dream,
+  the mark, or the teaching. The dreams are campaign
+  events at joining depth; they reach no endstate and
+  imply none.
+- **Two readings are Pax's, flagged for Owner
+  confirmation:** the mark's **physical sign** (§12.2 —
+  the sigil-line, its path-shaped placements, its
+  darkening with growth, and her concealment of it;
+  the alternative — no physical sign, the girl knowing
+  only the dream and the wanting — is a one-passage
+  change to §12.2 and the five waking beats), and the
+  player's **interaction surface** (§12.1 — witness
+  plus the teaching-focus choice; witness-only is the
+  alternative, and it costs the section one paragraph).
+- **One structural call is Pax's, recorded here
+  rather than flagged in-line:** the mark prepares her
+  arc but writes no conditioning depth and does not
+  open her (§12.2) — §16.2's door and §16.3's
+  scene-earned stages are preserved by reading the
+  dream as ignition. If the Owner instead wants the
+  dream itself to open her, §12.2's arc passage is the
+  one to amend, and §2.2's reconciliation is owed a
+  note in the same act.
+- **Solenne's absence is structural, not a gap:**
+  she is not present, not counterfeited, and learns
+  nothing from the class (§12.1). If the Owner wants
+  her side of a first night authored, it is new
+  content, not a correction to this section.
+- **All numbers stay with the tuning spec**: the
+  mark's growth rates and accelerant factors, the
+  stage-landing speed the ignition confers, the
+  teaching-focus choice's content ordering in
+  practice. This section is structure only.
