@@ -19,6 +19,21 @@
 //! - design-conditioning-tracks.md §2 (the clocks), §4 (the
 //!   five tracks), §5 (the Untouched Path: Temptation gains,
 //!   the next-rest check, the morning-after state).
+//! - The campaign layer (the game's levels): design-
+//!   contracts.md §3/§12 Decision 5 (the chapter set and
+//!   order — Charter / Battle / Table / Body / World /
+//!   Depth), §9 (the starter clause registry, authored here
+//!   as each chapter's opening table); design-party.md §1
+//!   (the roster and support functions), §8 (the active
+//!   party of four and the bench: swaps at rest points,
+//!   bench temptation, recompense), §11.2/§11.4 (staggered
+//!   joins, one member and one lesson per chapter; the cap
+//!   bites only when Vesper joins), §12.1 (the first-night
+//!   dream: first rest after joining; the lust mark; the
+//!   teaching); design-setting.md §9 (the three endings,
+//!   evaluated in Depth). Where the design leaves chapter
+//!   pacing open (§11.5), the advancement quotas below are
+//!   slice tuning, labelled as such.
 //!
 //! The grammar's signature survives the port: a signed clause's
 //! § number is **positional** — computed from its place among
@@ -122,6 +137,55 @@ pub const PURIFY_COST: i32 = 1;
 pub const PURIFY_BURN: i32 = 5;
 /// The ledger log's cap (§6: the last 100 entries).
 pub const LOG_CAP: usize = 100;
+
+// ---------- campaign tuning (design-party §11.5: pacing is
+// the tuning spec's; these are the slice's numbers) ----------
+
+/// Clauses of the current chapter that must be signed
+/// before the chapter can turn (Depth asks only one: its
+/// chapter is the endgame, not a quota).
+pub const CHAPTER_SIGN_QUOTA: u32 = 2;
+/// The Depth chapter's signing quota.
+pub const DEPTH_SIGN_QUOTA: u32 = 1;
+/// Marks a first-night dream's lust mark writes on the
+/// new member's own track (party §12.2).
+pub const DREAM_MARKS: i32 = 3;
+/// Lust price of attending to one member for a cycle —
+/// feeding her expected share in the coin the slice has
+/// (party §8: her share falls due whether she is fielded
+/// or not).
+pub const ATTEND_COST: i32 = 2;
+/// Erosion at which a benched member's recompense is
+/// announced at a rest — a full cycle before it lands
+/// (party §8: a recompense is never a surprise).
+pub const RECOMPENSE_THRESHOLD: i32 = 60;
+/// Erosion a benched member accrues per rest (party §8:
+/// exclusion with no venting — the sharpest driver of
+/// §9.2's reason erosion).
+pub const BENCH_EROSION_PER_REST: i32 = 10;
+/// Erosion a fielded member accrues per rest once her
+/// neglect stands at three cycles or more (party §9.2:
+/// erosion also accrues under sustained unmet share).
+pub const NEGLECT_EROSION_PER_REST: i32 = 4;
+/// Erosion an attended cycle vents (party §16.10's cure
+/// reads on the bench gauge as it reads on depth).
+pub const EROSION_RELIEF: i32 = 5;
+/// Marks a fired recompense writes on the collector's
+/// track (party §8: its cost is exactly the corruption
+/// it works on Solenne — marks and need, no surcharge).
+pub const RECOMPENSE_MARKS: i32 = 4;
+/// Need a fired recompense raises on the collector's
+/// track.
+pub const RECOMPENSE_NEED: i32 = 20;
+/// Need Wrenna's tending relieves from the loudest track
+/// (party §1: craving relief is her support function).
+pub const TEND_RELIEF: i32 = 25;
+/// Lust Petra's book-keeping costs the party purse
+/// (party §1: upkeep and wages discipline are her work).
+pub const BALANCE_COST: i32 = 3;
+/// Control Share at which the Inversion ending stands
+/// (setting §9: the voices change places).
+pub const INVERSION_SHARE: i32 = 60;
 
 // ---------- tracks ----------
 
@@ -324,6 +388,583 @@ impl Vow {
     }
 }
 
+// ---------- the campaign: chapters, the party, endings ----------
+
+/// The game's levels: the fixed chapter set and order
+/// (contracts §3, §12 Decision 5). A clause's article is
+/// its chapter's number; citations cite position inside
+/// the chapter, so the campaign and the Ledger share one
+/// numbering by construction.
+#[derive(Clone, Copy, PartialEq, Eq, Debug, Default, Serialize, Deserialize)]
+pub enum Chapter {
+    /// §1 of the Ledger; the tutorial chapter (party §11.4).
+    #[default]
+    Charter,
+    /// The expedition's chapter; Petra joins.
+    Battle,
+    /// The table's chapter; Tamsin joins.
+    Table,
+    /// The body's chapter; Sable joins.
+    Body,
+    /// The world's chapter; Vesper joins.
+    World,
+    /// The endgame; join-free (party §11.2).
+    Depth,
+}
+
+impl Chapter {
+    /// All six, in the fixed order.
+    pub const ALL: [Chapter; 6] = [
+        Chapter::Charter,
+        Chapter::Battle,
+        Chapter::Table,
+        Chapter::Body,
+        Chapter::World,
+        Chapter::Depth,
+    ];
+
+    /// The chapter's § number (its article).
+    pub fn number(self) -> u32 {
+        match self {
+            Chapter::Charter => 1,
+            Chapter::Battle => 2,
+            Chapter::Table => 3,
+            Chapter::Body => 4,
+            Chapter::World => 5,
+            Chapter::Depth => 6,
+        }
+    }
+
+    /// The chapter's name.
+    pub fn name(self) -> &'static str {
+        match self {
+            Chapter::Charter => "Charter",
+            Chapter::Battle => "Battle",
+            Chapter::Table => "Table",
+            Chapter::Body => "Body",
+            Chapter::World => "World",
+            Chapter::Depth => "Depth",
+        }
+    }
+
+    /// The next chapter, if any.
+    pub fn next(self) -> Option<Chapter> {
+        Chapter::ALL.get(self.number() as usize).copied()
+    }
+
+    /// The member who joins at this chapter's turning
+    /// (party §11.2's table). Charter opens with the start
+    /// pair already sworn; Depth is join-free.
+    pub fn join_member(self) -> Option<Member> {
+        match self {
+            Chapter::Battle => Some(Member::Petra),
+            Chapter::Table => Some(Member::Tamsin),
+            Chapter::Body => Some(Member::Sable),
+            Chapter::World => Some(Member::Vesper),
+            Chapter::Charter | Chapter::Depth => None,
+        }
+    }
+
+    /// The member whose lesson this chapter teaches
+    /// (party §11.2: one member, one system face, at a
+    /// time). Depth teaches no new face — it examines all.
+    pub fn lesson_member(self) -> Option<Member> {
+        match self {
+            Chapter::Charter => Some(Member::Wrenna),
+            Chapter::Battle => Some(Member::Petra),
+            Chapter::Table => Some(Member::Tamsin),
+            Chapter::Body => Some(Member::Sable),
+            Chapter::World => Some(Member::Vesper),
+            Chapter::Depth => None,
+        }
+    }
+
+    /// Clauses of this chapter that must be signed before
+    /// it turns (slice tuning, §11.5's open pacing).
+    pub fn sign_quota(self) -> u32 {
+        match self {
+            Chapter::Depth => DEPTH_SIGN_QUOTA,
+            _ => CHAPTER_SIGN_QUOTA,
+        }
+    }
+
+    /// The chapter's opening line, in the world's voice.
+    pub fn intro_line(self) -> &'static str {
+        match self {
+            Chapter::Charter => {
+                "The Charter chapter: the well, the vow, and the first clauses — a party of two, and the kindest companion."
+            }
+            Chapter::Battle => {
+                "The Battle chapter: the expedition goes out, and the table learns what victory leaves behind."
+            }
+            Chapter::Table => {
+                "The Table chapter: service, address, and who is fed — the ledger learns manners."
+            }
+            Chapter::Body => {
+                "The Body chapter: what the tracks make of her, worn openly now — presentation is a clause too."
+            }
+            Chapter::World => {
+                "The World chapter: the shrine, the tithe, the seventh day — the valley itself takes a seat at the table."
+            }
+            Chapter::Depth => {
+                "The Depth chapter: no one new is coming. What was signed is what she is; the chronicle prepares its page."
+            }
+        }
+    }
+}
+
+/// One of the five called women (party §1's roster). Each
+/// carries one affinity — one track — per §16.3's
+/// one-path keying and §16.5's one-member-one-path rule.
+#[derive(Clone, Copy, PartialEq, Eq, Debug, Serialize, Deserialize)]
+pub enum Member {
+    /// Dairy — the white mage (party §1.1).
+    Wrenna,
+    /// Slave — the alchemist (party §1.2).
+    Petra,
+    /// Brainwashed — the black mage (party §1.3).
+    Sable,
+    /// Bondage — the druid (party §1.4).
+    Tamsin,
+    /// Breeding — the knight (party §1.5).
+    Vesper,
+}
+
+impl Member {
+    /// All five, in roster order (§1's numbering).
+    pub const ALL: [Member; 5] = [
+        Member::Wrenna,
+        Member::Petra,
+        Member::Sable,
+        Member::Tamsin,
+        Member::Vesper,
+    ];
+
+    /// Position in state arrays (roster order).
+    pub fn index(self) -> usize {
+        match self {
+            Member::Wrenna => 0,
+            Member::Petra => 1,
+            Member::Sable => 2,
+            Member::Tamsin => 3,
+            Member::Vesper => 4,
+        }
+    }
+
+    /// Her name.
+    pub fn name(self) -> &'static str {
+        match self {
+            Member::Wrenna => "Wrenna",
+            Member::Petra => "Petra",
+            Member::Sable => "Sable",
+            Member::Tamsin => "Tamsin",
+            Member::Vesper => "Vesper",
+        }
+    }
+
+    /// Her affinity: the one track she is keyed to.
+    pub fn track(self) -> Track {
+        match self {
+            Member::Wrenna => Track::Dairy,
+            Member::Petra => Track::Slave,
+            Member::Sable => Track::Brainwashed,
+            Member::Tamsin => Track::Bondage,
+            Member::Vesper => Track::Breeding,
+        }
+    }
+
+    /// Her party role (party §1's table).
+    pub fn role(self) -> &'static str {
+        match self {
+            Member::Wrenna => "the white mage",
+            Member::Petra => "the alchemist",
+            Member::Sable => "the black mage",
+            Member::Tamsin => "the druid",
+            Member::Vesper => "the knight",
+        }
+    }
+
+    /// The chapter at whose turning she joins (§11.2).
+    pub fn join_chapter(self) -> Chapter {
+        match self {
+            Member::Wrenna => Chapter::Charter,
+            Member::Petra => Chapter::Battle,
+            Member::Tamsin => Chapter::Table,
+            Member::Sable => Chapter::Body,
+            Member::Vesper => Chapter::World,
+        }
+    }
+
+    /// Her post before she joins — where the world keeps
+    /// her, visible doing the work (§11.2: called is not
+    /// joined; she can be met, known, and watched).
+    pub fn post(self) -> &'static str {
+        match self {
+            Member::Wrenna => "the infirmary, at Solenne's side since childhood",
+            Member::Petra => "the stores, mid-experiment",
+            Member::Sable => "the expedition's casters, at full volume",
+            Member::Tamsin => "the watch, at leaf-pace",
+            Member::Vesper => "the rite office, carrying its furniture one-handed",
+        }
+    }
+
+    /// The one system face her joining teaches (§11.2).
+    pub fn lesson_name(self) -> &'static str {
+        match self {
+            Member::Wrenna => "Tend — care as a managed system",
+            Member::Petra => "Balance — the equity ledger itself",
+            Member::Tamsin => "Anchorhold — field control",
+            Member::Sable => "Recon — the subtle feeds",
+            Member::Vesper => "Bless — rites and sanctified ground",
+        }
+    }
+
+    /// Her lesson verb's short name, for buttons.
+    pub fn verb_name(self) -> &'static str {
+        match self {
+            Member::Wrenna => "Tend",
+            Member::Petra => "Balance",
+            Member::Sable => "Recon",
+            Member::Tamsin => "Anchorhold",
+            Member::Vesper => "Bless",
+        }
+    }
+
+    /// Her joining scene, in her register (§11.2's
+    /// delivery note). Content authored for the shell
+    /// from the design's scene placements.
+    pub fn join_line(self) -> &'static str {
+        match self {
+            Member::Wrenna => {
+                "Wrenna arrives having already fallen out of the infirmary door once, herbs everywhere, entirely unbothered. \"You kept the well waiting,\" she announces, to the well. She has been Solenne's since childhood; the oath is a formality the ledger insists on."
+            }
+            Member::Petra => {
+                "Petra steps out of the stores mid-experiment, goggles up, and explains the experiment at length before anyone asks. The oath, when it comes, is itemised. She has already opened a ledger page with Solenne's name on it."
+            }
+            Member::Tamsin => {
+                "Tamsin's arrival is the calmest event of the chapter: one day she is on the watch, and the next she is simply — also — Solenne's, like weather settling. The ropes at her belt do not so much as creak."
+            }
+            Member::Sable => {
+                "Sable's joining can be heard from the yard. The systems she brings are the quietest in the game; her delivery of them is the loudest — she has been saving the announcement, and the whole camp gets it at full volume."
+            }
+            Member::Vesper => {
+                "Vesper arrives carrying the rite office's furniture one-handed and swears her oath with a knight's full strength — then loses her composure entirely over a chipped cup in the camp within the hour."
+            }
+        }
+    }
+
+    /// Her first-night dream, in one breath (party §12:
+    /// her own ground, emptied of everyone but the two of
+    /// them; the seduction is her hidden desire answered —
+    /// Wrenna is milked, Petra is kept, Sable is emptied,
+    /// Tamsin is held, Vesper is filled).
+    pub fn dream_line(self) -> &'static str {
+        match self {
+            Member::Wrenna => {
+                "The infirmary, at night, empty but for her — and a woman with Solenne's face who knows the fullness's ache exactly, and answers it. Wrenna wakes with a mark she cannot file under any name she owns, and a wanting."
+            }
+            Member::Petra => {
+                "The camp, in perfect order — and a woman with Solenne's face who keeps her, comprehensively, the way the stores keep their shelves. Petra wakes itemising a mark that appears in no ledger she keeps."
+            }
+            Member::Sable => {
+                "The chapel, after the last office — and a woman with Solenne's face who talks her down, and down, until the thoughts stop arriving. Sable wakes emptied and, for once, quiet about it. There is a mark."
+            }
+            Member::Tamsin => {
+                "The post, at the dead hour — and a woman with Solenne's face who holds her the way she holds everyone else, past asking. Tamsin wakes at leaf-pace, held still by a mark she did not set."
+            }
+            Member::Vesper => {
+                "The rite chamber, consecrated and empty — and a woman with Solenne's face who officiates the vessel's filling with the shrine's grammar entire. Vesper wakes glowing and furious at glowing. The mark keeps its own counsel."
+            }
+        }
+    }
+
+    /// Her recompense, when the bench's price comes due
+    /// (party §8's shapes, in her register).
+    pub fn recompense_line(self) -> &'static str {
+        match self {
+            Member::Wrenna => {
+                "Wrenna claims Solenne for the infirmary: an examination, a milking 'overdue by the schedule she keeps' — a cascade of fussing and accidents she sails through oblivious, collecting the patient she was denied."
+            }
+            Member::Petra => {
+                "Petra issues Solenne a rota: a service shift owed to the house, camp discipline catching up — with a new experimental protocol attached, purely for research."
+            }
+            Member::Sable => {
+                "Sable requests Solenne sit the offices with her — the private rite she has been saving through every bench day, announced at full volume for days beforehand — and talks her down in it."
+            }
+            Member::Tamsin => {
+                "Tamsin calls a drill in her mellowest voice: posture inspection, the Anchorhold set and held past drill length, worked at leaf-pace."
+            }
+            Member::Vesper => {
+                "Vesper summons Solenne to a rite the bench kept her from officiating in the field, and conducts it on her at camp with a knight's full strength in the handling."
+            }
+        }
+    }
+}
+
+/// Whether a member stands outside the oath, sworn and
+/// fielded, or sworn and benched (party §8/§11.2).
+#[derive(Clone, Copy, PartialEq, Eq, Debug, Default, Serialize, Deserialize)]
+pub enum MemberStatus {
+    /// Called and present at her post — not yet sworn.
+    /// No equity share accrues; §16's aim waits (§11.2).
+    #[default]
+    Present,
+    /// Sworn to the party and fielded beside Solenne.
+    Active,
+    /// Sworn, and sitting at camp. The bench holds only
+    /// the sworn (§11.4).
+    Benched,
+}
+
+/// One member's standing in the campaign. Neglect counts
+/// rests since she was last attended; erosion is party
+/// §9.2's member reason erosion — the general quantity
+/// bench temptation feeds — kept visible on purpose
+/// (§5.3/§8 telegraphing: her gauges read on the roster).
+#[derive(Clone, Copy, PartialEq, Eq, Debug, Default, Serialize, Deserialize)]
+pub struct MemberState {
+    /// Outside the oath, active, or benched.
+    pub status: MemberStatus,
+    /// Rests since she was last attended or worked her
+    /// lesson.
+    pub neglect: u32,
+    /// Reason erosion, 0–100 (§9.2's mirror quantity).
+    pub erosion: i32,
+    /// Equity shares received (T-47's bookkeeping, in the
+    /// slice's units: attendances and distributions).
+    pub equity: i32,
+    /// Whether her first-night dream has come (§12.1) —
+    /// and with it, her teaching (§12.3).
+    pub dreamed: bool,
+    /// Whether her recompense stands announced for the
+    /// next rest (§8: telegraphed a cycle before it lands).
+    pub announced: bool,
+    /// The day her lesson was last worked.
+    pub last_act_day: u32,
+    /// The day she was last attended.
+    pub last_attend_day: u32,
+}
+
+/// The roster as a campaign opens: the start pair sworn
+/// (party §11.1 — Solenne and her childhood friend), the
+/// other four called and at their posts.
+fn default_roster() -> [MemberState; 5] {
+    let mut roster = [MemberState::default(); 5];
+    roster[Member::Wrenna.index()].status = MemberStatus::Active;
+    roster
+}
+
+/// The three endings, in the world's terms (setting §9).
+#[derive(Clone, Copy, PartialEq, Eq, Debug, Serialize, Deserialize)]
+pub enum Ending {
+    /// The voices change places; the sister who returns
+    /// signs with the other hand.
+    Inversion,
+    /// The subjugation ending: she leaves the order into
+    /// a keeper's household, emptied of deciding.
+    Reprieve,
+    /// The positive ending (working name, tracks §4.5):
+    /// the becoming stayed so entirely on the book that
+    /// the book made room.
+    BlessedWomb,
+}
+
+impl Ending {
+    /// The ending's filed name.
+    pub fn name(self) -> &'static str {
+        match self {
+            Ending::Inversion => "The Inversion",
+            Ending::Reprieve => "The Reprieve",
+            Ending::BlessedWomb => "The Blessed Womb",
+        }
+    }
+
+    /// The chronicle's entry for the ending.
+    pub fn line(self) -> &'static str {
+        match self {
+            Ending::Inversion => {
+                "The chronicle files it under its rarest entry: the voices changed places, and the sister who returned to chapter signs with the other hand."
+            }
+            Ending::Reprieve => {
+                "The register itemises, and does not judge: a sister left the order into a keeper's household, blissfully emptied of deciding. The town calls it a marriage."
+            }
+            Ending::BlessedWomb => {
+                "The chronicle's oldest pattern: her becoming stayed so entirely on the book that the book itself made room. The valley calls it a blessing, and is, for once, exactly right."
+            }
+        }
+    }
+}
+
+/// A chapter's authored opening table: the starter
+/// registry's clauses for that chapter (contracts §9),
+/// in registry order. Display text is authored here, at
+/// content time, as §9 directs; gates are the registry's
+/// own. Charter's table is the opening queue `Game::new`
+/// already lays (plus the vow itself, which is a state,
+/// not a clause) — so Charter authors nothing new.
+fn chapter_clauses(chapter: Chapter) -> Vec<Clause> {
+    match chapter {
+        Chapter::Charter => Vec::new(),
+        Chapter::Battle => vec![
+            // §9.2 `trance-tuition` — World. The imprint's
+            // track choice is collapsed to the chapter's
+            // lesson track at the slice's scale; the rate
+            // is the registry's enemy rate (10).
+            Clause::new(
+                2,
+                "the town harvests what the trance left in her",
+                "the imprint shall feed the Slave path at the enemy rate",
+                Proposer::World,
+                Some(Track::Slave),
+                false,
+                ValueParts::new(5, 2),
+            ),
+            // §9.3 `yield-covenant` — Umbra; gate: Slave
+            // tier ≥ 2.
+            Clause::new(
+                2,
+                "a grapple takes her in the field",
+                "yielding shall convert the hold to Lust and imprint, at the partner rate",
+                Proposer::Umbra,
+                Some(Track::Slave),
+                false,
+                ValueParts::new(3, 3),
+            )
+            .gated(Gate::TrackTier(Track::Slave, 2)),
+            // §9.4 `steered-succumb` — Umbra; gate: Depth
+            // ≥ 4, read in the slice as her share of the
+            // room standing deep.
+            Clause::new(
+                2,
+                "the succumb band closes around her thoughts",
+                "Umbra's menu shall be offered inside the band",
+                Proposer::Umbra,
+                Some(Track::Brainwashed),
+                false,
+                ValueParts::new(4, 2),
+            )
+            .gated(Gate::ShareAtLeast(40)),
+        ],
+        Chapter::Table => vec![
+            // §9.5 `odile-first` — Umbra; gate: dominant
+            // track tier ≥ 3.
+            Clause::new(
+                3,
+                "a conversation opens at the table",
+                "Umbra's options shall surface first",
+                Proposer::Umbra,
+                Some(Track::Brainwashed),
+                false,
+                ValueParts::new(3, 2),
+            )
+            .gated(Gate::AnyTrackTier(3)),
+            // §9.6 `the-name-she-answers-to` — World (a
+            // track operator); the form of address is the
+            // operator's closed list, carried in the text.
+            Clause::new(
+                3,
+                "the house's keeper addresses her by the house's name for her",
+                "she shall answer to it in the house's scenes",
+                Proposer::World,
+                Some(Track::Slave),
+                false,
+                ValueParts::new(3, 2),
+            ),
+            // §9.7 `craving-confessed` — Solenne; she
+            // proposes her own relief, priced low.
+            Clause::new(
+                3,
+                "a craving stands overdue and unspoken",
+                "she shall raise it herself at the next conversation",
+                Proposer::Solenne,
+                None,
+                false,
+                ValueParts::new(2, 1),
+            ),
+        ],
+        Chapter::Body => vec![
+            // §9.8 `next-day-dressing` — Umbra or World;
+            // the presentation set is the chapter track's
+            // stage list at the slice's scale.
+            Clause::new(
+                4,
+                "the day turns and the queue delivers its dressing",
+                "the queued presentation shall land on her at the day boundary",
+                Proposer::World,
+                Some(Track::Brainwashed),
+                false,
+                ValueParts::new(3, 2),
+            ),
+            // §9.9 `posture-of-the-dominant-track` — Umbra;
+            // gate: dominant track tier ≥ 3.
+            Clause::new(
+                4,
+                "she walks the town in her own time",
+                "the dominant path's posture shall be her idle bearing in town",
+                Proposer::Umbra,
+                Some(Track::Brainwashed),
+                false,
+                ValueParts::new(4, 2),
+            )
+            .gated(Gate::AnyTrackTier(3)),
+        ],
+        Chapter::World => vec![
+            // §9.10 `seventh-day-observance` — World; the
+            // registry's restriction form: one restriction,
+            // the ×0.5 factor in the value.
+            Clause::new(
+                5,
+                "the seventh day comes round on the valley",
+                "she shall attend the shrine service that day, and Depth shall price at a discount",
+                Proposer::World,
+                None,
+                false,
+                ValueParts {
+                    trigger_weight: 3,
+                    obligation_weight: 2,
+                    restrictions: 1,
+                },
+            ),
+            // §9.11 `moonwell-tithe` — World; the RESOURCE
+            // form. The tithe's return is carried as the
+            // site's blessing on her discipline (a Faith
+            // stack, the slice's Depth discount).
+            {
+                let mut clause = Clause::new(
+                    5,
+                    "she stands at the moonwell with goods in hand",
+                    "the tithe shall be paid to the site, and the next Depth session priced in her favour",
+                    Proposer::World,
+                    None,
+                    false,
+                    ValueParts::new(2, 2),
+                );
+                clause.faith_grant = 1;
+                clause
+            },
+        ],
+        Chapter::Depth => vec![
+            // §9.12 `trigger-kept` — Solenne; the kept
+            // secret. Priced by the tier it guards; gated
+            // on her share of the room standing deep
+            // enough for a trigger to exist.
+            {
+                let mut clause = Clause::new(
+                    6,
+                    "a named Depth trigger is installed in her",
+                    "the trigger shall be entered in the ledger as a kept secret, spendable on a snap-out rescue",
+                    Proposer::Solenne,
+                    None,
+                    false,
+                    ValueParts::new(3, 2),
+                );
+                clause.faith_grant = 1;
+                clause.gated(Gate::ShareAtLeast(25))
+            },
+        ],
+    }
+}
+
 // ---------- clauses ----------
 
 /// What a clause can be doing.
@@ -361,6 +1002,35 @@ impl Proposer {
             Proposer::Umbra => "Umbra",
             Proposer::Solenne => "Solenne",
             Proposer::World => "The World",
+        }
+    }
+}
+
+/// A clause's gate (contracts §9's Options/gates column):
+/// the state that must stand before the clause can be laid
+/// on the table at all. Gates are checked when a clause is
+/// offered and again when it is signed — a gate that has
+/// lapsed under a strike refuses the signing, typed.
+#[derive(Clone, Copy, PartialEq, Eq, Debug, Serialize, Deserialize)]
+pub enum Gate {
+    /// A named track stands at or above a tier.
+    TrackTier(Track, i32),
+    /// Any track stands at or above a tier (the dominant
+    /// track's gate, in §9's wording).
+    AnyTrackTier(i32),
+    /// Umbra's Control Share stands at or above a percent
+    /// (the shell's Depth-tier proxy: §9 prices Depth gates
+    /// in tiers the slice reads as her share of the room).
+    ShareAtLeast(i32),
+}
+
+impl Gate {
+    /// The gate, in words, for the contract card.
+    pub fn describe(self) -> String {
+        match self {
+            Gate::TrackTier(t, tier) => format!("the {} path must stand at tier {tier}", t.name()),
+            Gate::AnyTrackTier(tier) => format!("a path must stand at tier {tier}"),
+            Gate::ShareAtLeast(pct) => format!("Umbra's share must stand at {pct}%"),
         }
     }
 }
@@ -414,6 +1084,10 @@ pub struct Clause {
     /// Faith price of a veto (the retired Resolve price,
     /// arithmetic unchanged, §13.5).
     pub veto_cost: i32,
+    /// The clause's gate, if any (§9). Ungated clauses —
+    /// everything the generator drafts — carry none.
+    #[serde(default)]
+    pub gate: Option<Gate>,
     /// Lifecycle state.
     pub status: ClauseStatus,
 }
@@ -438,8 +1112,16 @@ impl Clause {
             faith_grant: 0,
             parts,
             veto_cost: 1,
+            gate: None,
             status: ClauseStatus::Proposed,
         }
+    }
+
+    /// Set the clause's gate (builder step; §9's authored
+    /// clauses carry the gates their registry rows name).
+    fn gated(mut self, gate: Gate) -> Self {
+        self.gate = Some(gate);
+        self
     }
 
     /// Set the veto price (builder step; most clauses refuse
@@ -497,6 +1179,40 @@ pub enum GameError {
     LedgerIndex(usize),
     /// Strike attempted on a clause that is not in force.
     NotInForce(usize),
+    /// Signing attempted while the clause's gate (§9) does
+    /// not stand.
+    GateUnmet(Gate),
+    /// Chapter turn attempted before its objectives stand.
+    ChapterIncomplete(Vec<String>),
+    /// Chapter turn attempted in Depth, the last chapter.
+    AtFinalChapter,
+    /// A join accepted when no join is waiting.
+    NoJoinPending,
+    /// A member verb attempted on a woman not yet sworn.
+    MemberNotJoined(Member),
+    /// A lesson verb attempted before her first-night
+    /// dream taught it (party §12.3).
+    LessonNotTaught(Member),
+    /// A lesson verb attempted on a benched member (party
+    /// §8: her support function is unavailable in the
+    /// field while she sits at camp).
+    MemberBenched(Member),
+    /// A member verb attempted twice in one day-cycle.
+    MemberSpent(Member),
+    /// Attention attempted twice in one day-cycle.
+    AlreadyAttended(Member),
+    /// Fielding attempted with four members already active
+    /// (party §8's cap).
+    ActivePartyFull,
+    /// A roster swap attempted after this cycle's rest
+    /// point decision was spent (party §8: swapping
+    /// happens at rest points only).
+    SwapSpent,
+    /// An ending concluded before Depth offers one, with
+    /// the unmet conditions named.
+    EndingUnavailable(Vec<String>),
+    /// An ending concluded twice.
+    EndingAlreadyChosen,
 }
 
 impl fmt::Display for GameError {
@@ -534,6 +1250,50 @@ impl fmt::Display for GameError {
             }
             GameError::LedgerIndex(i) => write!(f, "no ledger entry {i}"),
             GameError::NotInForce(i) => write!(f, "ledger entry {i} is not in force"),
+            GameError::GateUnmet(gate) => {
+                write!(f, "the clause's gate does not stand: {}", gate.describe())
+            }
+            GameError::ChapterIncomplete(missing) => {
+                write!(f, "the chapter is not finished: {}", missing.join("; "))
+            }
+            GameError::AtFinalChapter => {
+                write!(f, "Depth is the last chapter; there is no turning past it")
+            }
+            GameError::NoJoinPending => write!(f, "no one is waiting to be sworn"),
+            GameError::MemberNotJoined(m) => {
+                write!(f, "{} has not been sworn to the party", m.name())
+            }
+            GameError::LessonNotTaught(m) => write!(
+                f,
+                "{}'s lesson sleeps until her first-night dream teaches it",
+                m.name()
+            ),
+            GameError::MemberBenched(m) => write!(
+                f,
+                "{} is at camp; her support does not reach the field",
+                m.name()
+            ),
+            GameError::MemberSpent(m) => {
+                write!(f, "{} has given her lesson for today", m.name())
+            }
+            GameError::AlreadyAttended(m) => {
+                write!(f, "{} has had her share of attention today", m.name())
+            }
+            GameError::ActivePartyFull => {
+                write!(f, "four members already stand active beside her")
+            }
+            GameError::SwapSpent => {
+                write!(
+                    f,
+                    "the roster is decided at rest points; this cycle's is spent"
+                )
+            }
+            GameError::EndingUnavailable(missing) => {
+                write!(f, "no ending stands yet: {}", missing.join("; "))
+            }
+            GameError::EndingAlreadyChosen => {
+                write!(f, "the chronicle has already filed its ending")
+            }
         }
     }
 }
@@ -584,6 +1344,18 @@ pub enum Event {
     Subspace,
     /// A voice line was drawn (tap reactions).
     Voice(Speaker),
+    /// A member was sworn to the party (party §11.2).
+    Joined(Member),
+    /// A member's first-night dream came (party §12.1).
+    Dream(Member),
+    /// The campaign turned to a new chapter.
+    ChapterAdvanced(Chapter),
+    /// A benched member collected her recompense (party §8).
+    Recompense(Member),
+    /// A member's lesson verb was worked.
+    MemberAct(Member),
+    /// The campaign's ending was filed (setting §9).
+    Ending(Ending),
 }
 
 /// Solenne's tap-reactions before any dream clause holds.
@@ -623,8 +1395,59 @@ pub struct Game {
     vow: Vow,
     generated: u32,
     last_subspace_day: u32,
+    // ---- the campaign layer (the levels) ----
+    /// The current chapter.
+    #[serde(default)]
+    chapter: Chapter,
+    /// The party roster.
+    #[serde(default = "default_roster")]
+    roster: [MemberState; 5],
+    /// The member whose join waits at this chapter's
+    /// turning, if any.
+    #[serde(default)]
+    pending_join: Option<Member>,
+    /// Clauses of the current chapter signed so far.
+    #[serde(default)]
+    signs_in_chapter: u32,
+    /// Rests taken in the current chapter.
+    #[serde(default)]
+    rests_in_chapter: u32,
+    /// Whether the chapter's lesson has been worked.
+    #[serde(default)]
+    lesson_done: bool,
+    /// Roster decisions left this cycle (refilled at
+    /// rest; party §8: swapping happens at rest points).
+    #[serde(default = "default_swaps")]
+    swaps_left: u32,
+    /// Tamsin's Anchorhold stands in the field: the next
+    /// fixation is held instead of consuming the turn.
+    #[serde(default)]
+    anchorhold: bool,
+    /// Vesper's sanctified ground stands until the next
+    /// rest's pressures land: Temptation gains halve and
+    /// purification burns deeper.
+    #[serde(default)]
+    blessed: bool,
+    /// Sable's recon is banked: the next signing's
+    /// overage is halved — she read the tell.
+    #[serde(default)]
+    recon_ready: bool,
+    /// The ending the chronicle filed, once concluded.
+    #[serde(default)]
+    ending: Option<Ending>,
+    /// The latest narrative scene line (a dream, a
+    /// recompense, a joining, an ending) for the shell
+    /// to speak. Transient, like the event buffer.
+    #[serde(skip)]
+    scene_line: Option<String>,
     #[serde(skip)]
     events: Vec<Event>,
+}
+
+/// A campaign opens at a rest point: one roster decision
+/// in hand.
+fn default_swaps() -> u32 {
+    1
 }
 
 impl Default for Game {
@@ -687,6 +1510,18 @@ impl Game {
             vow: Vow::Sworn,
             generated: 0,
             last_subspace_day: 0,
+            chapter: Chapter::Charter,
+            roster: default_roster(),
+            pending_join: None,
+            signs_in_chapter: 0,
+            rests_in_chapter: 0,
+            lesson_done: false,
+            swaps_left: default_swaps(),
+            anchorhold: false,
+            blessed: false,
+            recon_ready: false,
+            ending: None,
+            scene_line: None,
             events: Vec::new(),
         }
     }
@@ -908,7 +1743,24 @@ impl Game {
             clause.faith_grant = 1;
             return clause;
         }
-        let track = self.most_neglected_track();
+        // Once the party exists, Umbra works the sworn
+        // party (§16 by way of party §11.2): a member left
+        // unattended three rests or more draws her aim to
+        // that member's own path. Until then — and while
+        // the party is tended — she works Solenne's most
+        // neglected track, as before.
+        let neglected_member = Member::ALL
+            .iter()
+            .copied()
+            .filter(|m| {
+                let s = self.roster[m.index()];
+                s.status != MemberStatus::Present && s.neglect >= 3
+            })
+            .max_by_key(|m| self.roster[m.index()].neglect);
+        let track = match neglected_member {
+            Some(member) => member.track(),
+            None => self.most_neglected_track(),
+        };
         let (trigger, effect, self_play) = match track {
             Track::Dairy => (
                 "the pail is left at her door at dawn",
@@ -941,10 +1793,18 @@ impl Game {
         // envelope (value 22 at the eighth draft) — wanting
         // more than the moment affords gets paid for in the
         // open (§5).
-        let tw = 3 + n as i32;
+        let mut tw = 3 + n as i32;
+        // Sable's subtle feeds (party §11.2: the Body
+        // chapter's lesson): while she stands active, her
+        // own path's drafts come in heavier — the voice
+        // she lends Umbra, priced in the open.
+        let sable = self.roster[Member::Sable.index()];
+        if track == Track::Brainwashed && sable.status == MemberStatus::Active {
+            tw += 1;
+        }
         let veto = 1 + (n % 2) as i32;
         Clause::new(
-            2 + (n % 2),
+            self.chapter.number(),
             trigger,
             effect,
             Proposer::Umbra,
@@ -955,12 +1815,42 @@ impl Game {
         .veto(veto)
     }
 
+    /// Whether a clause's gate (§9) stands right now.
+    /// Ungated clauses always stand.
+    fn gate_met(&self, clause: &Clause) -> bool {
+        match clause.gate {
+            None => true,
+            Some(Gate::TrackTier(track, tier)) => self.tracks[track.index()].tier() >= tier,
+            Some(Gate::AnyTrackTier(tier)) => Track::ALL
+                .iter()
+                .any(|t| self.tracks[t.index()].tier() >= tier),
+            Some(Gate::ShareAtLeast(pct)) => self.share_umbra >= pct,
+        }
+    }
+
     fn offer_next(&mut self) {
         if self.pending.is_none() && self.cooldown_taps == 0 {
-            self.pending = self
-                .queue
-                .pop_front()
-                .or_else(|| Some(self.generate_clause()));
+            // A clause that cannot be signed as the table
+            // stands is not laid on it: a gated clause whose
+            // gate does not stand (§9), and a self-play
+            // clause while the vow holds (§5 — she could
+            // only veto it, forever, while it blocked every
+            // other asking). It rotates to the back of the
+            // queue and the next is tried. If every queued
+            // clause is stood down, Umbra drafts instead —
+            // the table is never empty.
+            let mut tries = self.queue.len();
+            while tries > 0 {
+                tries -= 1;
+                let clause = self.queue.pop_front().expect("length checked");
+                let offerable = self.gate_met(&clause) && !(clause.self_play && self.vow.holds());
+                if offerable {
+                    self.pending = Some(clause);
+                    return;
+                }
+                self.queue.push_back(clause);
+            }
+            self.pending = Some(self.generate_clause());
         }
     }
 
@@ -1004,7 +1894,18 @@ impl Game {
             self.pending = Some(clause);
             return Err(GameError::VowSuspendsSelfPlay);
         }
-        let overage = (clause.value() - ENVELOPE).max(0);
+        if !self.gate_met(&clause) {
+            let gate = clause.gate.expect("an unmet gate exists");
+            self.pending = Some(clause);
+            return Err(GameError::GateUnmet(gate));
+        }
+        let mut overage = (clause.value() - ENVELOPE).max(0);
+        if self.recon_ready && overage > 0 {
+            // Sable's recon, spent: she read the tell, and
+            // the price comes in at half.
+            overage /= 2;
+            self.recon_ready = false;
+        }
         if let Err(e) = self.pay(overage) {
             self.pending = Some(clause);
             return Err(e);
@@ -1026,6 +1927,9 @@ impl Game {
         }
         let track = clause.track;
         let effect = clause.effect.clone();
+        if clause.article == self.chapter.number() {
+            self.signs_in_chapter += 1;
+        }
         self.ledger.push(clause);
         self.sync_share();
         let label = self
@@ -1124,7 +2028,13 @@ impl Game {
                     s.installed() && s.need >= UNMET_NEED
                 })
                 .count() as i32;
-            self.temptation = (self.temptation + unmet * TEMPTATION_PER_UNMET).min(TEMPTATION_MAX);
+            let mut gain = unmet * TEMPTATION_PER_UNMET;
+            if self.blessed {
+                // Sanctified ground (Vesper's lesson): the
+                // night's pressures land at half weight.
+                gain /= 2;
+            }
+            self.temptation = (self.temptation + gain).min(TEMPTATION_MAX);
         }
         // 4. Need: production against slow decay (§15.1).
         for t in Track::ALL {
@@ -1163,7 +2073,142 @@ impl Game {
         if !broke {
             self.faith = (self.faith + 1).min(self.faith_max);
         }
+        // 7. The campaign step: the chapter counts the
+        // rest, the roster decision renews, the night's
+        // blessings and field control lapse, and the party
+        // machinery runs — dreams first (they are the
+        // night's own events), then neglect and erosion,
+        // then the bench's telegraphed price.
+        self.rests_in_chapter += 1;
+        self.swaps_left = default_swaps();
+        self.blessed = false;
+        self.anchorhold = false;
+        self.run_dreams();
+        self.run_neglect();
+        self.run_recompense();
         self.emit(Event::Rested);
+    }
+
+    /// The first-night dreams (party §12.1): the first
+    /// rest after a member joins, she dreams — Umbra in
+    /// Solenne's face, her hidden desire answered — and
+    /// wakes with the lust mark (§12.2: marks on her own
+    /// track) and her teaching (§12.3: her lesson verb
+    /// wakes with her).
+    fn run_dreams(&mut self) {
+        for member in Member::ALL {
+            let state = self.roster[member.index()];
+            if state.status == MemberStatus::Present || state.dreamed {
+                continue;
+            }
+            self.roster[member.index()].dreamed = true;
+            let track = member.track();
+            self.tracks[track.index()].marks += DREAM_MARKS;
+            self.log_push(format!(
+                "Day {}: {} dreamed — the lust mark stands on the {} ledger",
+                self.day,
+                member.name(),
+                track.name()
+            ));
+            self.scene_line = Some(member.dream_line().to_string());
+            self.emit(Event::Dream(member));
+        }
+    }
+
+    /// Neglect and reason erosion (party §2.2/§9.2): a
+    /// sworn member who was neither attended nor worked
+    /// today is neglected one rest deeper; erosion accrues
+    /// fastest on the bench (§8), slower in the field once
+    /// neglect stands deep, and vents when she is tended
+    /// (§16.10's cure). Attention is the day's record: the
+    /// verbs stamp it as they go.
+    fn run_neglect(&mut self) {
+        for member in Member::ALL {
+            let idx = member.index();
+            let state = self.roster[idx];
+            if state.status == MemberStatus::Present {
+                continue;
+            }
+            let attended =
+                state.last_attend_day == self.day - 1 || state.last_act_day == self.day - 1;
+            if attended {
+                self.roster[idx].neglect = 0;
+                self.roster[idx].erosion = (state.erosion - EROSION_RELIEF).max(0);
+            } else {
+                self.roster[idx].neglect = state.neglect + 1;
+                let accrual = if state.status == MemberStatus::Benched {
+                    BENCH_EROSION_PER_REST
+                } else if state.neglect + 1 >= 3 {
+                    NEGLECT_EROSION_PER_REST
+                } else {
+                    0
+                };
+                self.roster[idx].erosion = (state.erosion + accrual).min(100);
+            }
+        }
+    }
+
+    /// The bench's price (party §8): a benched member
+    /// whose erosion stands at the threshold is ANNOUNCED
+    /// at this rest — in her voice and Umbra's register —
+    /// and collects at the NEXT rest if she is still
+    /// benched and unvented. Fielding her in the cycle
+    /// between is the priced counterplay: the announcement
+    /// lapses and the gauge vents by half. A discharge
+    /// writes its corruption on Solenne's ledger for the
+    /// collector's own track only — marks and need, no
+    /// surcharge — and vents the gauge entire.
+    fn run_recompense(&mut self) {
+        for member in Member::ALL {
+            let idx = member.index();
+            let state = self.roster[idx];
+            if state.status != MemberStatus::Benched {
+                if state.announced {
+                    // Fielded in the cycle between: the
+                    // collection is forestalled, the gauge
+                    // vents by half.
+                    self.roster[idx].announced = false;
+                    self.roster[idx].erosion = state.erosion / 2;
+                    self.log_push(format!(
+                        "Day {}: {} was fielded — the announced recompense lapses",
+                        self.day,
+                        member.name()
+                    ));
+                }
+                continue;
+            }
+            if state.announced {
+                if state.erosion >= RECOMPENSE_THRESHOLD {
+                    let track = member.track();
+                    let t = &mut self.tracks[track.index()];
+                    t.marks += RECOMPENSE_MARKS;
+                    t.need = (t.need + RECOMPENSE_NEED).min(NEED_MAX);
+                    self.roster[idx].announced = false;
+                    self.roster[idx].erosion = 0;
+                    self.log_push(format!(
+                        "Day {}: recompense — {} collected on the {} ledger",
+                        self.day,
+                        member.name(),
+                        track.name()
+                    ));
+                    self.scene_line = Some(member.recompense_line().to_string());
+                    self.emit(Event::Recompense(member));
+                } else {
+                    self.roster[idx].announced = false;
+                }
+            } else if state.erosion >= RECOMPENSE_THRESHOLD {
+                self.roster[idx].announced = true;
+                self.log_push(format!(
+                    "Day {}: {} has stopped asking. The recompense stands announced for the next rest",
+                    self.day,
+                    member.name()
+                ));
+                self.scene_line = Some(format!(
+                    "{} has stopped asking to be fielded. What she is owed stands announced for the next rest — field her, or watch it land.",
+                    member.name()
+                ));
+            }
+        }
     }
 
     /// The morning after (§5/§6): Temptation 40, Faith
@@ -1267,6 +2312,27 @@ impl Game {
             }
         }
         if let Some(track) = self.fixated_track() {
+            if self.anchorhold {
+                // Tamsin's field control (party §11.2's
+                // Table lesson): the Anchorhold is set, and
+                // the fixation is held inside it — the need
+                // vents, but the turn is not consumed, no
+                // marks are written, and the vow is not fed.
+                // The holding is spent doing it.
+                self.anchorhold = false;
+                self.tracks[track.index()].need = NEED_AFTER_FIXATION;
+                self.log_push(format!(
+                    "Day {}: the Anchorhold held {} — the turn stayed hers",
+                    self.day,
+                    track.fixation_name()
+                ));
+                let speaker = self.speaker();
+                self.emit(Event::Voice(speaker));
+                return (
+                    speaker,
+                    "The Anchorhold holds. The wanting passes through the held ground and out — the turn stays hers.",
+                );
+            }
             let s = &mut self.tracks[track.index()];
             s.need = NEED_AFTER_FIXATION;
             s.marks += FIXATION_MARKS;
@@ -1375,7 +2441,14 @@ impl Game {
             });
         }
         self.faith -= PURIFY_COST;
-        let burned = PURIFY_BURN.min(state.marks);
+        // Sanctified ground (Vesper's lesson) deepens the
+        // rite while it stands: two more marks burn.
+        let burn = if self.blessed {
+            PURIFY_BURN + 2
+        } else {
+            PURIFY_BURN
+        };
+        let burned = burn.min(state.marks);
         self.tracks[track.index()].marks -= burned;
         self.log_push(format!(
             "Day {}: purification burned {burned} marks from the {} ledger",
@@ -1384,6 +2457,430 @@ impl Game {
         ));
         self.emit(Event::Purified(track));
         Ok(burned)
+    }
+
+    // ---------- the campaign: chapters and the party ----------
+
+    /// The current chapter — the level the campaign
+    /// stands in.
+    pub fn chapter(&self) -> Chapter {
+        self.chapter
+    }
+
+    /// One member's standing.
+    pub fn member(&self, member: Member) -> MemberState {
+        self.roster[member.index()]
+    }
+
+    /// The member whose join waits at the chapter's
+    /// turning, if any.
+    pub fn pending_join(&self) -> Option<Member> {
+        self.pending_join
+    }
+
+    /// Members currently fielded beside Solenne.
+    pub fn active_count(&self) -> usize {
+        self.roster
+            .iter()
+            .filter(|s| s.status == MemberStatus::Active)
+            .count()
+    }
+
+    /// The ending the chronicle filed, once concluded.
+    pub fn ending(&self) -> Option<Ending> {
+        self.ending
+    }
+
+    /// Take the latest narrative scene line, if any (a
+    /// dream, a recompense, a joining, a chapter turn, an
+    /// ending) — the shell speaks it and it is gone.
+    pub fn take_scene_line(&mut self) -> Option<String> {
+        self.scene_line.take()
+    }
+
+    /// The chapter's objectives, named and marked — the
+    /// level's exit conditions, legible in the open
+    /// (P3's discipline, applied to the campaign itself).
+    pub fn chapter_objectives(&self) -> Vec<(String, bool)> {
+        let mut out = Vec::new();
+        if let Some(member) = self.chapter.join_member() {
+            let joined = self.roster[member.index()].status != MemberStatus::Present;
+            out.push((format!("{} sworn to the party", member.name()), joined));
+        }
+        // §11.4: when the fifth member is sworn the cap
+        // bites — exactly one member must take the bench
+        // before the campaign moves on. Whom is the
+        // player's rest-point decision (§8), never the
+        // oath's.
+        let sworn = self
+            .roster
+            .iter()
+            .filter(|s| s.status != MemberStatus::Present)
+            .count();
+        if sworn >= 5 {
+            out.push((
+                "settle the roster: one member benched (§8's cap)".to_string(),
+                self.active_count() <= 4,
+            ));
+        }
+        if self.chapter == Chapter::Depth {
+            out.push((
+                "an ending stands ready for the chronicle".to_string(),
+                self.ending_available().is_some() || self.ending.is_some(),
+            ));
+            return out;
+        }
+        out.push((
+            format!(
+                "sign {} clause(s) of the {} chapter ({} done)",
+                self.chapter.sign_quota(),
+                self.chapter.name(),
+                self.signs_in_chapter
+            ),
+            self.signs_in_chapter >= self.chapter.sign_quota(),
+        ));
+        if let Some(member) = self.chapter.lesson_member() {
+            out.push((
+                format!("work {}'s lesson — {}", member.name(), member.lesson_name()),
+                self.lesson_done,
+            ));
+        }
+        out.push((
+            "rest at the moonwell (the chapter turns on rested ink)".to_string(),
+            self.rests_in_chapter >= 1,
+        ));
+        out
+    }
+
+    /// What still stands between the campaign and the
+    /// next chapter, in words.
+    pub fn missing_objectives(&self) -> Vec<String> {
+        self.chapter_objectives()
+            .into_iter()
+            .filter(|(_, done)| !done)
+            .map(|(text, _)| text)
+            .collect()
+    }
+
+    /// Whether the chapter can turn now.
+    pub fn can_advance(&self) -> bool {
+        self.chapter != Chapter::Depth && self.missing_objectives().is_empty()
+    }
+
+    /// Turn the chapter: the campaign advances to the
+    /// next level. The new chapter's authored table
+    /// (§9's registry rows for it) is laid at the front
+    /// of the queue, and its joining member — if it has
+    /// one — waits to be sworn.
+    pub fn advance_chapter(&mut self) -> Result<Chapter, GameError> {
+        if self.chapter == Chapter::Depth {
+            return Err(GameError::AtFinalChapter);
+        }
+        let missing = self.missing_objectives();
+        if !missing.is_empty() {
+            return Err(GameError::ChapterIncomplete(missing));
+        }
+        let next = self.chapter.next().expect("not the final chapter");
+        self.chapter = next;
+        self.signs_in_chapter = 0;
+        self.rests_in_chapter = 0;
+        self.lesson_done = false;
+        // The chapter's table goes on the front of the
+        // queue in registry order — behind whatever is
+        // already on the table, ahead of the undrawn.
+        let table = chapter_clauses(next);
+        for clause in table.into_iter().rev() {
+            self.queue.push_front(clause);
+        }
+        self.pending_join = next.join_member();
+        self.log_push(format!(
+            "Day {}: the chapter turned — {} begins",
+            self.day,
+            next.name()
+        ));
+        self.scene_line = Some(next.intro_line().to_string());
+        self.emit(Event::ChapterAdvanced(next));
+        Ok(next)
+    }
+
+    /// Swear the waiting member in (party §11.2: each
+    /// join is a story event, not a roster edit). She
+    /// fields beside Solenne. When she is the fifth
+    /// sworn, the party stands over §8's cap until the
+    /// player settles the roster at a rest point — the
+    /// chapter will not turn over an unsettled roster
+    /// (§11.4), and whom the bench takes is the player's
+    /// decision, never the oath's.
+    pub fn accept_join(&mut self) -> Result<Member, GameError> {
+        let member = self.pending_join.take().ok_or(GameError::NoJoinPending)?;
+        self.roster[member.index()].status = MemberStatus::Active;
+        self.log_push(format!(
+            "Day {}: {} was sworn to the party ({})",
+            self.day,
+            member.name(),
+            member.role()
+        ));
+        self.scene_line = Some(member.join_line().to_string());
+        self.emit(Event::Joined(member));
+        Ok(member)
+    }
+
+    /// Attend to a member for the day: feed her expected
+    /// share in Lust (T-47's bookkeeping in the slice's
+    /// units). Attention is the counterplay to everything
+    /// the neglect machinery does — it zeroes her neglect
+    /// and stamps the day, so the rest's accounting knows
+    /// she was tended.
+    pub fn attend(&mut self, member: Member) -> Result<(), GameError> {
+        let state = self.roster[member.index()];
+        if state.status == MemberStatus::Present {
+            return Err(GameError::MemberNotJoined(member));
+        }
+        if state.last_attend_day == self.day {
+            return Err(GameError::AlreadyAttended(member));
+        }
+        if self.lust < ATTEND_COST {
+            return Err(GameError::InsufficientFunds {
+                need: ATTEND_COST,
+                have: self.lust,
+                currency: "Lust",
+            });
+        }
+        self.lust -= ATTEND_COST;
+        let s = &mut self.roster[member.index()];
+        s.equity += 1;
+        s.neglect = 0;
+        s.last_attend_day = self.day;
+        Ok(())
+    }
+
+    /// Work a member's lesson — the one system face her
+    /// joining teaches (§11.2). The lesson sleeps until
+    /// her first-night dream teaches it (§12.3), it does
+    /// not reach the field from the bench (§8), and it is
+    /// hers once a day. Working it is attention: her
+    /// neglect zeroes and the day is stamped.
+    pub fn member_act(&mut self, member: Member) -> Result<String, GameError> {
+        let state = self.roster[member.index()];
+        if state.status == MemberStatus::Present {
+            return Err(GameError::MemberNotJoined(member));
+        }
+        if state.status == MemberStatus::Benched {
+            return Err(GameError::MemberBenched(member));
+        }
+        if !state.dreamed {
+            return Err(GameError::LessonNotTaught(member));
+        }
+        if state.last_act_day == self.day {
+            return Err(GameError::MemberSpent(member));
+        }
+        let line = match member {
+            Member::Wrenna => {
+                // Tend: craving relief — the loudest
+                // installed need breathes out by her hand;
+                // uninstalled paths have no craving to
+                // relieve yet, so the Dairy path itself
+                // (hers) takes the relief.
+                let target = Track::ALL
+                    .iter()
+                    .copied()
+                    .filter(|t| self.tracks[t.index()].installed())
+                    .max_by_key(|t| self.tracks[t.index()].need)
+                    .unwrap_or(Track::Dairy);
+                let s = &mut self.tracks[target.index()];
+                s.need = (s.need - TEND_RELIEF).max(0);
+                format!(
+                    "Wrenna tends the {} craving — {} of pressure, answered with care.",
+                    target.name(),
+                    TEND_RELIEF
+                )
+            }
+            Member::Petra => {
+                // Balance: the equity ledger itself. The
+                // party purse pays upkeep; every sworn
+                // member's share is entered, and the most
+                // neglected is entered twice — accounting
+                // for people, in the open.
+                if self.lust < BALANCE_COST {
+                    return Err(GameError::InsufficientFunds {
+                        need: BALANCE_COST,
+                        have: self.lust,
+                        currency: "Lust",
+                    });
+                }
+                self.lust -= BALANCE_COST;
+                let mut most_neglected: Option<Member> = None;
+                for m in Member::ALL {
+                    if self.roster[m.index()].status != MemberStatus::Present {
+                        self.roster[m.index()].equity += 1;
+                        if most_neglected
+                            .map(|b| {
+                                self.roster[m.index()].neglect > self.roster[b.index()].neglect
+                            })
+                            .unwrap_or(true)
+                        {
+                            most_neglected = Some(m);
+                        }
+                    }
+                }
+                if let Some(m) = most_neglected {
+                    self.roster[m.index()].equity += 1;
+                    self.roster[m.index()].neglect = 0;
+                }
+                "Petra balances the books: every share entered, the most neglected entered twice."
+                    .to_string()
+            }
+            Member::Tamsin => {
+                // Anchorhold: field control, set in the
+                // ground — the next fixation is held.
+                self.anchorhold = true;
+                "Tamsin sets the Anchorhold. The field is held ground now; what comes will be held."
+                    .to_string()
+            }
+            Member::Sable => {
+                // Recon: the subtle feeds pay out — Lust
+                // by her path's standing, and the next
+                // signing's tell read in advance.
+                let tier = self.tracks[Track::Brainwashed.index()].tier();
+                let gain = 2 + tier;
+                self.lust += gain;
+                self.recon_ready = true;
+                format!(
+                    "Sable works the room at full volume and reports back: {gain} Lust of recon, and Umbra's next tell — read."
+                )
+            }
+            Member::Vesper => {
+                // Bless: a rite on sanctified ground —
+                // Faith buys the ground until the next
+                // rest's pressures land.
+                if self.faith < 1 {
+                    return Err(GameError::InsufficientFunds {
+                        need: 1,
+                        have: self.faith,
+                        currency: "Faith",
+                    });
+                }
+                self.faith -= 1;
+                self.blessed = true;
+                "Vesper officiates: the ground is sanctified until the next rest. Pressure will land at half weight; rites will burn deeper."
+                    .to_string()
+            }
+        };
+        let s = &mut self.roster[member.index()];
+        s.neglect = 0;
+        s.last_act_day = self.day;
+        if self.chapter.lesson_member() == Some(member) {
+            self.lesson_done = true;
+        }
+        self.log_push(format!(
+            "Day {}: {} worked her lesson — {}",
+            self.day,
+            member.name(),
+            member.lesson_name()
+        ));
+        self.emit(Event::MemberAct(member));
+        Ok(line)
+    }
+
+    /// Swap a member between the field and the bench
+    /// (party §8: at rest points only — one roster
+    /// decision per cycle, refilled at rest). Fielding a
+    /// fifth active member is refused by the cap.
+    pub fn swap_member(&mut self, member: Member) -> Result<(), GameError> {
+        let state = self.roster[member.index()];
+        if state.status == MemberStatus::Present {
+            return Err(GameError::MemberNotJoined(member));
+        }
+        if self.swaps_left == 0 {
+            return Err(GameError::SwapSpent);
+        }
+        match state.status {
+            MemberStatus::Active => {
+                self.roster[member.index()].status = MemberStatus::Benched;
+                self.log_push(format!(
+                    "Day {}: {} takes the bench",
+                    self.day,
+                    member.name()
+                ));
+            }
+            MemberStatus::Benched => {
+                if self.active_count() >= 4 {
+                    return Err(GameError::ActivePartyFull);
+                }
+                self.roster[member.index()].status = MemberStatus::Active;
+                self.log_push(format!("Day {}: {} is fielded", self.day, member.name()));
+            }
+            MemberStatus::Present => unreachable!("checked above"),
+        }
+        self.swaps_left -= 1;
+        Ok(())
+    }
+
+    /// The ending Depth currently offers, if any
+    /// (setting §9; contracts §4 as amended 2026-11-27:
+    /// the extremes are ending-gated — they stand only
+    /// here, in the last chapter). Priority is the
+    /// chronicle's: the Inversion is filed first because
+    /// it is the rarest entry; a maxed path's Reprieve
+    /// next; the Blessed Womb is the becoming that
+    /// stayed on the book.
+    pub fn ending_available(&self) -> Option<Ending> {
+        if self.chapter != Chapter::Depth || self.ending.is_some() {
+            return None;
+        }
+        if self.share_umbra >= INVERSION_SHARE {
+            return Some(Ending::Inversion);
+        }
+        if Track::ALL
+            .iter()
+            .any(|t| self.tracks[t.index()].tier() >= 5)
+        {
+            return Some(Ending::Reprieve);
+        }
+        if self.tracks[Track::Breeding.index()].tier() >= 3 && self.signs_in_chapter >= 1 {
+            return Some(Ending::BlessedWomb);
+        }
+        None
+    }
+
+    /// What the ending still waits on, in words.
+    pub fn ending_missing(&self) -> Vec<String> {
+        let mut out = Vec::new();
+        if self.chapter != Chapter::Depth {
+            out.push("the campaign must reach Depth".to_string());
+            return out;
+        }
+        out.push(format!(
+            "the Inversion: Umbra's share at {INVERSION_SHARE}% (now {}%)",
+            self.share_umbra
+        ));
+        out.push("the Reprieve: a path standing at tier 5".to_string());
+        out.push(
+            "the Blessed Womb: the Breeding path at tier 3 and a Depth clause signed".to_string(),
+        );
+        out
+    }
+
+    /// Conclude the campaign: the chronicle files the
+    /// ending Depth offers. The game does not end with it
+    /// (P4: endings are structure, not a game over) — the
+    /// nights continue past the filed page.
+    pub fn conclude_ending(&mut self) -> Result<Ending, GameError> {
+        if self.ending.is_some() {
+            return Err(GameError::EndingAlreadyChosen);
+        }
+        let ending = self
+            .ending_available()
+            .ok_or_else(|| GameError::EndingUnavailable(self.ending_missing()))?;
+        self.ending = Some(ending);
+        self.log_push(format!(
+            "Day {}: the chronicle files its ending — {}",
+            self.day,
+            ending.name()
+        ));
+        self.scene_line = Some(ending.line().to_string());
+        self.emit(Event::Ending(ending));
+        Ok(ending)
     }
 }
 
@@ -1823,7 +3320,13 @@ mod tests {
 
     #[test]
     fn sustained_equity_decays_conditioning() {
+        // The arithmetic under test is §16 D20's decay
+        // alone; Wrenna's first-night dream (§12.1) is a
+        // separate designed system that also writes Dairy
+        // marks at a rest, so both setups mark her dream
+        // as already come — the decay numbers stay pure.
         let mut g = Game::new();
+        g.roster[Member::Wrenna.index()].dreamed = true;
         g.tracks[Track::Dairy.index()].marks = 10;
         g.tracks[Track::Bondage.index()].marks = 10;
         g.rest();
@@ -1831,6 +3334,7 @@ mod tests {
         assert_eq!(g.track(Track::Bondage).marks, 8);
         // Uneven tiers: no decay.
         let mut g2 = Game::new();
+        g2.roster[Member::Wrenna.index()].dreamed = true;
         g2.tracks[Track::Dairy.index()].marks = 10;
         g2.tracks[Track::Bondage.index()].marks = 4;
         g2.rest();
@@ -1873,6 +3377,428 @@ mod tests {
         }
         assert!(g.share_umbra() <= 100);
         assert!(g.live_clause_count() >= 40);
+    }
+
+    // ---------- the campaign: chapters as levels ----------
+
+    /// Drive a game forward with the verbs a player has:
+    /// swear who waits, turn a finished chapter, work the
+    /// chapter's lesson, sign what is offered (earning,
+    /// refusing, or resting when the price cannot be
+    /// paid), and conclude the ending Depth offers. The
+    /// walk is the levels' entry→exit smoke: it must
+    /// reach a filed ending in bounded steps.
+    fn drive(g: &mut Game, budget: usize) -> usize {
+        for step in 0..budget {
+            if g.ending().is_some() {
+                return step;
+            }
+            if g.pending_join().is_some() {
+                g.accept_join().expect("the waiting member swears in");
+                continue;
+            }
+            // An unsettled roster (five sworn, five
+            // standing) is settled at the rest point:
+            // bench the longest-standing member who is
+            // not this chapter's teacher.
+            if g.active_count() > 4 {
+                let lesson = g.chapter().lesson_member();
+                let mut settled = false;
+                for m in Member::ALL {
+                    if Some(m) != lesson
+                        && g.member(m).status == MemberStatus::Active
+                        && g.swap_member(m).is_ok()
+                    {
+                        settled = true;
+                        break;
+                    }
+                }
+                if settled {
+                    continue;
+                }
+                g.rest();
+                continue;
+            }
+            if g.chapter() != Chapter::Depth && g.can_advance() {
+                g.advance_chapter().expect("a finished chapter turns");
+                continue;
+            }
+            if g.chapter() == Chapter::Depth && g.ending_available().is_some() {
+                g.conclude_ending().expect("the offered ending files");
+                continue;
+            }
+            // The chapter's lesson sleeps until the dream:
+            // rest to bring the dream (and the chapter's
+            // rest objective with it).
+            if let Some(m) = g.chapter().lesson_member() {
+                let state = g.member(m);
+                if state.status != MemberStatus::Present && !state.dreamed {
+                    g.rest();
+                    continue;
+                }
+                if g.member_act(m).is_ok() {
+                    continue;
+                }
+            }
+            match g.sign() {
+                Ok(_) => {}
+                Err(GameError::InsufficientFunds { .. }) => {
+                    let mut earned = false;
+                    for t in Track::ALL {
+                        if !t.act_is_self_play() {
+                            if let Ok(vented) = g.practice(t) {
+                                if vented > 0 {
+                                    earned = true;
+                                    break;
+                                }
+                            }
+                        }
+                    }
+                    if !earned {
+                        g.rest();
+                    }
+                }
+                Err(GameError::VowSuspendsSelfPlay) | Err(GameError::GateUnmet(_)) => {
+                    if g.veto().is_err() {
+                        g.rest();
+                    }
+                }
+                Err(GameError::NoPendingProposal) => {
+                    g.tap();
+                }
+                Err(e) => panic!("the walk met an unexpected refusal: {e}"),
+            }
+        }
+        budget
+    }
+
+    #[test]
+    fn campaign_opens_in_charter_with_the_start_pair() {
+        let g = Game::new();
+        assert_eq!(g.chapter(), Chapter::Charter);
+        assert_eq!(Chapter::ALL.map(|c| c.number()), [1, 2, 3, 4, 5, 6]);
+        assert_eq!(
+            Chapter::ALL.map(|c| c.name()),
+            ["Charter", "Battle", "Table", "Body", "World", "Depth"]
+        );
+        // The start pair (§11.1): Wrenna sworn and active;
+        // the other four called and at their posts (§11.2).
+        assert_eq!(g.member(Member::Wrenna).status, MemberStatus::Active);
+        for m in [Member::Petra, Member::Sable, Member::Tamsin, Member::Vesper] {
+            assert_eq!(g.member(m).status, MemberStatus::Present, "{}", m.name());
+        }
+        assert_eq!(g.active_count(), 1);
+        assert!(g.pending_join().is_none());
+        assert!(!g.can_advance(), "the tutorial chapter starts unplayed");
+    }
+
+    #[test]
+    fn joins_are_staggered_one_per_chapter_in_design_order() {
+        // The join table (§11.2), read straight off the
+        // chapters: Petra, Tamsin, Sable, Vesper; Depth
+        // join-free; Wrenna opens.
+        assert_eq!(Chapter::Charter.join_member(), None);
+        assert_eq!(Chapter::Battle.join_member(), Some(Member::Petra));
+        assert_eq!(Chapter::Table.join_member(), Some(Member::Tamsin));
+        assert_eq!(Chapter::Body.join_member(), Some(Member::Sable));
+        assert_eq!(Chapter::World.join_member(), Some(Member::Vesper));
+        assert_eq!(Chapter::Depth.join_member(), None);
+        assert_eq!(Member::Wrenna.join_chapter(), Chapter::Charter);
+        assert_eq!(Member::Petra.join_chapter(), Chapter::Battle);
+        assert_eq!(Member::Tamsin.join_chapter(), Chapter::Table);
+        assert_eq!(Member::Sable.join_chapter(), Chapter::Body);
+        assert_eq!(Member::Vesper.join_chapter(), Chapter::World);
+    }
+
+    #[test]
+    fn chapter_turn_refuses_until_objectives_stand() {
+        let mut g = Game::new();
+        let err = g.advance_chapter().unwrap_err();
+        assert!(matches!(err, GameError::ChapterIncomplete(_)), "{err}");
+        assert!(!g.missing_objectives().is_empty());
+        // Play the Charter chapter honestly: sign its two
+        // clauses, rest (Wrenna's dream night), tend.
+        g.sign().unwrap();
+        g.sign().unwrap();
+        g.rest();
+        assert!(
+            g.member(Member::Wrenna).dreamed,
+            "the first rest is her dream night"
+        );
+        g.member_act(Member::Wrenna)
+            .expect("the dream taught the lesson");
+        assert!(g.can_advance());
+        assert_eq!(g.advance_chapter().unwrap(), Chapter::Battle);
+        assert_eq!(g.pending_join(), Some(Member::Petra));
+        assert_eq!(g.member(Member::Petra).status, MemberStatus::Present);
+        g.accept_join().unwrap();
+        assert_eq!(g.member(Member::Petra).status, MemberStatus::Active);
+    }
+
+    #[test]
+    fn first_night_dream_writes_the_lust_mark_and_teaches() {
+        let mut g = Game::new();
+        // Before the dream, the lesson sleeps (§12.3).
+        assert_eq!(
+            g.member_act(Member::Wrenna),
+            Err(GameError::LessonNotTaught(Member::Wrenna))
+        );
+        let before = g.track(Track::Dairy).marks;
+        g.rest();
+        let w = g.member(Member::Wrenna);
+        assert!(w.dreamed);
+        assert_eq!(g.track(Track::Dairy).marks, before + DREAM_MARKS);
+        // The dream comes once (§12.1: each member, once).
+        g.rest();
+        assert_eq!(g.track(Track::Dairy).marks, before + DREAM_MARKS);
+        assert!(g.member_act(Member::Wrenna).is_ok());
+        // And the lesson is hers once a day.
+        assert_eq!(
+            g.member_act(Member::Wrenna),
+            Err(GameError::MemberSpent(Member::Wrenna))
+        );
+    }
+
+    #[test]
+    fn gated_clauses_wait_for_their_gates() {
+        let mut g = Game::new();
+        // Walk to Battle and swear Petra in.
+        g.sign().unwrap();
+        g.sign().unwrap();
+        g.rest();
+        g.member_act(Member::Wrenna).unwrap();
+        g.advance_chapter().unwrap();
+        g.accept_join().unwrap();
+        // The Battle table's first ungated clause is the
+        // leftover feather clause or the tuition; the
+        // gated yield-covenant (Slave tier ≥ 2) must not
+        // be signable while its gate is down. Sign forward
+        // until either the table empties or a gate refuses.
+        let mut saw_gate = false;
+        for _ in 0..6 {
+            match g.sign() {
+                Ok(_) => {}
+                Err(GameError::GateUnmet(_)) => {
+                    saw_gate = true;
+                    break;
+                }
+                Err(_) => break,
+            }
+        }
+        // The gate machinery must at minimum hold in the
+        // core: a gated clause constructed against a fresh
+        // game refuses with its gate named.
+        let gated = Clause::new(
+            2,
+            "t",
+            "e",
+            Proposer::Umbra,
+            Some(Track::Slave),
+            false,
+            ValueParts::new(3, 3),
+        )
+        .gated(Gate::TrackTier(Track::Slave, 2));
+        assert!(g.gate_met(&gated) || saw_gate);
+        let mut fresh = Game::new();
+        fresh.pending = Some(gated);
+        assert!(matches!(
+            fresh.sign(),
+            Err(GameError::GateUnmet(Gate::TrackTier(Track::Slave, 2)))
+        ));
+    }
+
+    #[test]
+    fn bench_machinery_accrues_announces_and_collects() {
+        let mut g = Game::new();
+        // Engineer the World-chapter position directly:
+        // five sworn, Vesper benched, her gauge at the
+        // threshold's edge.
+        for m in Member::ALL {
+            g.roster[m.index()].status = MemberStatus::Active;
+            g.roster[m.index()].dreamed = true;
+        }
+        g.roster[Member::Vesper.index()].status = MemberStatus::Benched;
+        g.chapter = Chapter::World;
+        g.roster[Member::Vesper.index()].erosion = RECOMPENSE_THRESHOLD - BENCH_EROSION_PER_REST;
+        let marks_before = g.track(Track::Breeding).marks;
+        g.rest();
+        // One rest of bench accrual crosses the threshold:
+        // announced now, collected at the NEXT rest (§8).
+        assert!(g.member(Member::Vesper).announced);
+        assert_eq!(g.track(Track::Breeding).marks, marks_before);
+        g.rest();
+        let v = g.member(Member::Vesper);
+        assert!(!v.announced);
+        assert_eq!(v.erosion, 0, "the discharge vents the gauge entire");
+        assert_eq!(
+            g.track(Track::Breeding).marks,
+            marks_before + RECOMPENSE_MARKS
+        );
+        assert!(g.log().iter().any(|l| l.contains("recompense")));
+    }
+
+    #[test]
+    fn fielding_the_announced_member_forestalls_collection() {
+        let mut g = Game::new();
+        for m in Member::ALL {
+            g.roster[m.index()].status = MemberStatus::Active;
+            g.roster[m.index()].dreamed = true;
+        }
+        g.roster[Member::Vesper.index()].status = MemberStatus::Benched;
+        g.roster[Member::Vesper.index()].announced = true;
+        g.roster[Member::Vesper.index()].erosion = RECOMPENSE_THRESHOLD + 20;
+        // The priced counterplay (§8): field her in the
+        // cycle between announcement and collection. The
+        // roster stands over the cap — bench another to
+        // make the fielding the cycle's one decision… the
+        // swap itself is the decision; field Vesper by
+        // benching Wrenna first is two decisions, so the
+        // counterplay runs across the rest: bench Wrenna
+        // now (Vesper still announced), then at the rest
+        // her announcement is still live — instead, field
+        // her directly: the cap refuses only a FIFTH
+        // active; with four active the fielding is legal.
+        g.roster[Member::Wrenna.index()].status = MemberStatus::Benched;
+        g.swap_member(Member::Vesper)
+            .expect("fielding under the cap is legal");
+        let marks_before = g.track(Track::Breeding).marks;
+        g.rest();
+        assert_eq!(g.track(Track::Breeding).marks, marks_before);
+        assert!(!g.member(Member::Vesper).announced);
+        assert_eq!(
+            g.member(Member::Vesper).erosion,
+            (RECOMPENSE_THRESHOLD + 20) / 2,
+            "forestalling vents the gauge by half"
+        );
+    }
+
+    #[test]
+    fn swaps_are_rest_point_decisions_under_the_cap() {
+        let mut g = Game::new();
+        // Nobody to swap before they are sworn.
+        assert_eq!(
+            g.swap_member(Member::Petra),
+            Err(GameError::MemberNotJoined(Member::Petra))
+        );
+        g.roster[Member::Petra.index()].status = MemberStatus::Active;
+        g.swap_member(Member::Petra).unwrap();
+        assert_eq!(g.member(Member::Petra).status, MemberStatus::Benched);
+        // One decision per cycle: the second swap refuses.
+        assert_eq!(g.swap_member(Member::Petra), Err(GameError::SwapSpent));
+        g.rest();
+        g.swap_member(Member::Petra).unwrap();
+        assert_eq!(g.member(Member::Petra).status, MemberStatus::Active);
+    }
+
+    #[test]
+    fn anchorhold_holds_a_fixation_without_consuming_the_turn() {
+        let mut g = Game::new();
+        g.roster[Member::Tamsin.index()].status = MemberStatus::Active;
+        g.roster[Member::Tamsin.index()].dreamed = true;
+        g.member_act(Member::Tamsin).unwrap();
+        assert!(g.anchorhold);
+        g.tracks[Track::Dairy.index()].need = NEED_MAX;
+        let marks_before = g.track(Track::Dairy).marks;
+        let (_, line) = g.tap();
+        assert!(line.contains("Anchorhold"), "{line}");
+        assert_eq!(g.track(Track::Dairy).marks, marks_before, "held: no marks");
+        assert!(!g.anchorhold, "the holding is spent doing it");
+        // Unhold the field and the same pressure consumes
+        // the turn as a fixation, as before.
+        g.tracks[Track::Dairy.index()].need = NEED_MAX;
+        let (_, line) = g.tap();
+        assert!(line.contains("fullness decides"), "{line}");
+        assert_eq!(g.track(Track::Dairy).marks, marks_before + FIXATION_MARKS);
+    }
+
+    #[test]
+    fn neglect_draws_umbras_aim_to_the_members_path() {
+        let mut g = Game::new();
+        // Sable sworn and left unattended: her neglect
+        // stands at the aim threshold while every track
+        // stands equal — Umbra's draft must key to
+        // Brainwashed, Sable's own path (§16 via §11.2).
+        g.roster[Member::Sable.index()].status = MemberStatus::Active;
+        g.roster[Member::Sable.index()].neglect = 3;
+        let clause = g.generate_clause();
+        assert_eq!(clause.track, Some(Track::Brainwashed));
+        // And while she stands active, her subtle feeds
+        // make the draft heavier than the plain count.
+        let mut plain = Game::new();
+        let plain_clause = plain.generate_clause();
+        assert!(clause.value() >= plain_clause.value());
+    }
+
+    #[test]
+    fn endings_file_in_depth_only_and_once() {
+        let mut g = Game::new();
+        assert!(g.ending_available().is_none());
+        assert!(g.conclude_ending().is_err());
+        // Engineer a Depth position with Umbra dominant.
+        g.chapter = Chapter::Depth;
+        g.share_umbra = INVERSION_SHARE;
+        assert_eq!(g.ending_available(), Some(Ending::Inversion));
+        assert_eq!(g.conclude_ending().unwrap(), Ending::Inversion);
+        assert_eq!(g.ending(), Some(Ending::Inversion));
+        assert_eq!(g.conclude_ending(), Err(GameError::EndingAlreadyChosen));
+        // The campaign continues past the filed page (P4).
+        let day = g.day();
+        g.rest();
+        assert!(g.day() > day);
+    }
+
+    #[test]
+    fn the_walk_plays_every_level_entry_to_exit() {
+        let mut g = Game::new();
+        let steps = drive(&mut g, 600);
+        assert!(
+            g.ending().is_some(),
+            "the walk must file an ending; it stopped in {:?} after {steps} steps with {} missing",
+            g.chapter(),
+            g.missing_objectives().join("; ")
+        );
+        // Every level was entered: the log carries each
+        // chapter turn and each swearing.
+        let log = g.log().join("\n");
+        for chapter in ["Battle", "Table", "Body", "World", "Depth"] {
+            assert!(
+                log.contains(&format!("{chapter} begins")),
+                "missing {chapter}"
+            );
+        }
+        for member in ["Petra", "Tamsin", "Sable", "Vesper"] {
+            assert!(
+                log.contains(&format!("{member} was sworn")),
+                "missing {member}"
+            );
+        }
+        assert!(log.contains("the chronicle files its ending"));
+    }
+
+    #[test]
+    fn the_walk_is_deterministic() {
+        let mut a = Game::new();
+        let mut b = Game::new();
+        drive(&mut a, 600);
+        drive(&mut b, 600);
+        assert_eq!(a.log(), b.log(), "same inputs, same campaign (P5)");
+        assert_eq!(a.ending(), b.ending());
+        assert_eq!(a.day(), b.day());
+    }
+
+    #[test]
+    fn campaign_state_survives_the_save_round_trip() {
+        let mut g = Game::new();
+        drive(&mut g, 40);
+        let text = serde_json::to_string(&g).expect("the campaign serializes");
+        let back: Game = serde_json::from_str(&text).expect("and restores");
+        assert_eq!(back.chapter(), g.chapter());
+        assert_eq!(back.day(), g.day());
+        assert_eq!(back.log(), g.log());
+        for m in Member::ALL {
+            assert_eq!(back.member(m), g.member(m), "{}", m.name());
+        }
+        assert_eq!(back.ending(), g.ending());
     }
 
     #[test]
