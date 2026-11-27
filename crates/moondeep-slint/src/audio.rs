@@ -136,6 +136,19 @@ impl From<&Event> for Cue {
             Event::Resworn => Cue::Resworn,
             Event::Subspace => Cue::Subspace,
             Event::Voice(s) => Cue::Voice(*s),
+            // The campaign layer's events ride the cues
+            // their fiction already owns: a swearing is a
+            // signing, a dream is the scene's hold, a
+            // chapter turn turns the day, a recompense is
+            // her track's fixation weather, a lesson is her
+            // path's practice, and an ending re-enters the
+            // scene entire.
+            Event::Joined(_) => Cue::Sign,
+            Event::Dream(_) => Cue::Subspace,
+            Event::ChapterAdvanced(_) => Cue::DayTurn,
+            Event::Recompense(m) => Cue::Fixation(m.track()),
+            Event::MemberAct(m) => Cue::Practice(m.track()),
+            Event::Ending(_) => Cue::SceneEnter,
         }
     }
 }
