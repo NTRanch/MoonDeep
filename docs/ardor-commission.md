@@ -206,28 +206,6 @@ CANDIDATE; keeper-chain records are in the Ardor tree
 (`projects/moondeep/chains/*-r2*.chain.json`).
 
 **Chains (b) Odile and (d) expression ladder are unblocked pending
-the Owners ruling on the round-2 anchors. They are NOT run yet** —
-
-## Update 2026-11-26 (evening) — anchor ruling + round-2 revision
-
-Owner ruling 2026-11-26 21:45 PT on chain (a) round-1 candidates:
-**bust-2 and full-1 are ADMITTED as Odette identity anchors; bust-1
-is NOT admitted** (face reads softer/rounder than the identity
-reference — face-shape drift). Two canon amendments accompany the
-ruling: **(1) her bust is H cup; (2) outfit elements touching her
-body are skin-tight** (cloaks/over-layers may drape; the body layer
-may not). The ruling and amendments are recorded in the Ardor tree
-(`projects/moondeep/canon/odette-identity.json`, branch
-`pax/moondeep-ardor-20261126`).
-
-A round-2 revision chain was run the same evening under the
-amendments, deriving from the admitted pair only (bust + full-body,
-plus one corrective full-body sibling after the first full-body
-render lost the burgundy register). All round-2 outputs are
-CANDIDATE; keeper-chain records are in the Ardor tree
-(`projects/moondeep/chains/*-r2*.chain.json`).
-
-**Chains (b) Odile and (d) expression ladder are unblocked pending
 the Owner's ruling on the round-2 anchors. They are NOT run yet** —
 both derive from the anchor of record, and the round-2 anchors are
 unruled.
