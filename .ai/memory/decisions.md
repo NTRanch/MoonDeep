@@ -129,3 +129,21 @@
   Imprint clauses are offered at the town harvest moment, not
   at fight end — adopting the doc's recommendation as written.
   §5's World-proposer harvest flow stands unchanged.
+- DECISION 2 REVERSED — ODETTE ONLY IN V1 (2026-11-26 22:23 PT):
+  Owner reversal of the PARTY SCOPE — CLAUSES FROM THE START
+  ruling (2026-11-26 22:22 PT), one minute later; the Owner's
+  word is final. Resolves §12.2 as reversed. Party members do
+  NOT carry clauses in v1. A party member becomes
+  clause-eligible only when she has a per-heroine authored
+  hidden-desire line; generic (template) desire lines are
+  rejected as the v1 warrant. This restores the design's
+  original §12.2 scope. The 22:22 PT resolution at
+  docs/design-contracts.md §12.2 stands struck through, pointed
+  at the reversal entry; §3's subject field is reverted to
+  Odette-only.
+- CLAUSE-SOURCED DISOBEDIENCE UNDER THE VOW — AS RECOMMENDED
+  (2026-11-26 22:24 PT): Owner ruling on design-contracts.md
+  §12.4. Resolves §12.4. Under the Untouched vow, self-sourced
+  clause-disobedience entries suspend with all self-play;
+  enemy/world-sourced entries still fire and feed Temptation
+  at double rate.

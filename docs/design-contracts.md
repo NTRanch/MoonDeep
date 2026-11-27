@@ -48,6 +48,25 @@ ways.
 Party members carry clauses from game start, driven by generic
 (template) desire lines; the Odette-only v1 scope is overruled.
 §12.2 is recorded resolved; §3's subject field is amended.
+**REVERSED 2026-11-26 22:23 PT — this ruling does not govern;
+see the reversal block below and §12.2.**
+
+**Amendment 2026-11-26 22:23 PT — Decision 2 REVERSED: Odette
+only in v1.** One minute after the 22:22 PT ruling, the Owner
+reversed it: v1 clauses bind Odette only. Party members do not
+carry clauses in v1; a party member becomes clause-eligible
+only when she has a per-heroine *authored* hidden-desire line —
+generic (template) desire lines are rejected as the v1 warrant.
+This restores the design's original §12.2 scope. The 22:22 PT
+resolution at §12.2 stands struck through, pointed here; §3's
+subject field is reverted to Odette-only. This block and
+§12.2's reversal entry govern.
+
+**Amendment 2026-11-26 22:24 PT — Decision 4 ruled: clause-
+sourced disobedience under the vow.** As recommended: under the
+Untouched vow, self-sourced clause-disobedience entries suspend
+with all self-play; enemy/world-sourced entries still fire and
+feed Temptation at double rate. §12.4 is recorded resolved.
 
 **Amendment 2026-11-26 22:22 PT — Decision 3 ruled: imprint
 timing.** Imprint clauses are offered at the town harvest moment,
@@ -106,8 +125,8 @@ to runtime entries by the `contracts` module (§7). The record shape:
 { id            stable slug, estate-original (e.g. "odile-first")
   chapter       one of the fixed chapters below
   proposer      Odile | Odette | World
-  subject       Odette or a party member (party scope from game
-                start — Decision 2, ruled 2026-11-26 22:22 PT; §12.2)
+  subject       Odette (v1 scope is Odette only — Decision 2,
+                reversed 2026-11-26 22:23 PT; §12.2)
   trigger       one trigger-class instance (§4) + parameters
   restriction?  at most one restriction (§4)
   obligation    one obligation-class instance (§4.2) + parameters
@@ -455,7 +474,9 @@ What a finished `contracts` story shows, headless, in core tests:
    wanting-side currency, **Faith** absorbs Resolve, and
    **Corruption** is a tracked ledger of marks in per-domain
    tracks. Decisions 2 and 3 were ruled the same evening
-   (§12.2, §12.3, 22:22 PT); Decisions 4–5 below are unaffected.
+   (§12.2, §12.3, 22:22 PT); Decisions 4–5 below were then
+   unaffected (Decision 2 reversed 22:23 PT, §12.2; Decision 4
+   resolved 22:24 PT, §12.4).
 2. **Party scope — RESOLVED 2026-11-26 22:22 PT (Owner ruling:
    party clauses from the start, with generic desire lines).** As
    originally posed: v1 clauses bind Odette only (mirroring
@@ -463,13 +484,23 @@ What a finished `contracts` story shows, headless, in core tests:
    getting clauses only when each has her per-heroine
    hidden-desire line, per the studio rule; decider was the Owner,
    before the S6-equivalent brief. The ruling **overrules the
-   Odette-only v1 scope**: party members carry clauses from game
+   Odette-only v1 scope**: ~~party members carry clauses from game
    start, driven by **generic (template) desire lines** rather
    than per-heroine authored hidden-desire lines. A party member's
    generic desire line is her P2 warrant in template form.
    Per-heroine authored lines remain a later deepening of the same
    mechanism, not a v1 gate. §3's subject field is amended
-   accordingly.
+   accordingly.~~
+   **REVERSED 2026-11-26 22:23 PT (Owner) — the reversal
+   governs.** One minute after the ruling above, the Owner
+   reversed it: **Odette only in v1.** Party members do not carry
+   clauses in v1. A party member becomes clause-eligible only
+   when she has a per-heroine **authored** hidden-desire line;
+   generic (template) desire lines are rejected as the v1
+   warrant. This restores the scope as originally posed above —
+   v1 clauses bind Odette only, mirroring roadmap Fork C and
+   tracks doc fork 3 — and Pax's original recommendation. §3's
+   subject field is reverted to Odette-only accordingly.
 3. **Imprint clause timing — RESOLVED 2026-11-26 22:22 PT
    (Owner ruling: town harvest).** As originally posed, with the
    recommendation the ruling adopts: imprint clauses are offered
@@ -477,9 +508,12 @@ What a finished `contracts` story shows, headless, in core tests:
    fight end — a fight's aftermath is not a negotiation table.
    §5's World-proposer text already describes the harvest flow
    and stands as written.
-4. **Clause-sourced disobedience under the vow.** Recommendation:
-   self-sourced entries suspend with all self-play; enemy/world-sourced
-   entries still fire and feed Temptation double. Decider: Owner.
+4. **Clause-sourced disobedience under the vow — RESOLVED
+   2026-11-26 22:24 PT (Owner ruling: as recommended).** Under
+   the Untouched vow, **self-sourced** clause-disobedience
+   entries suspend with all self-play; **enemy/world-sourced**
+   entries still fire and feed Temptation at **double** rate.
+   The recommendation as originally posed is adopted as written.
 5. **Chapter set and order.** Charter / Battle / Table / Body / World /
    Depth as proposed in §3; every § citation in every UI uses this
    order. Decider: Owner (cheap now, expensive after content ships).
@@ -493,8 +527,10 @@ This section supersedes §12.1's question and the Desire/Resolve
 economy assumed by §5, §6, §8, and §11 as originally written. The
 earlier text stands in place, marked by amendment notes; where it
 and this section could be read two ways, this section governs.
-Decisions 4–5 in §12 are unaffected; Decisions 2 and 3 are
-resolved at §12.2 and §12.3 (22:22 PT, same evening).
+Decision 5 in §12 is unaffected; Decisions 2 and 3 were
+resolved at §12.2 and §12.3 (22:22 PT, same evening) — Decision
+2 then REVERSED at 22:23 PT (the §12.2 reversal entry governs) —
+and Decision 4 is resolved at §12.4 (22:24 PT).
 
 ### 13.1 Lust — the one wanting-side currency
 
