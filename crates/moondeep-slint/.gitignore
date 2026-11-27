@@ -5,3 +5,6 @@ packaging/.keystore-pass
 packaging/*.apk
 packaging/*.apk.sha256
 packaging/*.idsig
+packaging/.windows-work/
+packaging/*.zip
+packaging/*.zip.sha256
