@@ -566,14 +566,29 @@ The shelf (Oral, Exhibition, Feet — tracks doc §4.7, contracts
 line first, §15.4's test), its enemy trio authors against this
 doc's roster shape — one class per entry where the track
 allows, kit stated in §3's fields. Named candidates, one line
-each, as flavour awaiting admission: *the Gag-Reeve* (Class A,
+each, as flavour awaiting admission: ~~*the Gag-Reeve* (Class A,
 Oral — a toll-keeper of the mountain passes whose toll is
-taken in service), *the Lantern Dancer* (Class B, Exhibition —
-she performs; the room's watching is the attack), *the
+taken in service)~~, ~~*the Lantern Dancer* (Class B, Exhibition —
+she performs; the room's watching is the attack)~~, ~~*the
 Cobbler's Saint* (Class C, Feet — a shrine-thing of the road
-that blesses travellers' feet and keeps the blessing's price).
+that blesses travellers' feet and keeps the blessing's price)~~.
 None of these writes marks, feeds pressure, or fires anything
 until its track exists.
+
+**Amendment 2026-11-27 03:50 PT (Owner ruling).** The shelf
+this section waited on no longer exists. **Feet is rejected
+entirely** — the Cobbler's Saint is struck with it: no enemy,
+no flavour, nothing. **Oral and Exhibition are not tracks**
+but longitudinal sensitivities (contracts §17), and a
+sensitivity has no enemy trio — it is a property of her body,
+not a path an enemy can be rostered against. Enemies whose
+kits work a sensitivity's domain (a gagging captor under
+§17.7, a hum-spell enchanter under §17.10) feed that
+dimension's growth as exposure, under §17's rules, when such
+enemies are authored on their own merits; none is authored by
+this note. The Gag-Reeve and the Lantern Dancer are struck as
+track-enemy proposals; their flavours may be re-proposed as
+ordinary enemies, not as a shelf trio.
 
 ---
 
