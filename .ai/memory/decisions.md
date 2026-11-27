@@ -147,3 +147,11 @@
   clause-disobedience entries suspend with all self-play;
   enemy/world-sourced entries still fire and feed Temptation
   at double rate.
+- CHAPTER SET AND ORDER — AS PROPOSED (2026-11-26 22:24 PT):
+  Owner ruling on design-contracts.md §12.5. Resolves §12.5.
+  The chapter set and order are fixed as proposed:
+  Charter / Battle / Table / Body / World / Depth; every §
+  citation in every UI uses this order. With this ruling,
+  contracts §12 is fully resolved (Decisions 1–5); Decisions
+  6–12 of the walk belong to the architecture and art-bible
+  docs.

@@ -72,6 +72,13 @@ feed Temptation at double rate. §12.4 is recorded resolved.
 timing.** Imprint clauses are offered at the town harvest moment,
 not at fight end. §12.3 is recorded resolved.
 
+**Amendment 2026-11-26 22:24 PT — Decision 5 ruled: chapter set
+and order.** Fixed as proposed in §3: Charter / Battle / Table /
+Body / World / Depth; every § citation in every UI uses this
+order. §12.5 is recorded resolved. With this ruling §12 is
+fully resolved (Decisions 1–5); Decisions 6–12 of the
+2026-11-26 walk belong to the architecture and art-bible docs.
+
 ---
 
 ## 1. Purpose
@@ -514,9 +521,18 @@ What a finished `contracts` story shows, headless, in core tests:
    entries suspend with all self-play; **enemy/world-sourced**
    entries still fire and feed Temptation at **double** rate.
    The recommendation as originally posed is adopted as written.
-5. **Chapter set and order.** Charter / Battle / Table / Body / World /
-   Depth as proposed in §3; every § citation in every UI uses this
-   order. Decider: Owner (cheap now, expensive after content ships).
+5. **Chapter set and order — RESOLVED 2026-11-26 22:24 PT
+   (Owner ruling: as proposed).** The chapter set and order are
+   fixed as proposed in §3: **Charter / Battle / Table / Body /
+   World / Depth**; every § citation in every UI uses this
+   order. Ruled while still cheap — after content ships, this
+   order is load-bearing.
+
+With Decision 5, §12 is fully resolved: Decisions 1–5 are all
+ruled (Decision 1 at §12.1 and §13; Decision 2 at §12.2, as
+reversed 22:23 PT; Decision 3 at §12.3; Decision 4 at §12.4;
+Decision 5 above). Decisions 6–12 of the 2026-11-26 walk
+belong to the architecture and art-bible docs, not this one.
 
 ---
 
