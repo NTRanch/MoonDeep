@@ -493,3 +493,35 @@
   owner; a permanent reprieve from deciding). §16.2's
   boon-supply enumeration gains the nephilim's blessing.
   Remaining shelf: Oral, Exhibition, Feet.
+
+- TRACK REPLACED — DOLL → BRAINWASHED (2026-11-27
+  01:08 PT): Owner ruling, verbatim: "brainwashed
+  replaces doll." The Doll track is replaced by the
+  **Brainwashed** track: spec at
+  docs/design-conditioning-tracks.md §4.3, dynamics at
+  docs/design-contracts.md §15.3, authored against the
+  §15.1 six-element pattern. The reframe: her
+  hidden-desire line is the wish to stop thinking —
+  the blankness she rehearses as discipline, craved as
+  imposed emptiness (Bondage's stop-deciding root
+  carried inward; *The Reprieve* is this track's deep
+  country). Kept from Doll, re-read: coming on command
+  into the Cum-Drunk Afterglow (the blank dropping in
+  on command), the fixation "the offering" (battle +
+  table), the hold-and-release resolution, dialogue
+  narrowing, the potency / readiness investment axes.
+  Dropped: the install's object — *being used*
+  survives as method, not object; the craving's object
+  is *being emptied* — and the "demo doll" wording.
+  Endings: *The Emptied* vs *The Mesmerist*. Amendment
+  (Owner, 2026-11-27 01:10 PT): the track's last gate
+  — its tier-4+ terminal state — is named **Blank**;
+  she doesn't just reach a tier, she reaches Blank.
+  *The Reprieve*'s gate is expressed through it:
+  Breeding dominant *and* Brainwashed at Blank
+  (contracts §15.8). Tier mechanics unchanged. NOT
+  renamed: the dollhouse (Decision 10 — a place, town
+  only in v1), and the word Doll stands in quoted
+  history and dated decision records (Decision 14's
+  enumeration, §15.5's resolved items) as their
+  record. Remaining shelf: Oral, Exhibition, Feet.

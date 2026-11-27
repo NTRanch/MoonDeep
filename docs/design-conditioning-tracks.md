@@ -265,47 +265,133 @@ inside the arrangement, not the arrangement's name.
   Household* (agency flip: the house runs on her discipline; the
   householder takes orders about everything except her).
 
-### 4.3 The Doll Track — pussy → the brainless fucktoy (studio-specified)
+### 4.3 The Brainwashed Track — mind → the emptied girl (Owner-ruled 2026-11-27)
 
-- **Acts.** In subspace she plays with her pussy — fingers, toys, edging
-  games Odile sets her; partners use her in training (positional coaching,
-  orgasm control); enemy source: direct stimulation lust attacks, toys
-  planted by trapper enemies, a "demo doll" exhibition bout.
-- **What it installs.** The craving to **be used**, and a mind whose
-  priorities *shift* rather than empty — per the studio's standing ruling on
-  this endpoint in the studio's other work: not quiet, not blank. Her
-  thoughts fill with service, arousal, training, and pride in being good
-  at it; deciding and knowing are surrendered, and her internal voice
-  stays present and busy to the end. "Brainless" in this design means the
-  *burden of choosing* is what she craves losing — which is why the
-  mechanic expresses it through the game's agency systems, not INT stats.
-- **Orgasm conditioning.** The track's mechanical heart: orgasms on
-  command (tier 3), the refractory period trained away (tier 4 — she can
-  be brought off and be ready again at once), and at tier 5 **Cum-Drunk**:
-  after an orgasm she gains a powerful Afterglow state (speed +, party
-  morale) instead of the spent state that ends other girls' fights.
-- **Dialogue narrowing (the visible mind).** At tiers 3+, her dialogue
-  options *reorder*: flirt / offer / please options surface first, proud-
-  knight options sink — never removed, and Odile-first choices can be
-  overridden by the player at a Lust cost (the hypnosis design's veto,
-  applied at the sentence level). The player feels the track in every
-  conversation, not just in scenes.
-- **Benefits.** Gold: gifts and tribute from admirers (unreliable, large —
-  the mirror of Slave's steady wages). Paired stat: CHA / LUK. Skills:
-  **On Command**, **Again** (ignore one Succumb per expedition — readiness
-  trained into her), **Read a Partner** (seduction recon: learn an NPC's
-  hidden desire or an enemy's track weakness).
-- **Disobedience act.** Rubbing against the nearest anything; at deep
-  tiers, begging — the only disobedience act that can target an *enemy's*
-  morale instead of wasting her turn, if her CHA carries it.
-- **Presentation.** Expression sets (glazed, heart-eyed, tongue-out bliss
-  states from the studio's ruled ahegao bar), a permanently softer
-  portrait at deep tiers, toy-belt outfit line.
-- **Town surface.** The courtesan-trainer at the bathhouse (partner
-  source), admirers' gift events, a toy shop that is also an intel broker.
-- **Ending flags.** *The Prized Toy* (a consort kept for use, adored for
-  it) vs *The Trainer* (agency flip: she teaches the bathhouse's girls —
-  the doll runs the dollhouse).
+- **Hidden desire — Solenne.** Her discipline is a mind
+  that never stops: the vigil kept by *deciding*, minute
+  by minute, to keep it — every order weighed, every
+  temptation answered by an act of will. Umbra's version
+  is the wish underneath the discipline: to stop
+  *thinking*. The blankness she already rehearses in
+  prayer and drill — the emptied, listening stillness the
+  order praises — craved as something *imposed*: a mind
+  emptied for her, so the deciding finally stops. It is
+  Bondage's root (§4.4) carried inward: the rope holds
+  her body still; this holds her thoughts still. And it
+  is the shallow water of *The Reprieve* (§4.5) — that
+  ending is this track's deep country. (Written
+  2026-11-27 under §4.7's rule. This track replaces the
+  Doll track by Owner ruling — "brainwashed replaces
+  doll" — and contracts §15.3 carries its dynamics under
+  the same replacement.)
+- **Acts.** In subspace she practices letting go —
+  mantra and rosary drills Umbra slows down, edging
+  games whose rule is *don't think, just feel*, being
+  talked down into trance by a partner's voice; partners
+  use her in training (positional coaching, orgasm
+  control — the teaching lands because her mind is
+  elsewhere); enemy source: mesmerist and trance
+  attacks, direct stimulation lust attacks, toys planted
+  by trapper enemies, a "demo" exhibition bout where she
+  performs emptied for a crowd.
+- **What it installs.** The craving to **be emptied** —
+  to have the thinking done elsewhere. Progression runs
+  receptivity first (suggestion lands faster; a command
+  word quiets her mid-thought), then priority (her
+  thoughts fill with service, arousal, training, and
+  pride in being good at it — per the studio's standing
+  ruling on this endpoint: not quiet, not blank from the
+  outside; *deciding and knowing* are what she
+  surrenders, and her internal voice stays present and
+  busy), then depth (she seeks the emptied state the way
+  other tracks seek their objects — an unemptied mind at
+  high tier reads as noise: she fidgets for a voice, a
+  word, an order to think around).
+- **Threshold and boon.** At threshold the track's
+  orgasm conditioning becomes embodiment: orgasms **on
+  command** (tier 3), the refractory period trained away
+  (tier 4 — she can be brought off and be ready again at
+  once), and the **Cum-Drunk Afterglow** — now read as
+  the blank dropping in on command: after an orgasm,
+  thought stops and she gains the powerful Afterglow
+  state (speed +, party morale) instead of the spent
+  state that ends other girls' fights.
+- **Investment.** Two axes: **potency** — the
+  Afterglow's magnitude and duration, which is to say
+  how deep the blank drops; and **readiness** —
+  consecutive uses before she is spent (the refractory
+  period trained away, deepened by spend). Investment
+  raises the ceiling; it never lowers the per-unit
+  price (contracts Decision 15).
+- **Need.** The need to be emptied. Each use feeds it:
+  her own hands answer the moment and teach the mind to
+  expect emptying; the pressure is the difference
+  between emptying herself and being emptied, and it
+  grows in the direction of the craving.
+- **Fixation — the offering.** In battle, fired need
+  consumes her turn: fixated self-use, and at deep tiers
+  begging — the only disobedience act that can target an
+  *enemy's* morale instead of wasting her turn, if her
+  CHA carries it. At the table, the same state wears its
+  dialogue form (below). The offering is this track's
+  fixation in both its native arenas; contracts §15.3
+  carries the law of it.
+- **Dialogue narrowing (the visible mind).** At tiers
+  3+, her dialogue options *reorder*: flirt / offer /
+  please options surface first, proud-knight options
+  sink — never removed, and Umbra-first choices can be
+  overridden by the player at a Lust cost (the hypnosis
+  design's veto, applied at the sentence level). Under
+  this track the reordering reads as what it is: a mind
+  reaching for the emptied options first, because
+  thinking has become the effort.
+- **Resolution.** Orgasm control is this track's
+  training grammar, so the player's sequence is a
+  **hold-and-release timing** one: hold to build her,
+  release on the marker. Each clean release advances her
+  toward the orgasm that completes the state; the state
+  resolves only by her coming — the act completing.
+- **The last gate — Blank.** The track's terminal state
+  has a name (Owner amendment, 2026-11-27 01:10 PT). At
+  tier 4 and beyond she does not merely stand deep in a
+  track: she has reached **Blank** — the emptied state
+  as a standing condition, the point past which the
+  deciding does not come back on its own between scenes.
+  Blank is the gate's name, not a new mechanic: the tier
+  numbers are unchanged, and everything this spec and
+  contracts §15.3 rule at deep tiers is ruled of a girl
+  at Blank. *The Reprieve* (§4.5) is gated through it.
+- **Benefits.** Gold: gifts and tribute from admirers
+  (unreliable, large — the mirror of Slave's steady
+  wages). Paired stat: CHA / LUK. Skills: **On
+  Command**, **Again** (ignore one Succumb per
+  expedition — readiness trained into her), **Read a
+  Partner** (seduction recon: learn an NPC's hidden
+  desire or an enemy's track weakness).
+- **Disobedience act.** Rubbing against the nearest
+  anything; at deep tiers, begging — and at the deepest,
+  going quiet mid-sentence, waiting for someone to think
+  for her.
+- **Presentation.** Expression sets (glazed, heart-eyed,
+  tongue-out bliss states from the studio's ruled ahegao
+  bar), a permanently softer portrait at deep tiers,
+  toy-belt outfit line.
+- **Town surface.** The courtesan-trainer at the
+  bathhouse (partner source — her method is voice and
+  rhythm, and the town knows her as a mesmerist in all
+  but name), admirers' gift events, a toy shop that is
+  also an intel broker.
+- **Ending flags.** *The Emptied* (surrendered pole: a
+  keeper's voice does her thinking — she is blissful,
+  busy, and chosen-for, her days full of service and
+  arousal and nothing she had to decide; it leans toward
+  *The Reprieve*'s register without reaching it: she
+  still has an owner of one voice, not an owner of her
+  life, and the choosing was hers at every gate on the
+  way) vs *The Mesmerist* (agency flip: the emptied girl
+  learns the voice — the bathhouse's girls go quiet at
+  *her* word now; the training that ran her is hers to
+  run).
 
 ### 4.4 The Bondage Track — rope → the held girl (Owner-admitted 2026-11-27)
 
@@ -522,8 +608,9 @@ inside the arrangement, not the arrangement's name.
   purpose holds her life. A girl deep in both is a girl two
   systems are offering the same mercy, and *The Reprieve*
   (§4.5) is where the two answers meet: it is gated through
-  the Doll track's trained used-mind as much as through
-  either root track (contracts §15.8). The kinship is stated
+  the Brainwashed track ridden to its last gate —
+  Blank (§4.3) — as much as through either root track
+  (contracts §15.8). The kinship is stated
   here so that ending's shape is not a surprise.
 - **The nephilim's advancement is a mark-write, not a
   transfer.** A manifestation writes marks on her dominant

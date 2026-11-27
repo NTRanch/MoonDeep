@@ -863,10 +863,12 @@ defers the fixed track set to registry discipline at
 authoring time. The registry of record
 (design-conditioning-tracks.md §4, which this doc defers to
 throughout) fixes five paths: the **Dairy** track, the
-**Slave** track, the **Doll** track, the **Bondage**
+**Slave** track, the **Brainwashed** track, the
+**Bondage**
 track, and the **Breeding** track. Dairy is §14, the
 worked exemplar, and is not repeated here. This section
-covers Slave (§15.2), Doll (§15.3), Bondage (§15.7 —
+covers Slave (§15.2), Brainwashed (§15.3), Bondage
+(§15.7 —
 admitted from the shelf by Owner ruling, 2026-11-27
 00:48 PT), and Breeding (§15.8 — admitted by Owner
 ruling, 2026-11-27 01:03 PT; never a shelf candidate,
@@ -996,10 +998,17 @@ fixation lives where the path lives.
   itself, and the state ends, as every fixation ends, by
   the act completing.
 
-### 15.3 The Doll track — on command, and the offering
+### 15.3 The Brainwashed track — on command, and the offering
 
-The Doll track (tracks doc §4.3): the craving to be used,
-expressed — by that doc's own design — through the game's
+(Replaced the Doll track by Owner ruling, 2026-11-27
+01:08 PT — "brainwashed replaces doll"; the reading
+confirmed with the last gate named **Blank**, 01:10 PT.
+The Doll dynamics formerly at this section stand in git
+history.)
+
+The Brainwashed track (tracks doc §4.3): the craving to
+be emptied — to have the thinking done elsewhere —
+expressed, by that doc's own design, through the game's
 agency systems rather than its stats. Its fixation
 therefore takes agency wherever agency is being spent: it
 has two native forms, one per arena the track already
@@ -1009,19 +1018,20 @@ lives in.
   conditioning becomes embodiment: she can come **on
   command** and ride the orgasm into the Cum-Drunk
   Afterglow (tracks doc §4.3) instead of the spent state —
-  as an action she holds, usable in battle: she uses
-  herself, and the party gets the Afterglow (speed,
-  morale) and, at readiness, a girl who is ready again at
-  once instead of finished.
+  the Afterglow now read as the blank dropping in on
+  command: thought stops, and the party gets the state
+  (speed, morale) and, at readiness, a girl who is ready
+  again at once instead of finished.
 - **Investment.** Two axes: **potency** — the Afterglow's
-  magnitude and duration; and **readiness** — consecutive
-  uses before she is spent (the refractory period trained
-  away, deepened by spend).
-- **Need.** Each use feeds the need to be used. Her own
-  hands answer the moment and teach the body to expect
-  hands; the pressure is the difference between using
-  herself and being used, and it grows in the direction of
-  the craving.
+  magnitude and duration, which is to say how deep the
+  blank drops; and **readiness** — consecutive uses before
+  she is spent (the refractory period trained away,
+  deepened by spend).
+- **Need.** Each use feeds the need to be emptied. Her own
+  hands answer the moment and teach the mind to expect
+  emptying; the pressure is the difference between
+  emptying herself and being emptied, and it grows in the
+  direction of the craving.
 - **Fixation — the offering.** In battle, fired need
   consumes her turn: fixated self-use, and at deep tiers
   begging (the track's disobedience acts) — which, as the
@@ -1044,6 +1054,15 @@ lives in.
   state; an early or late release costs only progress.
   The state resolves only by her coming — the act
   completing.
+- **The last gate — Blank.** The track's terminal state
+  has a name (Owner amendment, 2026-11-27 01:10 PT). At
+  tier 4 and beyond she has reached **Blank**: the emptied
+  state as a standing condition, past which the deciding
+  does not come back on its own between scenes. Blank is
+  a gate name, not a new mechanic — the tier numbers are
+  unchanged, and everything ruled at deep tiers in this
+  section is ruled of a girl at Blank. *The Reprieve*
+  (§15.8) is gated through it.
 - **Vow note.** The boon is self-play. Under the Untouched
   vow it suspends with all self-play (§13.5): she cannot
   build this pressure herself while the vow holds.
@@ -1308,7 +1327,8 @@ The Breeding track (tracks doc §4.5): the craving to be
 *filled* — to be cum into by enemies, in the field, and to
 carry what they leave in her: an ethereal gestation whose
 completion manifests a nephilim. Its arena is **battle**,
-like Dairy and Doll, and for the same kind of reason
+like Dairy and Brainwashed, and for the same kind
+of reason
 §15.2's arena is the table: the craving's object is an
 enemy act, and enemies are in battle. Decision 14's dated
 enumeration is left as its record, as §15.7 left it; this
@@ -1461,15 +1481,16 @@ declining is itself a cost the economy feels.
   means in play: the same machinery, run by the other
   tenant, toward the other tenant's ends.
 - **The Reprieve — the subjugation.** Gated on Breeding
-  dominant *and* the Doll track deep (tier 4+): the
-  used-mind trained first, then the vessel filled until
-  the deciding stopped. She and Umbra are **both
+  dominant *and* the Brainwashed track at its last
+  gate — **Blank** (tier 4+): the mind emptied first,
+  then the vessel filled until the deciding stopped. She and Umbra are **both
   subjugated** — an owner takes both — and she becomes
   blissfully blank: an obedient pleasure doll, in the
-  Doll track's endpoint register (tracks doc §4.3: not
-  quiet, not empty — a mind full of service, arousal, and
-  pride in being good at it) with the one thing the Doll
-  track never took now taken too: the choosing itself.
+  Brainwashed track's endpoint register (tracks doc
+  §4.3: not quiet, not outwardly blank — a mind full of
+  service, arousal, and pride in being good at it) with
+  the one thing the Brainwashed track never took now
+  taken too: the choosing itself.
   The design reads it as the ruling names it — **a
   permanent reprieve from every decision she ever had to
   make** — and its root is Bondage's root (tracks doc

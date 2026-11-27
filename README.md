@@ -17,7 +17,7 @@ conditioning at shrines, moonwells, and a town mesmerist's music
 box, where every tier trades a little more of her — susceptibility,
 a named trigger, Odile's growing presence — for powers no shallow
 girl has. Around those two axes sit the **conditioning tracks**
-(Dairy, Slave, Doll, Bondage, Breeding), each a craving with its own economy,
+(Dairy, Slave, Brainwashed, Bondage, Breeding), each a craving with its own economy,
 presentation, and pair of endings — hers to choose, a partner's to
 teach, or an enemy's to imprint — and, for the hardest road, the
 **Untouched Path**: a vow that pays nothing for a whole campaign
