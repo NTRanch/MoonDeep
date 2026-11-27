@@ -205,7 +205,22 @@ tracks (§4.5) prove the frame is general: any kink that fits *act → craving
   the barn) vs *The Dairykeeper's Partner* (agency flip: the barn is hers;
   she keeps books nobody expected a hucow to keep).
 
-### 4.2 The Service Track — ass → overpowered → the TPE domestic slave (studio-specified)
+### 4.2 The Slave Track — ass → overpowered → the consensual TPE (studio-specified)
+
+**Renamed 2026-11-27 00:48 PT (Owner ruling).** This track
+was the **Service** track. The Owner ruled the name **Slave**,
+and the reframe that comes with it: what the track always
+matured into — total power exchange — is now its stated frame
+from the first tier, and the exchange is *consensual* as this
+doc uses the word everywhere: a structure she enters by her
+own choice, on negotiated terms, and sustains by her
+continuing choice. The craving is for the arrangement itself.
+Dated entries and quoted words written before this note keep
+the old name — they are the record of their moment; this note
+carries the mapping. The mechanics the old name carried —
+service work, the Yield stance, the Household and Perfect
+Service benefits — keep their names: they are what she does
+inside the arrangement, not the arrangement's name.
 
 - **Acts.** In subspace she plays with her ass — plugs, training, presenting
   practice; partners spank, plug, and overpower her in training bouts;
@@ -216,13 +231,17 @@ tracks (§4.5) prove the frame is general: any kink that fits *act → craving
   someone stronger, put in a collar, given a household and orders in it.
   TPE arrives by degrees — first she craves the moment of being pinned;
   by tier 3 she craves *instructions*; by tier 5 she craves the whole
-  arrangement, total power exchange as domestic peace.
+  arrangement, total power exchange as domestic peace. And the
+  exchange is consensual in the strong sense: negotiated terms,
+  entered by her choice, sustained by her continuing choice —
+  what deepens by tier is how much of her life she has chosen
+  to hand over, and the handing-over is itself the craving.
 - **The Yield stance (combat verb).** From tier 2: instead of resisting a
   grapple she can **Yield** — damage converts to Lust + imprint gain, and
   a yielded fight she still wins pays out like a partner session. Yielding
   is surrender as a tactic, kin to the Trance stance: the game keeps
   making "letting it happen" a decision with a price and a payout.
-- **Domestic economy.** Service is the steadiest gold in the game: inn
+- **Domestic economy.** The Slave track is the steadiest gold in the game: inn
   shifts, housekeeping for the manor, serving at the tavern — wages +
   tips, paid per session-equivalent, available whenever she presents
   herself for work at tier 1+. It's deliberately *reliable where the other
@@ -240,8 +259,9 @@ tracks (§4.5) prove the frame is general: any kink that fits *act → craving
   the game's iconic look for this track), a kneeling idle in town.
 - **Town surface.** The manor householder (partner-conditioning source and
   the TPE relationship's face), the innkeeper (employer), a collarwright.
-- **Ending flags.** *Kept* (TPE domestic slave to the householder, ending
-  text frames it as the peace she chose piece by piece) vs *Head of
+- **Ending flags.** *Kept* (consensual TPE: domestic slave to the
+  householder, ending text frames it as the peace she chose piece
+  by piece) vs *Head of
   Household* (agency flip: the house runs on her discipline; the
   householder takes orders about everything except her).
 
@@ -271,7 +291,7 @@ tracks (§4.5) prove the frame is general: any kink that fits *act → craving
   applied at the sentence level). The player feels the track in every
   conversation, not just in scenes.
 - **Benefits.** Gold: gifts and tribute from admirers (unreliable, large —
-  the mirror of Service's steady wages). Paired stat: CHA / LUK. Skills:
+  the mirror of Slave's steady wages). Paired stat: CHA / LUK. Skills:
   **On Command**, **Again** (ignore one Succumb per expedition — readiness
   trained into her), **Read a Partner** (seduction recon: learn an NPC's
   hidden desire or an enemy's track weakness).

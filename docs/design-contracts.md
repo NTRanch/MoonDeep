@@ -93,6 +93,23 @@ mapping. Artefact names (the ardor candidate rounds, the
 Slint prototype) and the `odile-first` clause slug are
 identifiers, not prose, and are not renamed.
 
+**Amendment 2026-11-27 00:48 PT — track rename: Service →
+Slave.** The Owner ruled the Service track renamed the
+**Slave** track, and reframed with the name: the track is a
+**consensual total power exchange** — an arrangement she
+enters by her own choice, on negotiated terms, and sustains
+by her continuing choice; the craving is for the arrangement
+itself. Governing text in this doc and in
+docs/design-conditioning-tracks.md now uses Slave
+throughout (§4.2 there; §15.2 and the §15.6 decision
+statements here). The mechanics the old name carried keep
+their names — she still takes service, the Yield stance
+stands, the Household and Perfect Service benefits stand:
+they are what she does inside the arrangement, not the
+arrangement's name. Quoted Owner words written before this
+amendment keep the old name — they are the record of what
+was said then; this block carries the mapping.
+
 ---
 
 ## 1. Purpose
@@ -414,13 +431,13 @@ weight, OW = obligation weight, RF = restriction factor.
 |---|---|---|---|---|---|---|
 | 1 | `untouched-vow` (Charter) | Solenne, at the church | INSTANT, on swearing | META (constitutional): suspends every self-play obligation in the ledger; locks self-play actions; partner/enemy conditioning feeds Temptation ×2 per the tracks doc | None; `constitutional`, `unrestrictable`; struck only by the break path | Unpriced (constitutional) |
 | 2 | `trance-tuition` (Battle) | World (enemy imprint, harvested in town) | BATTLE_EVENT victory-while-tranced | TRACK_GAIN: the imprinted track gains at enemy rate (10) | Option: which track, if two imprints are held; gate: an unharvested imprint exists | TW (battle context) × OW (track weight) |
-| 3 | `yield-covenant` (Battle) | Umbra | BATTLE_EVENT grapple-received | ABILITY: Yield empowered — yielded grapples convert damage to Lust + imprint gain at partner rate (7) instead of enemy rate | Gate: Service tier ≥2 (tracks doc §4.2) | TW × OW (ability grant) |
+| 3 | `yield-covenant` (Battle) | Umbra | BATTLE_EVENT grapple-received | ABILITY: Yield empowered — yielded grapples convert damage to Lust + imprint gain at partner rate (7) instead of enemy rate | Gate: Slave tier ≥2 (tracks doc §4.2) | TW × OW (ability grant) |
 | 4 | `steered-succumb` (Battle) | Umbra | WHILE succumb-band | DIALOGUE_ORDER (combat form): Umbra's action menu is offered inside the Succumb band | Gate: Depth ≥4 — one tier ahead of the tier-5 benefit (hypnosis doc §2); at Depth 5 the tier benefit subsumes this clause and it graduates | TW (standing, high — band entry is rare) × OW |
 | 5 | `odile-first` (Table) | Umbra | DIALOGUE_TAG conversation-start | DIALOGUE_ORDER: Umbra-first options surface first (tracks doc §4.3, as data) | Option: which track's option family leads; gate: dominant track tier ≥3 | TW (tag) × OW |
 | 6 | `the-name-she-answers-to` (Table) | World (a track operator) | DIALOGUE_TAG addressed-by-operator | SET_CONDUCT: an address-form duty in that operator's scenes | Option: the form of address, chosen at signing from the operator's closed list; gate: the partnership exists | TW × OW (conduct) |
 | 7 | `craving-confessed` (Table) | Solenne | STATE_RECEIVED craving-overdue (any track) | SET_CONDUCT: she raises the craving herself at the next partner conversation, unlocking that partner's service offers | Option: which track, when two are overdue | TW (state) × OW — low; she proposes her own relief |
 | 8 | `next-day-dressing` (Body) | Umbra or World | CALENDAR day-start | PRESENTATION: a queued presentation state lands at the day boundary via the queue machinery | Option: the presentation set, from the track's stage list; gate: track tier ≥ the stage's tier | TW (calendar) × OW (presentation) |
-| 9 | `posture-of-the-dominant-track` (Body) | Umbra | WHILE in-town | PRESENTATION: the dominant track's idle posture state while in town (e.g. the Service kneeling idle at deep tier, tracks doc §4.2); auto-reverts on leaving town | Gate: dominant track tier ≥3 | TW (standing) × OW |
+| 9 | `posture-of-the-dominant-track` (Body) | Umbra | WHILE in-town | PRESENTATION: the dominant track's idle posture state while in town (e.g. the Slave kneeling idle at deep tier, tracks doc §4.2); auto-reverts on leaving town | Gate: dominant track tier ≥3 | TW (standing) × OW |
 | 10 | `seventh-day-observance` (World) | World (church/shrine) | CALENDAR named weekday, in **restriction** position: signable only on that weekday | SET_CONDUCT: attend the shrine service that day; Depth sessions that day price at a discount | Demonstrates the restriction form | TW × OW × RF (0.5) |
 | 11 | `moonwell-tithe` (World) | World (the moonwell) | INSTANT, on signing at the site | RESOURCE: a gold tithe to the site; the next Depth session's cost is reduced | The consideration-of-last-resort form: goods settling what obligations cannot price | TW × OW (resource) |
 | 12 | `trigger-kept` (Depth) | Solenne | CONTRACT_EVENT a named Depth trigger is installed | META: the trigger is entered in the ledger as a kept secret — allies may spend it on a snap-out rescue (hypnosis doc §2); a quest leak event auto-drafts its pair clause for negotiation | Priced by the tier of the trigger it guards | TW (contract event) × OW (meta) |
@@ -846,9 +863,9 @@ defers the fixed track set to registry discipline at
 authoring time. The registry of record
 (design-conditioning-tracks.md §4, which this doc defers to
 throughout) fixes three paths: the **Dairy** track, the
-**Service** track, and the **Doll** track. Dairy is §14, the
+**Slave** track, and the **Doll** track. Dairy is §14, the
 worked exemplar, and is not repeated here. This section
-covers Service (§15.2) and Doll (§15.3). The tracks doc's
+covers Slave (§15.2) and Doll (§15.3). The tracks doc's
 shelf candidates (its §4.5 — Oral, Bondage, Exhibition,
 Feet) are not yet paths: each waits for its own per-heroine
 hidden-desire line, and §15.4 states what the pattern will
@@ -917,10 +934,16 @@ Two standing laws bind every path's dynamic:
   or the world follows the §12.4 split — it still fires,
   and feeds Temptation at the double rate.
 
-### 15.2 The Service track — service, and the waiting
+### 15.2 The Slave track — kept, and the waiting
 
-The Service track (tracks doc §4.2): the craving to be
-overpowered that matures into the craving to be kept. Its
+The Slave track (tracks doc §4.2): the craving to be
+overpowered that matures into the craving to be kept — a
+consensual total power exchange, and the consent is framing
+law, not implication: the arrangement is chosen by her,
+negotiated, and hers, sustained by her continuing choice;
+what she craves is the arrangement itself. (Renamed from
+the Service track, 2026-11-27 00:48 PT; the tracks doc's
+§4.2 carries the rename note.) Its
 arena is the Table and the town — shifts, service,
 negotiation — because the craving's object is an
 order-giver in a household, and households are not
@@ -963,7 +986,7 @@ fixation lives where the path lives.
   service and ends the state. An order out of sequence
   does not advance her and does not punish. There is no
   ordering her *out* of it — a command to stop is not in
-  the sequence, because the craving is for the service
+  the sequence, because the craving is for the arrangement
   itself, and the state ends, as every fixation ends, by
   the act completing.
 
@@ -1068,10 +1091,10 @@ same registry discipline as §4 — not invented here:
 - ~~Whether a path's fixation can fire in a secondary
   arena, and at what pressure premium. (Doll's two forms
   are ruled above as one state in two arenas; whether
-  Service's waiting can ever take a battle turn is open,
+  Slave's waiting can ever take a battle turn is open,
   and defaults to no.)~~ **RESOLVED 2026-11-26 22:40–22:41 PT
   — fixation fires only in its path's own arena (Decision
-  14), and the Service battle exception is denied
+  14), and the Slave battle exception is denied
   (Decision 17); see §15.6. Doll's two forms stand as one
   state in the two arenas §15.3 rules native to that
   track.**
@@ -1111,7 +1134,7 @@ decide is numeric tuning only, listed at the end.
   is a body state and exists everywhere she goes, decaying
   at rest (§14.6). A forced state fires **only in its
   path's own arena** — battle for Dairy and Doll, the
-  table for Service (Doll's table form in §15.3 is that
+  table for Slave (Doll's table form in §15.3 is that
   track's second native arena, not an exception). At cap
   outside the arena she is visibly **distracted** — the
   telegraph carried in portrait and dialogue — and the
@@ -1133,9 +1156,9 @@ decide is numeric tuning only, listed at the end.
   every other track's pressure **gain** rises. One body,
   read legibly: each number still moves for a reason the
   player can name.
-- **Decision 17 — the Service battle exception is denied
+- **Decision 17 — the Slave battle exception is denied
   (22:41 PT).** The waiting fires only at the table; it
-  never takes a battle turn. Battle can still load Service
+  never takes a battle turn. Battle can still load Slave
   pressure — enemy pressure under §12.4, and the gain
   cross-talk of Decision 16 while another fixation runs —
   even to cap; the fixation then fires on her return to

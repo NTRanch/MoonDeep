@@ -437,3 +437,16 @@
   APK +12.3% (52,511,283 B vs 46,772,787 B at 1.14.1),
   from skia-safe 0.89 → 0.157. §5.1's conditional wording
   is struck in place; A1's brief takes pin 1.19.1.
+- TRACK RENAME — SERVICE → SLAVE (2026-11-27 00:48 PT):
+  Owner ruling — the Service track is renamed the **Slave**
+  track and reframed as what it always matured into: a
+  **consensual total power exchange**, chosen by her,
+  negotiated, and sustained by her continuing choice; the
+  craving is for the arrangement itself. Governing text in
+  docs/design-conditioning-tracks.md (§4.2) and
+  docs/design-contracts.md (§15.2, the §15.6 decision
+  statements, the §9 gates) now uses the new name; the
+  rename amendment at the head of design-contracts.md
+  carries the mapping. Mechanics keep their names (take
+  service, the Yield stance, Household / Perfect Service).
+  Quoted Owner words keep the old name.
