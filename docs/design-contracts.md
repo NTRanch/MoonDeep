@@ -1,0 +1,422 @@
+# Contracts — the Odette/Odile Mediation Ledger
+
+**Status:** Design addition commissioned by the Owner, 2026-11-26:
+contracts are adopted as MoonDeep's corruption mechanic, driving the
+interaction between the cursed inner identity (Odile) and the "pure"
+outer identity (Odette). Extends docs/design-hypnosis.md (Depth) and
+docs/design-conditioning-tracks.md (tracks, craving, the Untouched
+Path) without contradicting either; where this doc and an earlier doc
+could be read two ways, the earlier doc's numbers stand and this doc's
+*form* governs.
+
+**Provenance and the Tier A line.** The clause *grammar shape* is
+adapted from the studio's census of a reference contract system
+(~/workspace/liora-clause-census-20261126/CLAUSE-GRAMMAR.md and
+ADAPTATION-MAP.md, hatch-side study records): a closed registry of
+trigger classes, a closed registry of obligation classes, a positional
+§ citation computed from the live ledger, a value-priced negotiation
+loop, an append-only capped ledger log, merge/subsumption on signing,
+standing (WHILE) clauses, and strike/renegotiate meta-clauses. Shape
+only: **no text, vocabulary, names, values, or assets transfer.** Every
+clause in §9 is estate-original, and the registries in §3–§4 are
+authored for MoonDeep's systems, not copied from the reference's.
+
+**The framing inversion (binding).** The reference's geometry — an
+antagonist holding clauses over a resisting heroine, value as the price
+of her dignity, an erosion arc — is **not** adopted. Per the studio's
+narrative rule (design-conditioning-tracks.md, head) and the D-1180
+inversion recorded in the adaptation map: desire is the progression
+engine; conditioning surfaces a desire she already has or dissolves the
+block keeping her from it; there is no breaking arc. MoonDeep keeps the
+ledger mechanics and drops the holder/resister geometry. Clauses accrue
+because she — one of her — wants more. Renegotiation is outgrowing.
+Removal is graduation, not escape.
+
+---
+
+## 1. Purpose
+
+MoonDeep already has two selves and three campaign clocks (Lust, Depth,
+Conditioning) plus craving and Temptation. What it does not yet have is
+a *record* of the negotiation between the selves: Depth says how deep
+she has gone, tracks say what she has become, but nothing itemizes the
+**terms** — who may do what, under which conditions, agreed when, at
+what price. Contracts are that record, and the game's corruption
+readout:
+
+- Corruption is a **ledger, never a scalar meter.** The player reads
+  who she is becoming as itemized clauses with § citations, each one
+  signed knowingly, each one inspectable, strikable, and priced. There
+  is no corruption number anywhere in the game, and no system may
+  derive one for display.
+- The ledger is the **mediation layer between Odette and Odile.** A
+  clause is a term the two selves (or the world, through them) have
+  agreed: what Odile may initiate, what Odette has promised, what the
+  world may ask of either. Odile's share of agency is not a stat — it
+  is *which clauses are live* (§5).
+- Signing is always **Odette's act** (the player confirms), even when
+  Odile proposes, initiates under her Depth-tier rights, or drafts.
+  Agency is negotiated, never silently taken — the hypnosis design's
+  founding sentence, given a data structure.
+
+In player terms: she is not *corrupted by* the contract. She is
+*becoming legible to herself through* it, one signed term at a time.
+
+## 2. Pillar alignment
+
+The pillars below are the ones the design of record already runs on;
+each is cited to its source doc, and this system is checked against
+them.
+
+| # | Pillar | Source | How contracts serve it | What would break it |
+|---|---|---|---|---|
+| P1 | Agency is negotiated, never silently taken | design-hypnosis.md §2 (Odile accrues; veto fork 3) | Every clause is proposed in the open, signed by Odette's confirmation, vetoable where Odile initiates; the ledger log is the audit trail | Any clause that signs itself, fires without a logged entry, or hides its trigger from the player |
+| P2 | Desire is the engine; conditioning surfaces a hidden desire or dissolves a block — never installs a foreign one | design-conditioning-tracks.md, studio narrative rule (head); D-1180 | Clauses are proposed by Odile (her wanting), by Odette (her choosing), or by the world through her existing tracks and imprints; every track clause names the track whose hidden-desire line it serves | A clause whose obligation belongs to no track, Depth bargain, or vow the design already names |
+| P3 | The bargain is legible: costs stated before the act, priced in the open | design-hypnosis.md §2 (induction points); §5 endings "priced in the open" | Value, trigger, and obligation are shown in full before signing; § citations make every live term citable in dialogue, battle logs, and the wheel | A hidden cost, a post-signing term change, or a § citation that does not resolve to the displayed clause |
+| P4 | Failure is content, never a game over | design-conditioning-tracks.md §5 (the morning after); design-hypnosis.md §2 (endings as structure) | A fizzled clause, a struck clause, a broken vow all land as ledger events with continuations, never as dead ends | Any contract state from which the campaign cannot proceed |
+| P5 | Determinism: same seed + same inputs = same campaign | roadmap.md §1.1 core laws | Clause evaluation happens at defined tick points over the run's seeded stream; the ledger is part of the save and replays exactly | Wall-clock timing, unlogged randomness, or shell-side clause state |
+
+## 3. Behavior — the clause record and the § citation
+
+A clause is a record in a **frozen, hashed clause-set file**, compiled
+to runtime entries by the `contracts` module (§7). The record shape:
+
+```
+{ id            stable slug, estate-original (e.g. "odile-first")
+  chapter       one of the fixed chapters below
+  proposer      Odile | Odette | World
+  subject       Odette (v1; party subjects are Open Decision 2)
+  trigger       one trigger-class instance (§4) + parameters
+  restriction?  at most one restriction (§4)
+  obligation    one obligation-class instance (§4.2) + parameters
+  options?      closed list, chosen at signing (e.g. a form of address)
+  gates?        min Depth tier / min track tier / required state
+  flags?        intro | constitutional | unrestrictable }
+```
+
+**Chapters and § numbering.** Clauses are grouped by chapter in the
+fixed order **[Charter, Battle, Table, Body, World, Depth]**, and a
+clause's citation is `§<chapter index + 1>.<index within chapter + 1>`,
+computed from the **live ledger at display time** — the grammar's
+positional scheme. Signing or striking a clause renumbers everything
+after it in its chapter; the § number cites a position in the current
+contract, never an identity. Identity is the stable slug, which is what
+the ledger log (§6) records. Two hardening rules the reference lacked,
+adopted deliberately: every chapter in the order table exists in the
+registry by construction (the clause-set compiler rejects a set whose
+chapters are not all present in the table — no §0 chapter is possible),
+and citations are recomputed at every render, never stored.
+
+Rendering, in the world's voice (estate text, authored per clause in
+the clause set): `§<n> — When <trigger>, she shall: <obligation>`,
+with INSTANT clauses rendering as a bare standing term with no When
+line, and WHILE clauses rendering as `§<n> — While <condition>: …`.
+
+## 4. Behavior — the closed registries
+
+Both registries are **closed**: a clause the registries cannot express
+is not added ad hoc. Extending a registry is a design act recorded in
+.ai/memory/decisions.md, with the new class's value weights (§5) stated
+in the same act. There is **no open script class** — the reference
+grammar has one and the adaptation map names it as precisely what must
+not be imported; estate clause registries stay enumerable and
+auditable.
+
+### 4.1 Trigger classes
+
+| Class | Fires when | Value weight source |
+|---|---|---|
+| INSTANT | On signing; no condition | Parameter weight |
+| DIALOGUE_TAG | A named tag from the closed dialogue/event tag set fires (conversation-start, addressed-by-operator, ask-contract, …). Tags are data; the compiler rejects tags outside the set | Tag table weight; count-threshold tags use the EQ-then-LEQ comparator shape from the grammar |
+| BATTLE_EVENT | A named battle context: victory-while-tranced, defeat, grapple-received, turn-threshold reached, succumb-band-entered | Context table weight |
+| STATE_RECEIVED | The subject gains a named state (Tranced, Afterglow, craving-overdue, an imprint variant) | State weight × subject factor |
+| SESSION_EVENT | A session beat: session-start, interval-close, session-close at an induction site or in subspace | Beat weight |
+| CALENDAR | A day-clock event: day-start, rest, a named weekday | Event weight |
+| WHILE | A standing condition holds; toggles the clause's `active` state rather than firing once | Standing weight; the clause applies/reverts with the condition |
+| CONTRACT_EVENT | A ledger event: a clause signed/struck/fired, a Depth trigger installed or leaked | Event weight |
+
+**Restriction form.** CALENDAR in restriction position (a named
+weekday) is the one restriction class: the clause may only be
+*proposed or signed* on that weekday, and each restriction multiplies
+the clause's value by 0.5 (the grammar's restriction arithmetic, kept).
+
+### 4.2 Obligation classes
+
+| Class | The bound party shall | Notes |
+|---|---|---|
+| SET_CONDUCT | Carry a standing behavior duty (a flag with display text: an address form, an observance, a kept secret) | The behavior-rewriting class; duties are legible in dialogue and town presentation |
+| TRACK_GAIN | A named conditioning track gains points at a named rate class (self 4 / partner 7 / enemy 10 per interval, design-conditioning-tracks.md §2) | The only class that writes conditioning directly; the track's hidden-desire line is the clause's P2 warrant |
+| PRESENTATION | A presentation state changes through the queue machinery (§7): current / next / queued / enforcement-day | Appearance changes land on day boundaries, never mid-scene flips; states come from the track stage lists (≤3 stages per track, §3 of the tracks doc) |
+| DIALOGUE_ORDER | Dialogue option ordering / voice-share changes (Odile-first surfacing, option families leading) | The data form of the tracks doc §4.3 reordering: core decides the order, shells render it |
+| ABILITY | A combat verb or skill right is granted, denied, or modified (Yield empowered, a stance variant, a menu offered) | Denial-form obligations price at 0.4× the corresponding grant (the grammar's prohibition asymmetry, kept as shape) |
+| RESOURCE | Gold, items, or favors transfer between named parties | The **only** class that touches gold; also the negotiation top-up form (§5) |
+| META | Another clause is struck, suspended, or drafted | The renegotiation class; the vow (§6) is a constitutional META clause |
+
+## 5. Behavior — proposers, negotiation, and value
+
+**Proposers.** Every clause names its proposer:
+
+- **Odile** proposes from wanting: her pool grows with Depth tiers and
+  track tiers (her proposals are gated by the tiers that give her the
+  standing to ask). At Depth 4–5 she may also *initiate* a signing
+  moment — presented honestly as Odile's initiative, vetoable by the
+  player at a Lust cost (design-hypnosis.md fork 3, resolved there;
+  contracts inherit it unchanged).
+- **Odette** proposes from choosing: vow-adjacent clauses, confessions,
+  kept secrets — the clauses where the outer self uses the ledger as an
+  instrument of her own discipline.
+- **The World** proposes through its surfaces: shrines and the moonwell
+  (site clauses), NPC operators (the mesmerist, the Dairykeeper, the
+  householder, the courtesan-trainer — the tracks doc's partner
+  surfaces), and **enemies via imprint**: an imprint harvested in town
+  (design-hypnosis.md §2) can arrive carrying a clause offer. World
+  clauses are *offers*, never auto-signed; an imprint's clause is
+  tuition she may refuse, at the price of refusing the discount that
+  came with it.
+
+**Value.** A clause's value is computed, never authored:
+
+```
+value = triggerWeight × Π restrictionFactors × Σ obligationWeights
+        (restrictionFactor = 0.5 each; denial-form ABILITY = 0.4× grant)
+```
+
+Value is **not gold and not a dignity price.** It is the weight of the
+term in the negotiation economy, priced against a **Desire/Resolve
+envelope**: each negotiation scene carries an envelope (set by the
+calling event, in tuning) denominated in Desire — the currency she
+earns by wanting honestly (sessions, craving satisfaction, Depth
+milestones) — or, while the vow holds, in Resolve (the tracks doc §5
+stacks). A proposal inside the envelope signs at face. A proposal above
+the envelope can still be signed if Odette pays the difference in
+Desire/Resolve — wanting more than the moment affords is allowed; it is
+simply *paid for in the open* (P3).
+
+**Counter-proposals.** On any proposal, the other side answers with up
+to **3 counter-proposals** drawn from its pool, filtered (not already
+live, gates met, restriction satisfied today) and required to land in a
+value window anchored at the proposal's value × a context factor. The
+window is **asymmetric** (the grammar's shape): a counter must be worth
+at least as much *to the receiver* as what it replaces. If fewer than 3
+counters qualify, the shortfall is topped up from the **reserve form**:
+RESOURCE clauses (gold, goods, favors) settle what obligations cannot
+price — consideration of last resort, exactly as the grammar's backup
+pool functions, reframed: the world pays goods when it cannot pay
+terms.
+
+**Striking and renegotiation (outgrowing).** Striking a clause costs
+**2× its current value** in Desire/Resolve (the grammar's removal
+asymmetry, reframed by the inversion: shedding a term costs more than
+acquiring it because the ledger is appetite, not damage). A struck
+clause is not deleted: the ledger log records it as *graduated*, and a
+META clause may draft its successor in the same negotiation. A clause
+that is **subsumed** by a newly signed clause (the new clause's trigger
+and obligation strictly cover it) graduates automatically at no cost —
+she did not shed it; she outgrew it into the larger term.
+
+## 6. Behavior — enforcement, the ledger log, and the vow
+
+**Enforcement.** Clause evaluation is centralized in the `contracts`
+module and runs at the core's defined tick points (roadmap §1.1
+determinism law). Battle, dialogue, calendar, and session systems build
+a *context* of the trigger instances that just fired; a clause fires
+iff one of its trigger instances is in the context **and** every gate
+and condition passes. Candidates are pre-indexed by trigger class.
+Ordering and conflict rules:
+
+- Triggered clauses execute **most-conditions-first** (gates +
+  restriction count as conditions for ordering).
+- If two triggered clauses carry conflicting obligations (two
+  PRESENTATION changes to the same slot), the later clause's
+  conflicting obligation is skipped and the skip is logged.
+- An obligation that cannot execute (a RESOURCE transfer without the
+  goods, an ABILITY denial against an absent target) **fizzles**: it
+  logs a typed ledger entry with its reason and does not void its
+  siblings. This is a deliberate deviation from the reference's
+  whole-batch abort: the roadmap's core law is *typed refusals, never
+  silent no-ops*, and a silently voided batch would be a campaign-scale
+  no-op (P4, P5).
+- WHILE clauses are stateful: the checker toggles `active`, applying
+  the obligation as the condition rises and reverting it as the
+  condition lapses. Striking an active WHILE clause runs its revert
+  first, then the strike.
+- On signing, a clause **merges** into a live clause with equal
+  (subject, trigger) — options union, one entry — and **subsumes** any
+  live clause it strictly covers (§5). The clause-set compiler proves
+  the subsumption relation acyclic before a set can ship.
+
+**The ledger log.** Every sign / fire / fizzle / skip / strike /
+graduate / suspend / revive appends an entry (action, clause snapshot
+by stable slug, day) to an append-only log capped at the **last 100
+entries** (the grammar's cap, kept). The log is part of the save file;
+clauses re-instantiate from the frozen clause set on load. The contract
+is inspectable in-game at any time (the ledger screen, Doc 3) under
+current § numbers.
+
+**The Untouched Path is a constitutional clause.** Swearing the vow
+(design-conditioning-tracks.md §5, unchanged arithmetic) records the
+vow itself as a Charter-chapter META clause flagged `constitutional`:
+unpriced, unrestrictable, and outside the negotiation economy. While
+it holds:
+
+- Every live clause whose obligation requires **self-play** is
+  *suspended* — logged, inert, not struck — and self-play proposals
+  cannot be signed. Partner- and enemy-sourced clauses remain signable
+  and feed Temptation at the tracks doc's double rate, as already
+  ruled there.
+- If the vow breaks (the next-rest Resolve check, §5 of the tracks
+  doc), the break is a ledger event: suspended clauses revive, and the
+  morning-after state (Temptation 40, Resolve empty, dominant-craving
+  track +1 tier at enemy-imprint rate) is entered as Odile's break
+  clause, signed by the break itself — the one clause in the game
+  Odette does not sign, and the ledger says so.
+
+**Consent architecture is outside the ledger.** The player's ability
+to decline any proposal, veto Odile's initiation, end any session, and
+(the ache precedent, per the adaptation map) stop — is never a clause,
+never priced, never gated by value, and never negotiable. Estate safety
+law outranks the grammar.
+
+## 7. Interactions
+
+| System | Direction | Shared data and owner |
+|---|---|---|
+| `depth` | Both | Depth tiers gate proposer pools and Odile's initiation rights (existing rules); a tier's named trigger can be *bound* to a clause via CONTRACT_EVENT (the tracks doc §4.4 bound triggers become clause triggers); Depth-session discounts can be clause obligations (RESOURCE/META). Owner: `depth` owns tiers and triggers; `contracts` owns their ledger representation |
+| `conditioning` / `tracks` | contracts → tracks | TRACK_GAIN is the only clause write into conditioning; rate classes are the tracks doc's numbers (4/7/10), multiplied by subspace ×1.5 and Depth ×(1 + 0.25 × tier) in the tracks doc's documented order — `contracts` never re-implements the multipliers |
+| `craving` | Both | Craving-overdue is a STATE_RECEIVED trigger; satisfying a craving through a clause-negotiated service resets the period exactly as a session does (tracks doc §3) |
+| `battle` | Both | Battle contexts fire clauses; clause-sourced entries join the disobedience table alongside craving-sourced ones and are cited by § in the battle log; ABILITY obligations modify verbs the battle module owns — `battle` validates, `contracts` proposes |
+| `economy` | contracts → economy | RESOURCE obligations are the only contract write into gold/items; church/fountain pricing is untouched; striking and signing never cost gold |
+| `vow` | vow → contracts | The vow is recorded as a constitutional clause (§6); `vow` owns Temptation/Resolve arithmetic; `contracts` owns suspension/revival bookkeeping |
+| `session` | Both | SESSION_EVENT triggers fire at session beats; sessions are where Odile-proposed clauses are most often tabled (negotiation scenes hang off session-close) |
+| Dialogue (core data) | contracts → dialogue | DIALOGUE_ORDER obligations are the data the dialogue ordering rule consumes; the ordering decision stays in core (roadmap §1.2), shells render the order they are given |
+| Presentation / art | contracts → shell | PRESENTATION obligations drive the shell's costume/posture/expression states through the queue machinery; the art bible (docs/art-bible-hoteltales-grammar.md) owns what those states look like |
+| Audio (torori contracts) | contracts → shell | Signing, firing, and the vow's break have signature cues consumed through the torori reaction contracts; the identical-sample rule for trigger snaps (design-hypnosis.md §2) is unchanged |
+| `world` / endings | contracts → world | Ending evaluation reads the ledger as evidence (which terms she graduated, which she still carries) but no ending is gated on a clause *count* — that would be a scalar meter wearing a ledger's clothes (P1, §1) |
+
+**Core module.** `contracts` joins the roadmap §1.1 module table
+(alphabetically, after `conditioning`, before `craving`). It owns:
+the clause-set compiler, the registries, the checker, the negotiation
+search, value computation, and the ledger log. Its data form is the
+D-1397 pattern (adaptation map §4): frozen hashed clause-set files —
+registry ids, parameters, estate display text, gates, provenance —
+compiled deterministically to runtime entries; content is never
+authored directly in runtime state.
+
+## 8. Tuning
+
+All values are first-pass tuning constants in the core `tuning` module,
+stated so they can be argued with concretely. Weights marked † are the
+grammar's shape carried over as a starting point, not a sourced number.
+
+| Knob | Starting value | Source / note |
+|---|---|---|
+| Trigger weights (per class instance) | Tag/context tables, 1–30 range | Grammar's table range as shape † |
+| Obligation weights (per class instance) | Class tables, 1–30 range | Grammar's table range as shape † |
+| Restriction factor | ×0.5 each | Grammar † |
+| Denial-form ABILITY factor | ×0.4 of grant | Grammar † |
+| Strike cost | 2× current value | Grammar's removal asymmetry †, reframed §5 |
+| Counter-proposals per negotiation | ≤3 | Grammar † |
+| Counter window anchor | proposal value × context factor (factor set by calling event) | Grammar † |
+| Ledger log cap | last 100 entries | Grammar † |
+| Negotiation envelope | per-scene, set by calling event in tuning | Estate |
+| Desire earning | sessions / craving satisfaction / Depth milestones — rates in tuning | Estate; see Open Decision 1 |
+| Presentation queue | current / next / queued / enforcement-day | Grammar's costume machinery, translated |
+
+## 9. The starter clause registry (estate-original)
+
+Twelve clauses proving the frame across all six chapters and all three
+proposers. Mechanics only — display text is authored in the clause set
+at content time, not in this doc. Value inputs abbreviate: TW = trigger
+weight, OW = obligation weight, RF = restriction factor.
+
+| # | id (chapter) | Proposer | Trigger | Obligation | Options / gates | Value inputs |
+|---|---|---|---|---|---|---|
+| 1 | `untouched-vow` (Charter) | Odette, at the church | INSTANT, on swearing | META (constitutional): suspends every self-play obligation in the ledger; locks self-play actions; partner/enemy conditioning feeds Temptation ×2 per the tracks doc | None; `constitutional`, `unrestrictable`; struck only by the break path | Unpriced (constitutional) |
+| 2 | `trance-tuition` (Battle) | World (enemy imprint, harvested in town) | BATTLE_EVENT victory-while-tranced | TRACK_GAIN: the imprinted track gains at enemy rate (10) | Option: which track, if two imprints are held; gate: an unharvested imprint exists | TW (battle context) × OW (track weight) |
+| 3 | `yield-covenant` (Battle) | Odile | BATTLE_EVENT grapple-received | ABILITY: Yield empowered — yielded grapples convert damage to Lust + imprint gain at partner rate (7) instead of enemy rate | Gate: Service tier ≥2 (tracks doc §4.2) | TW × OW (ability grant) |
+| 4 | `steered-succumb` (Battle) | Odile | WHILE succumb-band | DIALOGUE_ORDER (combat form): Odile's action menu is offered inside the Succumb band | Gate: Depth ≥4 — one tier ahead of the tier-5 benefit (hypnosis doc §2); at Depth 5 the tier benefit subsumes this clause and it graduates | TW (standing, high — band entry is rare) × OW |
+| 5 | `odile-first` (Table) | Odile | DIALOGUE_TAG conversation-start | DIALOGUE_ORDER: Odile-first options surface first (tracks doc §4.3, as data) | Option: which track's option family leads; gate: dominant track tier ≥3 | TW (tag) × OW |
+| 6 | `the-name-she-answers-to` (Table) | World (a track operator) | DIALOGUE_TAG addressed-by-operator | SET_CONDUCT: an address-form duty in that operator's scenes | Option: the form of address, chosen at signing from the operator's closed list; gate: the partnership exists | TW × OW (conduct) |
+| 7 | `craving-confessed` (Table) | Odette | STATE_RECEIVED craving-overdue (any track) | SET_CONDUCT: she raises the craving herself at the next partner conversation, unlocking that partner's service offers | Option: which track, when two are overdue | TW (state) × OW — low; she proposes her own relief |
+| 8 | `next-day-dressing` (Body) | Odile or World | CALENDAR day-start | PRESENTATION: a queued presentation state lands at the day boundary via the queue machinery | Option: the presentation set, from the track's stage list; gate: track tier ≥ the stage's tier | TW (calendar) × OW (presentation) |
+| 9 | `posture-of-the-dominant-track` (Body) | Odile | WHILE in-town | PRESENTATION: the dominant track's idle posture state while in town (e.g. the Service kneeling idle at deep tier, tracks doc §4.2); auto-reverts on leaving town | Gate: dominant track tier ≥3 | TW (standing) × OW |
+| 10 | `seventh-day-observance` (World) | World (church/shrine) | CALENDAR named weekday, in **restriction** position: signable only on that weekday | SET_CONDUCT: attend the shrine service that day; Depth sessions that day price at a discount | Demonstrates the restriction form | TW × OW × RF (0.5) |
+| 11 | `moonwell-tithe` (World) | World (the moonwell) | INSTANT, on signing at the site | RESOURCE: a gold tithe to the site; the next Depth session's cost is reduced | The consideration-of-last-resort form: goods settling what obligations cannot price | TW × OW (resource) |
+| 12 | `trigger-kept` (Depth) | Odette | CONTRACT_EVENT a named Depth trigger is installed | META: the trigger is entered in the ledger as a kept secret — allies may spend it on a snap-out rescue (hypnosis doc §2); a quest leak event auto-drafts its pair clause for negotiation | Priced by the tier of the trigger it guards | TW (contract event) × OW (meta) |
+
+## 10. Edge and failure behavior
+
+- **Conflicting PRESENTATION obligations in one context:** the later
+  clause's conflicting obligation is skipped and logged (§6); the
+  player can always find the skip, with its reason, in the ledger.
+- **A WHILE clause whose condition can never lapse** (e.g. bound to a
+  permanent state): legal, but the clause-set compiler flags it at
+  authoring time; a standing clause that can never revert must be a
+  deliberate authoring act, never an accident.
+- **A clause referencing a cleansed trigger variant:** cleansing (the
+  tracks doc's church service) rewrites the imprint's trigger variant;
+  clauses bound to the variant are suspended (not struck) until
+  re-bound or graduated at the next negotiation — never silently
+  deleted (P1).
+- **Save/load mid-negotiation:** negotiations are not saveable states;
+  a save taken in a negotiation scene restores to the scene's entry
+  with the ledger as it stood before the scene (the ledger is the only
+  contract state in the save).
+- **Swearing the vow with self-play clauses live:** suspension
+  semantics (§6) — nothing is struck, everything is logged, and
+  revival on a break is exact.
+- **Odile initiates while the vow holds:** she may still initiate
+  *permitted* proposals (nothing self-play); the veto cost and
+  Temptation feed follow the tracks doc's arithmetic unchanged.
+- **Subsumption cycles:** impossible by construction — the compiler
+  proves the subsumption relation acyclic and rejects the set
+  otherwise (typed refusal at build time, never a runtime surprise).
+- **A proposal with no qualifying counters and no RESOURCE top-up
+  available:** the negotiation ends with the proposal still open —
+  an open proposal is a state the campaign carries, not an error (P4).
+
+## 11. Acceptance evidence
+
+What a finished `contracts` story shows, headless, in core tests:
+
+- § citations recompute positionally after sign / strike / graduate,
+  across all six chapters, with no §0 chapter constructible.
+- Merge (equal subject+trigger) and subsumption (strict cover,
+  graduation logged, no strike charged) cases pass; the compiler
+  rejects a cyclic subsumption set, an unknown trigger/obligation
+  class, a chapter missing from the order table, and an option outside
+  an obligation's closed list — each with a typed error naming the
+  clause id.
+- Value formula cases: restriction discount (×0.5), denial-form
+  ABILITY (×0.4), strike at 2×; negotiation window asymmetry and the
+  ≤3 counter cap; RESOURCE top-up when the obligation pool runs dry.
+- Vow lifecycle: suspension on swearing, revival and the break clause
+  on the next-rest Resolve failure, exact Temptation/Resolve figures
+  matching the tracks doc §5 arithmetic.
+- WHILE apply/revert, including strike-while-active running the revert
+  first; fizzle logging with typed reasons; ledger cap at 100 with
+  stable slugs preserved.
+- Twin-run determinism: a scripted campaign segment dense with clause
+  events produces byte-identical event logs from seed (roadmap §1.1).
+
+## 12. Open decisions
+
+1. **Desire: stored currency or derived readout?** The envelope needs
+   a spendable quantity. Recommendation: *stored* — earned in
+   sessions, craving satisfaction, and Depth milestones; spent on
+   above-envelope signings and strikes; shown on the Body & Tracks
+   wheel beside Resolve. A derived readout cannot be *spent*, and
+   spending is the mechanic. Decider: Owner.
+2. **Party scope.** v1 clauses bind Odette only (mirrors roadmap Fork
+   C and tracks doc fork 3). Party members get clauses only when each
+   has her per-heroine hidden-desire line, per the studio rule.
+   Decider: Owner, before the S6-equivalent brief.
+3. **Imprint clause timing.** Recommendation: offered at the town
+   *harvest* moment (the hypnosis doc's flow), not at fight end — a
+   fight's aftermath is not a negotiation table. Decider: Owner.
+4. **Clause-sourced disobedience under the vow.** Recommendation:
+   self-sourced entries suspend with all self-play; enemy/world-sourced
+   entries still fire and feed Temptation double. Decider: Owner.
+5. **Chapter set and order.** Charter / Battle / Table / Body / World /
+   Depth as proposed in §3; every § citation in every UI uses this
+   order. Decider: Owner (cheap now, expensive after content ships).

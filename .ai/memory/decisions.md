@@ -40,3 +40,35 @@
   identical sample every time.
 - ATTRIBUTION: public artifacts carry studio attribution only
   (Nice Thoughts Ranch).
+- SLINT ANDROID SHELL (2026-11-26): Owner direction —
+  MoonDeep is also an Android game, built with Slint. A new
+  `moondeep-slint` shell renders `moondeep-core` state,
+  Android-first, with desktop as the dev surface;
+  interactive animation (layered sprites, touch-reactive
+  beats, a state-driven scene grade) is part of the
+  commission. The Bevy shell is preserved as the desktop
+  face; the core is unchanged and remains authoritative —
+  the shell never decides an outcome. Design:
+  docs/slint-android-architecture.md.
+- CONTRACTS (2026-11-26): Owner direction — contracts are
+  adopted as the corruption mechanic: a clause ledger that
+  mediates Odette and Odile. Corruption is expressed as the
+  ledger — itemized clauses under positional § citations —
+  never as a scalar meter. The grammar shape is adapted
+  from the studio's clause census under Tier A (shape only;
+  all clause content estate-original), framed by the D-1180
+  inversion: clauses accrue because she wants more,
+  renegotiation is outgrowing, and consent architecture is
+  never priced and never a clause. Design:
+  docs/design-contracts.md.
+- ART DIRECTION (2026-11-26): Owner direction — the whole
+  game's art style is reverse-engineered at the grammar
+  level from Hotel Tales (TopHouse): painterly airbrushed
+  anime, ornate costume detail, depth-of-field VN framing,
+  a warm base palette with teal-cyan glow, a dollhouse
+  location view, two dialogue registers, animated scenes
+  as the norm. Grammar only — no character, composition,
+  costume, or text transfers. In MoonDeep the palette
+  splits into the duality registers: Odette warm / cream /
+  gold, Odile black / teal-glow. Bible:
+  docs/art-bible-hoteltales-grammar.md.
