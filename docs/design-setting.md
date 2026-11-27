@@ -375,6 +375,25 @@ unknowing, is what so often delivers the witnesses. The
 order cannot ward it, detect it, or name it. It can
 only do what it has always done: keep the book.
 
+**The call, as the valley cannot hear it
+(cross-reference, 2026-11-27 04:15 PT).** One refinement
+the mechanics docs now carry (design-party.md §10.1):
+the draw was not only a pull but a *call* — Umbra
+called out, and the women who shared Solenne's kinks
+came without ever knowing they had been summoned, each
+believing, truly on the surface, that she had chosen.
+In-world nothing above changes: the order has no more
+a name for a summons it cannot hear than for a pull it
+cannot see, and the chronicle's divided sisters gather
+their households exactly as recorded above. But the
+fiction's truth is sharper than the valley's account
+of it — the witnesses the draw delivers were not found.
+They were *called*, by the voice the moonwell let
+speak, in the one register only the tuned can hear as
+anything but their own inclination. The valley keeps
+the book. It does not know the book's guest list was
+written by the girl the book is about.
+
 ## 7. The surrounding society — how the valley sees the order
 
 The town's view of the Vigil is affectionate, commercial, and

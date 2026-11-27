@@ -2083,6 +2083,49 @@ track patterns, unchanged). The party-side ending-depth
 question (design-party.md §4) remains open; this ruling
 does not decide it.
 
+**Amendment note 2026-11-27 04:15 PT (Owner ruling;
+cross-reference only — this section's text is not
+amended).** The Owner's refinement of this date names
+how the draw worked: **Umbra called out to them**
+(design-party.md §10.1). Each member was drawn to join
+Solenne without conscious realization, experiencing her
+coming as her own choice; the roster assembled because
+Umbra summoned kink-sharers before the game opens.
+Recorded here because it is §16's precondition: the
+conditioning this section governs works women she
+herself gathered — §16.3's staging and §16.5's standing
+operate on a roster the call assembled, and starvation
+(§16.2) remains the door exactly as ruled; the call
+explains why these women were within reach of the door,
+and changes nothing about the door. The consent law
+above is leaned on again and stands: the call reached
+only women whose desire already matched Solenne's own
+wanting — she could call them because they hum her
+note — and it selected and gathered; it installed
+nothing, authored nothing. The ruling also adds the
+**revelation** (design-party.md §10.2): Umbra tells
+each member she was called, and the realization —
+arousing, not freeing — accelerates her reason erosion
+(design-party.md §9.2, §10.2). Recorded here for the
+same reason the draw was: the revelation changes
+nothing in this section. A member's realization of the
+pull is not agreement and manufactures none; her no
+still closes her route unpriced, against the revelation
+exactly as against conditioning and the call; and the
+revelation writes no marks — marks write only for what
+Solenne did, as this section already rules. Finally,
+the ruling names the party-side telos **carnal
+communion** (design-party.md §10.3): the member takes
+charge of Solenne and pleasures her, cultivating
+Solenne's progression along their shared path.
+Partnering's hard rules recorded at the 04:07 note
+above are untouched — communion formalized is still
+never required, and its first instance is still never
+gated. The party-side ending-depth question
+(design-party.md §4) remains open; this ruling does
+not decide it. §15.9 is not touched by this ruling:
+Solenne's erosion is a different subject.
+
 ### 16.8 Open tuning — undecided, labelled as such
 
 Its design-shape questions were resolved by Decisions 19
