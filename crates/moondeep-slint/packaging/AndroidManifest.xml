@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MoonDeep — hand-written manifest, no Gradle.
+     Adapted from Torogao Mobile's proven manifest. The activity is
+     the platform NativeActivity; it loads libmoondeep_slint.so and
+     calls android_main. The package carries no dex (hasCode=false):
+     Slint's Android Java helper is built and dexed by the
+     i-slint-backend-android-activity build script and EMBEDDED in
+     the native library, which loads it in memory at runtime.
+     Packaging the dex as well splits Slint's package-private Java
+     classes across two class loaders and the helper dies with
+     IllegalAccessError (proven on the AVD, 2026-11-26).
+     No permissions: the game is fully offline. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="ai.ntranch.moondeep"
+    android:versionCode="2"
+    android:versionName="0.2.0">
+
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36" />
+
+    <application
+        android:label="MoonDeep"
+        android:hasCode="false">
+        <activity
+            android:name="android.app.NativeActivity"
+            android:exported="true"
+            android:configChanges="orientation|keyboardHidden|screenSize">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="moondeep_slint" />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

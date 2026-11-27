@@ -1,0 +1,7 @@
+/target
+packaging/.apk-work/
+packaging/*.keystore
+packaging/.keystore-pass
+packaging/*.apk
+packaging/*.apk.sha256
+packaging/*.idsig

@@ -1,0 +1,1212 @@
+// MoonDeep — the game (Slint shell).
+//
+// Screen flow: studio ident → title menu → the moonwell scene,
+// with options and save slots beside it. Every motion is a
+// property driven from the Rust animation clock or from touch:
+// breathing, sway, blink, parallax, the pendulum, the trance
+// grade. No video, no frame sequences — layered plates and
+// numbers (D-1397). The ident is a placeholder card standing in
+// the slot the real animated ident will occupy.
+//
+// The shell renders; logic.rs decides.
+
+import { ListView } from "std-widgets.slint";
+
+export struct LedgerRow {
+    label: string,
+    text: string,
+    struck: bool,
+    suspended: bool,
+    cost: string,
+}
+
+export struct TrackRow {
+    name: string,
+    tier: int,
+    marks: int,
+    need: int,
+    investment: int,
+    desire: string,
+    boon: string,
+    cost: string,
+    act: string,
+    installed: bool,
+}
+
+export struct SlotRow {
+    title: string,
+    detail: string,
+    exists: bool,
+}
+
+component Btn inherits Rectangle {
+    in property <string> text;
+    in property <bool> enabled: true;
+    in property <color> bg: #2a2140;
+    callback clicked();
+
+    height: 42px;
+    border-radius: 8px;
+    background: touch.pressed && root.enabled ? #57451f : root.bg;
+    opacity: root.enabled ? 1.0 : 0.45;
+
+    Text {
+        text: root.text;
+        color: #f3e5c8;
+        font-size: 15px;
+        horizontal-alignment: center;
+        vertical-alignment: center;
+    }
+
+    touch := TouchArea {
+        clicked => {
+            if (root.enabled) {
+                root.clicked();
+            }
+        }
+    }
+}
+
+// A volume slider in the game's skin: brass track, teal fill,
+// parchment knob. Drag or tap; the value is a float percent and
+// the shell rounds it when it harvests the panel.
+component Sld inherits Rectangle {
+    in-out property <float> value: 50;
+
+    height: 30px;
+
+    Rectangle {
+        width: 100%;
+        height: 6px;
+        y: (parent.height - self.height) / 2;
+        background: #8a7648;
+        border-radius: 3px;
+    }
+
+    Rectangle {
+        width: parent.width * root.value / 100;
+        height: 6px;
+        y: (parent.height - self.height) / 2;
+        background: #0f6a5e;
+        border-radius: 3px;
+    }
+
+    Rectangle {
+        width: 20px;
+        height: 20px;
+        border-radius: 10px;
+        x: (parent.width - self.width) * root.value / 100;
+        y: (parent.height - self.height) / 2;
+        background: #f7ecd2;
+        border-color: #8a6d2f;
+        border-width: 2px;
+    }
+
+    TouchArea {
+        changed mouse-x => {
+            if (self.pressed) {
+                root.value = min(100.0, max(0.0, self.mouse-x / root.width * 100.0));
+            }
+        }
+
+        clicked => {
+            root.value = min(100.0, max(0.0, self.mouse-x / root.width * 100.0));
+        }
+    }
+}
+
+// A toggle switch in the game's skin.
+component Tgl inherits Rectangle {
+    in-out property <bool> on: true;
+
+    width: 52px;
+    height: 28px;
+    border-radius: 14px;
+    background: root.on ? #0f6a5e : #5a5148;
+
+    Rectangle {
+        width: 22px;
+        height: 22px;
+        border-radius: 11px;
+        x: root.on ? parent.width - self.width - 3px : 3px;
+        y: 3px;
+        background: #f7ecd2;
+        animate x { duration: 120ms; easing: ease-out; }
+    }
+
+    TouchArea {
+        clicked => {
+            root.on = !root.on;
+        }
+    }
+}
+
+export component AppWindow inherits Window {
+    title: "MoonDeep";
+    preferred-width: 480px;
+    preferred-height: 800px;
+    background: #0b0e1d;
+
+    // --- screen flow (owned by the shell) ---
+    in property <int> screen: 0; // 0 ident · 1 title · 2 slots · 3 options · 4 scene
+
+    // --- driven by the Rust animation clock (50 ms tick) ---
+    in property <float> trance: 0.0;
+    in property <float> breath: 0.0;
+    in property <float> sway-deg: 0.0;
+    in property <float> pendulum-deg: 0.0;
+    in property <bool> blinking: false;
+
+    // --- driven by the Rust state machine ---
+    in property <float> umbra-base: 0.08;
+    in property <int> faith: 3;
+    in property <int> faith-max: 3;
+    in property <int> lust: 25;
+    in property <int> temptation: 0;
+    in property <string> vow-label: "Untouched — sworn";
+    in property <bool> can-reswear: false;
+    in property <int> reswear-cost: 4;
+    in property <int> share: 8;
+    in property <int> day: 1;
+    in property <int> vetoed-count: 0;
+    in property <string> speaker: "Solenne";
+    in property <string> line: "";
+    in property <bool> has-proposal: false;
+    in property <string> proposal-label: "";
+    in property <string> proposal-text: "";
+    in property <string> proposal-from: "A PROPOSAL FROM UMBRA";
+    in property <string> proposal-detail: "";
+    in property <int> proposal-cost: 1;
+    in property <[LedgerRow]> ledger;
+    in property <[TrackRow]> tracks;
+    in property <[string]> log-lines;
+
+    // --- saves & options ---
+    in property <bool> has-save: false;
+    in property <[SlotRow]> slots;
+    in property <int> slots-mode: 0; // 0 continue · 1 save
+    in property <string> slot-status: "";
+    in-out property <float> master-vol: 80;
+    in-out property <float> bgm-vol: 70;
+    in-out property <float> voice-vol: 80;
+    in-out property <int> text-speed: 1; // 0 slow · 1 normal · 2 fast
+    in-out property <bool> opt-autosave: true;
+    in-out property <bool> opt-adult: true;
+
+    // --- shell-local view state ---
+    in-out property <bool> card-open: false;
+    in-out property <bool> show-ledger: false;
+    in-out property <bool> show-tracks: false;
+    in-out property <float> parallax: (scene-touch.mouse-x / root.width) * 2.0 - 1.0;
+    animate parallax { duration: 250ms; easing: ease-out; }
+
+    callback tapped();
+    callback hold-changed(bool);
+    callback sign();
+    callback veto();
+    callback strike(int);
+    callback rest();
+    callback practice(int);
+    callback invest(int);
+    callback purify(int);
+    callback reswear();
+    callback ident-skip();
+    callback new-game();
+    callback open-slots(int);
+    callback slots-back();
+    callback pick-slot(int);
+    callback open-options();
+    callback options-back();
+    callback title-return();
+
+    // ============================================================
+    // SCREEN 0 — studio ident (placeholder card; the real animated
+    // ident drops into this slot)
+    // ============================================================
+    if root.screen == 0: Rectangle {
+        width: 100%;
+        height: 100%;
+        background: #000000;
+
+        VerticalLayout {
+            alignment: center;
+            spacing: 10px;
+
+            Text {
+                text: "NICE THOUGHTS RANCH";
+                font-size: 27px;
+                font-family: "serif";
+                letter-spacing: 4px;
+                color: #e8c87a;
+                horizontal-alignment: center;
+            }
+
+            Text {
+                text: "p r e s e n t s";
+                font-size: 13px;
+                font-family: "serif";
+                font-italic: true;
+                color: #9a8a6a;
+                horizontal-alignment: center;
+            }
+        }
+
+        TouchArea {
+            clicked => {
+                root.ident-skip();
+            }
+        }
+    }
+
+    // ============================================================
+    // SCREEN 1 — title menu: painted key art, ornamental title,
+    // a legible menu bar
+    // ============================================================
+    if root.screen == 1: Rectangle {
+        width: 100%;
+        height: 100%;
+
+        Image {
+            source: @image-url("assets/bg.jpg");
+            image-fit: cover;
+            width: 100%;
+            height: 100%;
+        }
+
+        // Umbra on the key art, behind her — the adopted seat
+        // keeper (candidate-class, round-5).
+        Image {
+            source: @image-url("assets/umbra.png");
+            image-fit: contain;
+            width: min(root.width * 0.92, root.height * 0.60 * 0.8);
+            height: self.width / 0.8;
+            x: root.width * 0.14 - self.width * 0.5;
+            y: root.height - self.height + (root.breath - 0.5) * 3px;
+            opacity: 0.85;
+        }
+
+        // The heroine on the key art, breathing with the clock —
+        // the admitted bust anchor (round-4 aus2), square plate.
+        Image {
+            source: @image-url("assets/solenne.png");
+            image-fit: contain;
+            width: min(root.width * 0.98, root.height * 0.64);
+            height: self.width;
+            x: root.width * 0.68 - self.width * 0.5;
+            y: root.height - self.height + (root.breath - 0.5) * 5px;
+        }
+
+        // Legibility gradient, pooled at the foot of the frame.
+        Rectangle {
+            width: 100%;
+            height: 100%;
+            background: @linear-gradient(180deg, #05060f00 30%, #05060fd9 72%, #05060ff5 100%);
+        }
+
+        VerticalLayout {
+            width: 100%;
+            height: 100%;
+            padding: 28px;
+            spacing: 0px;
+
+            // Ornamental title treatment.
+            VerticalLayout {
+                spacing: 2px;
+
+                Text {
+                    text: "◆ ◆ ◆";
+                    font-size: 13px;
+                    color: #e8c87a;
+                }
+
+                Text {
+                    text: "MoonDeep";
+                    font-size: 62px;
+                    font-family: "serif";
+                    font-weight: 700;
+                    color: #f3e5c8;
+                }
+
+                Text {
+                    text: "a moonwell negotiation, in clauses";
+                    font-size: 15px;
+                    font-family: "serif";
+                    font-italic: true;
+                    color: #cfc0a0;
+                }
+            }
+
+            Rectangle { }
+
+            // The menu bar.
+            VerticalLayout {
+                width: min(root.width * 0.62, 300px);
+                spacing: 10px;
+
+                Btn {
+                    text: "NEW GAME";
+                    height: 48px;
+                    bg: #4a2d5a;
+                    clicked => {
+                        root.new-game();
+                    }
+                }
+
+                Btn {
+                    text: "CONTINUE";
+                    height: 48px;
+                    enabled: root.has-save;
+                    clicked => {
+                        root.open-slots(0);
+                    }
+                }
+
+                Btn {
+                    text: "OPTIONS";
+                    height: 48px;
+                    clicked => {
+                        root.open-options();
+                    }
+                }
+
+                Text {
+                    text: "NICE THOUGHTS RANCH";
+                    font-size: 10px;
+                    color: #8a7a5c;
+                    horizontal-alignment: center;
+                }
+            }
+        }
+    }
+
+    // ============================================================
+    // SCREEN 2 — save slots: Continue and Save share the panel.
+    // A slot advertises its night: the day, and the §-ledger's
+    // live weight.
+    // ============================================================
+    if root.screen == 2: Rectangle {
+        width: 100%;
+        height: 100%;
+        background: #f1e6cbf5;
+
+        VerticalLayout {
+            padding: 16px;
+            padding-top: 46px;
+            spacing: 10px;
+
+            Text {
+                text: root.slots-mode == 0 ? "CONTINUE" : "SAVE THE NIGHT";
+                font-size: 24px;
+                font-family: "serif";
+                color: #3a2410;
+            }
+
+            Text {
+                text: root.slots-mode == 0
+                    ? "Choose the night to resume. A slot shows its day and the clauses in force."
+                    : "Choose where this night is written. The autosave keeps Slot 1 when enabled.";
+                font-size: 12px;
+                color: #6a5a44;
+                wrap: word-wrap;
+            }
+
+            ListView {
+                for row[index] in root.slots: Rectangle {
+                    height: 66px;
+                    border-radius: 8px;
+                    background: slot-touch.pressed && (root.slots-mode == 1 || row.exists) ? #e2d2ac : #f7ecd2;
+                    border-color: #b08d3e;
+                    border-width: 1px;
+                    opacity: row.exists || root.slots-mode == 1 ? 1.0 : 0.55;
+
+                    VerticalLayout {
+                        padding: 10px;
+                        spacing: 2px;
+
+                        Text {
+                            text: row.title;
+                            font-size: 16px;
+                            font-family: "serif";
+                            color: #3a2410;
+                        }
+
+                        Text {
+                            text: row.detail;
+                            font-size: 12px;
+                            color: #6a5a44;
+                        }
+                    }
+
+                    slot-touch := TouchArea {
+                        clicked => {
+                            root.pick-slot(index);
+                        }
+                    }
+                }
+            }
+
+            Text {
+                text: root.slot-status;
+                font-size: 13px;
+                color: #0f6a5e;
+            }
+
+            Btn {
+                text: "Back";
+                clicked => {
+                    root.slots-back();
+                }
+            }
+        }
+    }
+
+    // ============================================================
+    // SCREEN 3 — options, in the game's parchment/dark register
+    // ============================================================
+    if root.screen == 3: Rectangle {
+        width: 100%;
+        height: 100%;
+        background: #06040cd8;
+
+        Rectangle {
+            width: min(root.width * 0.92, 440px);
+            height: min(root.height * 0.86, 600px);
+            x: (root.width - self.width) / 2;
+            y: (root.height - self.height) / 2;
+            background: #f7ecd2;
+            border-color: #b08d3e;
+            border-width: 2px;
+            border-radius: 10px;
+
+            VerticalLayout {
+                padding: 20px;
+                spacing: 12px;
+
+                Text {
+                    text: "OPTIONS";
+                    font-size: 22px;
+                    font-family: "serif";
+                    color: #3a2410;
+                    horizontal-alignment: center;
+                }
+
+                // Volume rows.
+                for label[i] in ["Master volume", "Music volume", "Voice volume"]: HorizontalLayout {
+                    spacing: 10px;
+
+                    Text {
+                        text: label;
+                        width: 118px;
+                        font-size: 14px;
+                        color: #2b2118;
+                        vertical-alignment: center;
+                    }
+
+                    if i == 0: Sld { value <=> root.master-vol; }
+                    if i == 1: Sld { value <=> root.bgm-vol; }
+                    if i == 2: Sld { value <=> root.voice-vol; }
+
+                    Text {
+                        text: Math.round(i == 0 ? root.master-vol : i == 1 ? root.bgm-vol : root.voice-vol);
+                        width: 30px;
+                        font-size: 13px;
+                        color: #6a5a44;
+                        vertical-alignment: center;
+                    }
+                }
+
+                // Text speed, segmented.
+                HorizontalLayout {
+                    spacing: 10px;
+
+                    Text {
+                        text: "Text speed";
+                        width: 118px;
+                        font-size: 14px;
+                        color: #2b2118;
+                        vertical-alignment: center;
+                    }
+
+                    for label[i] in ["Slow", "Normal", "Fast"]: Rectangle {
+                        height: 34px;
+                        border-radius: 7px;
+                        background: root.text-speed == i ? #0f6a5e : #d8c49a;
+                        border-color: #8a6d2f;
+                        border-width: 1px;
+
+                        Text {
+                            text: label;
+                            font-size: 13px;
+                            color: root.text-speed == i ? #f7ecd2 : #3a2410;
+                            horizontal-alignment: center;
+                            vertical-alignment: center;
+                        }
+
+                        TouchArea {
+                            clicked => {
+                                root.text-speed = i;
+                            }
+                        }
+                    }
+                }
+
+                HorizontalLayout {
+                    spacing: 10px;
+
+                    Text {
+                        text: "Autosave";
+                        width: 118px;
+                        font-size: 14px;
+                        color: #2b2118;
+                        vertical-alignment: center;
+                    }
+
+                    Tgl { on <=> root.opt-autosave; }
+
+                    Text {
+                        text: "Slot 1, on every clause and rest";
+                        font-size: 11px;
+                        color: #6a5a44;
+                        vertical-alignment: center;
+                    }
+                }
+
+                HorizontalLayout {
+                    spacing: 10px;
+
+                    Text {
+                        text: "Adult content";
+                        width: 118px;
+                        font-size: 14px;
+                        color: #2b2118;
+                        vertical-alignment: center;
+                    }
+
+                    Tgl { on <=> root.opt-adult; }
+
+                    Text {
+                        text: "Umbra's proposals themselves.";
+                        font-size: 11px;
+                        color: #6a5a44;
+                        vertical-alignment: center;
+                    }
+                }
+
+                Rectangle { }
+
+                Btn {
+                    text: "Done";
+                    bg: #4a2d5a;
+                    clicked => {
+                        root.options-back();
+                    }
+                }
+            }
+        }
+    }
+
+    // ============================================================
+    // SCREEN 4 — the moonwell scene
+    // ============================================================
+    scene-root := Rectangle {
+        width: 100%;
+        height: 100%;
+        visible: root.screen == 4;
+
+        // ===== layer 0: the chamber =====
+        Image {
+            source: @image-url("assets/bg.jpg");
+            image-fit: cover;
+            width: root.width + 48px;
+            height: root.height + 48px;
+            x: -24px + root.parallax * -12px;
+            y: -24px;
+        }
+
+        // Warm lamplight grade — ebbs as the trance takes the room.
+        Rectangle {
+            width: 100%;
+            height: 100%;
+            background: #ff9d45;
+            opacity: 0.10 * (1.0 - root.trance);
+        }
+
+        // ===== layer 1: Umbra, behind her =====
+        // Her adopted frame (the round-5 seat keeper,
+        // candidate-class). How much of her the room shows is
+        // the ledger's business: base presence from Control
+        // Share, the rest from the held trance.
+        Image {
+            source: @image-url("assets/umbra.png");
+            image-fit: contain;
+            width: min(root.width * 1.24, root.height * 0.94 * 0.8);
+            height: self.width / 0.8;
+            x: root.width * 0.82 - self.width * 0.42 + root.parallax * 8px;
+            y: root.height - self.height + root.breath * 1.5px;
+            opacity: min(0.96, root.umbra-base * 0.9 + root.trance * 0.88);
+        }
+
+        // ===== layer 2: the pendulum =====
+        // A drawn plate (chain + bob) hung from the top of the
+        // frame; it only swings when the trance wakes it. Rotation
+        // is around its anchor, top-center. (Slint 1.14 rotates
+        // images and text, not rectangles — hence a plate.)
+        Image {
+            source: @image-url("assets/pendulum.png");
+            width: 120px;
+            height: 212px;
+            x: root.width * 0.5 - self.width / 2;
+            y: -8px;
+            transform-rotation: root.pendulum-deg * 1deg;
+            transform-origin: { x: self.width / 2, y: 0px };
+            opacity: 0.22 + root.trance * 0.78;
+        }
+
+        // ===== layer 3: Solenne =====
+        // The admitted bust anchor (round-4 aus2, square plate):
+        // the breath bob is the group's; the sway rotates the
+        // plate around the figure's bottom-center. The blink
+        // layer is retired with the old plate — the anchor's
+        // face geometry takes no aligned eyelid cut tonight;
+        // the gap is named in the build record.
+        figure := Rectangle {
+            width: min(root.width * 1.04, root.height * 0.68);
+            height: self.width;
+            x: root.width * 0.34 - self.width * 0.47 + root.parallax * 16px;
+            y: root.height - self.height + (root.breath - 0.5) * 5px;
+
+            Image {
+                source: @image-url("assets/solenne.png");
+                width: 100%;
+                height: 100%;
+                image-fit: contain;
+                transform-rotation: root.sway-deg * 1deg;
+                transform-origin: { x: self.width / 2, y: self.height };
+            }
+        }
+
+        // Teal grade — the curse's weather. It deepens with Umbra's
+        // share of the ledger and with the held trance.
+        Rectangle {
+            width: 100%;
+            height: 100%;
+            background: #1fbfa8;
+            opacity: root.umbra-base * 0.22 + root.trance * 0.30;
+        }
+
+        // ===== touch: tap = reaction, hold = trance, drag = parallax =====
+        scene-touch := TouchArea {
+            width: 100%;
+            height: 100%;
+
+            clicked => {
+                root.tapped();
+            }
+
+            changed pressed => {
+                root.hold-changed(self.pressed);
+            }
+        }
+
+        // ===== top bar: the state of the negotiation =====
+        Rectangle {
+            x: 0px;
+            y: 0px;
+            width: 100%;
+            height: 232px;
+            background: #0d0a18d9;
+
+            VerticalLayout {
+                padding: 10px;
+                padding-top: 42px;
+                spacing: 8px;
+
+                HorizontalLayout {
+                    spacing: 12px;
+
+                    VerticalLayout {
+                        spacing: 3px;
+
+                        Text {
+                            text: "CONTROL";
+                            font-size: 10px;
+                            color: #9a8a6a;
+                        }
+
+                        HorizontalLayout {
+                            spacing: 0px;
+                            width: 190px;
+                            height: 10px;
+
+                            Rectangle {
+                                width: (100 - root.share) * 1.9px;
+                                background: #e8ddc0;
+                                border-radius: 4px;
+                            }
+
+                            Rectangle {
+                                width: root.share * 1.9px;
+                                background: #37c8b4;
+                                border-radius: 4px;
+                            }
+                        }
+
+                        Text {
+                            text: "Solenne " + (100 - root.share) + "% · Umbra " + root.share + "%";
+                            font-size: 11px;
+                            color: #cfc0a0;
+                        }
+                    }
+
+                    Rectangle { }
+
+                    VerticalLayout {
+                        spacing: 3px;
+
+                        Text {
+                            text: "Day " + root.day + " · Faith ◆ " + root.faith + " / " + root.faith-max + " · Lust " + root.lust;
+                            font-size: 14px;
+                            color: #f3e5c8;
+                        }
+
+                        Text {
+                            text: root.vow-label + " · Temptation " + root.temptation;
+                            font-size: 11px;
+                            color: #9fd8ce;
+                        }
+                    }
+                }
+
+                HorizontalLayout {
+                    spacing: 8px;
+
+                    Btn {
+                        text: root.has-proposal ? "Umbra proposes — " + root.proposal-label : "No proposal";
+                        enabled: root.has-proposal && !root.card-open;
+                        bg: #4a2d5a;
+                        clicked => {
+                            root.card-open = true;
+                        }
+                    }
+
+                    Btn {
+                        text: root.show-ledger ? "The Moonwell" : "The Ledger";
+                        clicked => {
+                            root.show-ledger = !root.show-ledger;
+                            root.show-tracks = false;
+                        }
+                    }
+
+                    Btn {
+                        text: root.show-tracks ? "The Moonwell" : "Body & Tracks";
+                        clicked => {
+                            root.show-tracks = !root.show-tracks;
+                            root.show-ledger = false;
+                        }
+                    }
+                }
+
+                HorizontalLayout {
+                    spacing: 8px;
+
+                    Btn {
+                        text: "Save";
+                        clicked => {
+                            root.open-slots(1);
+                        }
+                    }
+
+                    Btn {
+                        text: "Rest";
+                        clicked => {
+                            root.rest();
+                        }
+                    }
+
+                    Btn {
+                        text: "Title";
+                        clicked => {
+                            root.title-return();
+                        }
+                    }
+                }
+            }
+        }
+
+        // ===== dialogue: parchment, a name, a voice =====
+        Rectangle {
+            x: 0px;
+            y: root.height - self.height;
+            width: 100%;
+            height: 132px;
+            background: #f3e5c8f2;
+            border-color: #b08d3e;
+            border-width: 2px;
+
+            VerticalLayout {
+                padding: 12px;
+                spacing: 4px;
+
+                Text {
+                    text: root.speaker;
+                    font-size: 15px;
+                    font-weight: 700;
+                    color: root.speaker == "Umbra" ? #0f6a5e : #5a2d6a;
+                }
+
+                Text {
+                    text: root.line;
+                    font-size: 15px;
+                    color: #2b2118;
+                    wrap: word-wrap;
+                }
+            }
+        }
+
+        // ===== the contract card =====
+        if root.card-open && root.has-proposal: Rectangle {
+            width: 100%;
+            height: 100%;
+            background: #06040cd8;
+
+            TouchArea {
+                clicked => {
+                    root.card-open = false;
+                }
+            }
+
+            Rectangle {
+                width: min(root.width * 0.88, 430px);
+                height: 540px;
+                x: (root.width - self.width) / 2;
+                y: (root.height - self.height) / 2;
+                background: #f7ecd2;
+                border-color: #b08d3e;
+                border-width: 2px;
+                border-radius: 10px;
+
+                VerticalLayout {
+                    padding: 20px;
+                    spacing: 10px;
+
+                    Image {
+                        source: @image-url("assets/umbra-card.png");
+                        width: 100%;
+                        height: 148px;
+                        image-fit: cover;
+                    }
+
+                    Text {
+                        text: root.proposal-from;
+                        font-size: 12px;
+                        color: #7a5a20;
+                        horizontal-alignment: center;
+                    }
+
+                    Text {
+                        text: root.proposal-label;
+                        font-size: 32px;
+                        font-family: "serif";
+                        color: #3a2410;
+                        horizontal-alignment: center;
+                    }
+
+                    Text {
+                        text: root.proposal-text;
+                        font-size: 18px;
+                        font-family: "serif";
+                        font-italic: true;
+                        color: #2b2118;
+                        wrap: word-wrap;
+                        horizontal-alignment: center;
+                    }
+
+                    Text {
+                        text: root.proposal-detail;
+                        font-size: 12px;
+                        color: #6a5a44;
+                        wrap: word-wrap;
+                    }
+
+                    Text {
+                        text: "Signing cedes the room to her, clause by clause. Refusal costs ◆"
+                            + root.proposal-cost
+                            + " Faith — and hardens her (max +1). She will ask again.";
+                        font-size: 12px;
+                        color: #6a5a44;
+                        wrap: word-wrap;
+                    }
+
+                    Rectangle { }
+
+                    HorizontalLayout {
+                        spacing: 10px;
+
+                        Btn {
+                            text: "SIGN — Solenne";
+                            bg: #8a6d2f;
+                            clicked => {
+                                root.sign();
+                            }
+                        }
+
+                        Btn {
+                            text: "VETO — ◆" + root.proposal-cost;
+                            bg: #33272e;
+                            clicked => {
+                                root.veto();
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        // ===== the Ledger =====
+        if root.show-ledger: Rectangle {
+            width: 100%;
+            height: 100%;
+            background: #f1e6cb;
+
+            VerticalLayout {
+                padding: 16px;
+                padding-top: 46px;
+                spacing: 10px;
+
+                Text {
+                    text: "THE LEDGER";
+                    font-size: 24px;
+                    font-family: "serif";
+                    color: #3a2410;
+                }
+
+                Text {
+                    text: "Numbers here are positional: strike a clause and its § passes to the next in its article.";
+                    font-size: 12px;
+                    color: #6a5a44;
+                    wrap: word-wrap;
+                }
+
+                ListView {
+                    for row[index] in root.ledger: HorizontalLayout {
+                        height: 58px;
+                        spacing: 10px;
+                        padding-top: 4px;
+                        padding-bottom: 4px;
+
+                        Text {
+                            text: row.struck ? "✕" : (row.suspended ? "held" : row.label);
+                            width: 52px;
+                            font-size: 16px;
+                            font-family: "serif";
+                            color: row.struck ? #a33b3b : #3a2410;
+                            vertical-alignment: center;
+                        }
+
+                        Text {
+                            text: row.text;
+                            font-size: 13px;
+                            color: row.struck ? #9a8a76 : #2b2118;
+                            wrap: word-wrap;
+                            vertical-alignment: center;
+                        }
+
+                        if !row.struck: Btn {
+                            text: "Strike " + row.cost;
+                            width: 132px;
+                            bg: #6a4a3a;
+                            clicked => {
+                                root.strike(index);
+                            }
+                        }
+                    }
+                }
+
+                Text {
+                    text: "Refused tonight: " + root.vetoed-count + " clause(s). Refusal is a price, not a wall.";
+                    font-size: 12px;
+                    color: #6a5a44;
+                }
+
+                VerticalLayout {
+                    spacing: 2px;
+
+                    Text {
+                        text: "THE LOG — the contract, as it happened:";
+                        font-size: 12px;
+                        font-weight: 700;
+                        color: #3a2410;
+                    }
+
+                    for entry in root.log-lines: Text {
+                        text: entry;
+                        font-size: 11px;
+                        color: #6a5a44;
+                        wrap: word-wrap;
+                    }
+                }
+
+                Btn {
+                    text: "Return to the moonwell";
+                    clicked => {
+                        root.show-ledger = false;
+                    }
+                }
+            }
+        }
+
+        // ===== the Body & Tracks wheel =====
+        // The five paths as the design's wheel shows them:
+        // marks are the ledger, need is the body, investment
+        // is bought depth — and purification, the only way
+        // marks come off, never touches need (§14.6).
+        if root.show-tracks: Rectangle {
+            width: 100%;
+            height: 100%;
+            background: #171231;
+
+            VerticalLayout {
+                padding: 16px;
+                padding-top: 46px;
+                spacing: 10px;
+
+                Text {
+                    text: "BODY & TRACKS";
+                    font-size: 24px;
+                    font-family: "serif";
+                    color: #f3e5c8;
+                }
+
+                Text {
+                    text: "Lust " + root.lust + " · Faith ◆ " + root.faith + " / " + root.faith-max
+                        + " · " + root.vow-label + " · Temptation " + root.temptation;
+                    font-size: 12px;
+                    color: #9fd8ce;
+                    wrap: word-wrap;
+                }
+
+                if root.can-reswear: Btn {
+                    text: "Re-swear the vow — ◆" + root.reswear-cost + " Faith";
+                    bg: #4a2d5a;
+                    clicked => {
+                        root.reswear();
+                    }
+                }
+
+                ListView {
+                    for row[index] in root.tracks: Rectangle {
+                        height: 132px;
+                        background: #221a42;
+                        border-radius: 8px;
+                        border-color: #4a3a7a;
+                        border-width: 1px;
+
+                        VerticalLayout {
+                            padding: 10px;
+                            spacing: 4px;
+
+                            HorizontalLayout {
+                                spacing: 8px;
+
+                                Text {
+                                    text: row.name + " — tier " + row.tier + " / 5";
+                                    font-size: 15px;
+                                    font-weight: 700;
+                                    color: #f3e5c8;
+                                }
+
+                                Rectangle { }
+
+                                Text {
+                                    text: "marks " + row.marks + " · invested " + row.investment;
+                                    font-size: 11px;
+                                    color: #9a8a6a;
+                                    vertical-alignment: center;
+                                }
+                            }
+
+                            Text {
+                                text: "boon: " + row.boon + " · cost: " + row.cost;
+                                font-size: 11px;
+                                color: #cfc0a0;
+                                wrap: word-wrap;
+                            }
+
+                            Text {
+                                text: "hidden desire — " + row.desire;
+                                font-size: 11px;
+                                font-italic: true;
+                                color: #b8a8d8;
+                                wrap: word-wrap;
+                            }
+
+                            HorizontalLayout {
+                                spacing: 8px;
+
+                                Text {
+                                    text: "need " + row.need;
+                                    font-size: 11px;
+                                    color: #f3e5c8;
+                                    vertical-alignment: center;
+                                }
+
+                                Rectangle {
+                                    width: 110px;
+                                    height: 8px;
+                                    background: #3a2f5e;
+                                    border-radius: 4px;
+
+                                    Rectangle {
+                                        width: row.need * 1.1px;
+                                        height: 100%;
+                                        background: row.need >= 100 ? #e05555 : #37c8b4;
+                                        border-radius: 4px;
+                                    }
+                                }
+
+                                Rectangle { }
+                            }
+
+                            HorizontalLayout {
+                                spacing: 8px;
+
+                                Btn {
+                                    text: row.act;
+                                    enabled: row.installed;
+                                    bg: #0f6a5e;
+                                    clicked => {
+                                        root.practice(index);
+                                    }
+                                }
+
+                                Btn {
+                                    text: "Invest 5";
+                                    enabled: row.installed;
+                                    clicked => {
+                                        root.invest(index);
+                                    }
+                                }
+
+                                Btn {
+                                    text: "Purify ◆1";
+                                    enabled: row.marks > 0;
+                                    bg: #6a4a3a;
+                                    clicked => {
+                                        root.purify(index);
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                Btn {
+                    text: "Return to the moonwell";
+                    clicked => {
+                        root.show-tracks = false;
+                    }
+                }
+            }
+        }
+    }
+}

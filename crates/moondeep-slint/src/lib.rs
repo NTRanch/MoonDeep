@@ -1,0 +1,873 @@
+//! MoonDeep — the game shell (Slint, the estate pin).
+//!
+//! A thin presentation layer over [`logic::Game`]: the shell
+//! renders state, forwards touches, runs the animation clock,
+//! and owns the screen flow — studio ident → title menu → the
+//! moonwell scene, with options, save slots, the Ledger, and
+//! the Body & Tracks wheel beside it. Every game rule lives in
+//! the state machine, exactly once. All motion is code-driven
+//! property animation fed by the tick timer below: breathing,
+//! sway, the pendulum, the trance grade. There is no video
+//! anywhere in this app (D-1397); the ident is a placeholder
+//! card in the slot the real clip will occupy.
+//!
+//! Saves are the state machine itself as JSON, one file per
+//! slot in the app data directory; options persist the same
+//! way.
+//!
+//! Audio: the cue contract is wired end to end (see
+//! [`audio`]) — core events drain to a sink at the player's
+//! levels after every verb. The sink bound tonight is silent
+//! by design: no MoonDeep audio assets exist yet, and no
+//! playback happens on any machine until a real backend is
+//! deliberately bound.
+//!
+//! Art: the admitted anchors of record — Solenne's bust
+//! (round-4 aus2, admitted 2026-11-27) and Umbra's adopted
+//! seat keeper with its included second frame (round-5) —
+//! candidate-class generated art, labelled as such in the
+//! build record; plus the prototype's background and pendulum
+//! plates, carried over.
+
+// deny, not forbid: Slint's generated component code carries
+// #[allow(unsafe_code)] on its vtable statics, which a crate-level
+// forbid would overrule (E0453). Our own code holds the same line
+// under deny; the one exception is the Android FFI entry, allowed
+// at item level below.
+#![deny(unsafe_code)]
+
+pub mod audio;
+pub mod logic;
+pub mod settings;
+
+use std::path::PathBuf;
+use std::sync::{Arc, Mutex};
+use std::time::{Duration, Instant};
+
+use audio::{Cue, Levels, SilentSink, Sink};
+use logic::{Game, Speaker, Track};
+use settings::Settings;
+use slint::{ModelRc, Timer, TimerMode, VecModel};
+
+slint::include_modules!();
+
+/// Screen indices, matching the .slint `screen` property.
+const SCREEN_IDENT: i32 = 0;
+const SCREEN_TITLE: i32 = 1;
+const SCREEN_SLOTS: i32 = 2;
+const SCREEN_OPTIONS: i32 = 3;
+const SCREEN_SCENE: i32 = 4;
+
+/// Slots mode: the panel is loading a night (Continue).
+const SLOTS_LOAD: i32 = 0;
+/// Slots mode: the panel is writing the current night (Save).
+const SLOTS_SAVE: i32 = 1;
+
+/// Save slots on offer.
+const SLOT_COUNT: i32 = 3;
+/// The slot autosave writes.
+const AUTOSAVE_SLOT: i32 = 1;
+
+/// Shared touch bookkeeping: whether a press is being held right
+/// now, and how the last hold ended (so the click a long hold
+/// produces on release can be told apart from a tap).
+#[derive(Default)]
+struct Touch {
+    holding: bool,
+    press_started: Option<Instant>,
+    last_hold: Option<(Instant, Duration)>,
+}
+
+/// Everything the shell keeps between the state machine and the
+/// glass: the game, the options, the persistence root, and the
+/// small change of the screen flow.
+struct Shell {
+    game: Mutex<Game>,
+    settings: Mutex<Settings>,
+    sink: Mutex<SilentSink>,
+    data_dir: PathBuf,
+    slots_mode: Mutex<i32>,
+    slots_from: Mutex<i32>,
+    full_line: Mutex<String>,
+    reveal: Mutex<usize>,
+    ident_ticks: Mutex<u32>,
+    subspace_day: Mutex<u32>,
+}
+
+impl Shell {
+    fn slot_path(&self, slot: i32) -> PathBuf {
+        self.data_dir.join(format!("slot{slot}.json"))
+    }
+
+    fn settings_path(&self) -> PathBuf {
+        self.data_dir.join("settings.json")
+    }
+
+    fn read_slot(&self, slot: i32) -> Option<Game> {
+        let text = std::fs::read_to_string(self.slot_path(slot)).ok()?;
+        serde_json::from_str(&text).ok()
+    }
+
+    fn write_slot(&self, slot: i32) {
+        if let Ok(game) = self.game.lock() {
+            if let Ok(text) = serde_json::to_string_pretty(&*game) {
+                let _ = std::fs::write(self.slot_path(slot), text);
+            }
+        }
+    }
+
+    /// Autosave honors the options toggle and always lands in the
+    /// autosave slot.
+    fn autosave(&self) {
+        let on = self.settings.lock().map(|s| s.autosave).unwrap_or(false);
+        if on {
+            self.write_slot(AUTOSAVE_SLOT);
+        }
+    }
+}
+
+/// The cue levels from the stored volumes (0–100 in the
+/// panel, gains here). SFX rides the master until the panel
+/// grows a slider of its own.
+fn levels(shell: &Shell) -> Levels {
+    let (master, bgm, voice) = shell
+        .settings
+        .lock()
+        .map(|s| (s.master, s.bgm, s.voice))
+        .unwrap_or((80, 70, 80));
+    Levels {
+        master: master as f32 / 100.0,
+        bgm: bgm as f32 / 100.0,
+        sfx: master as f32 / 100.0,
+        voice: voice as f32 / 100.0,
+    }
+}
+
+/// Drain the core's events into the audio sink as cues. The
+/// shell calls this after every verb that can move the state
+/// machine; the sink decides what (if anything) is heard.
+fn pump(shell: &Shell) {
+    let events = shell
+        .game
+        .lock()
+        .map(|mut g| g.take_events())
+        .unwrap_or_default();
+    if events.is_empty() {
+        return;
+    }
+    let lv = levels(shell);
+    if let Ok(mut sink) = shell.sink.lock() {
+        for event in &events {
+            sink.emit(Cue::from(event), lv);
+        }
+    }
+}
+
+/// The scene-enter cue: fired by the screen flow, not the
+/// core (entering a room is the shell's own event).
+fn scene_enter(shell: &Shell) {
+    if let Ok(mut sink) = shell.sink.lock() {
+        sink.emit(Cue::SceneEnter, levels(shell));
+    }
+}
+
+/// Push the game state into the window. The UI is a pure function
+/// of this snapshot plus the options; it keeps no rules of its own.
+fn refresh(ui: &AppWindow, shell: &Shell) {
+    let Ok(game) = shell.game.lock() else { return };
+    let adult = shell.settings.lock().map(|s| s.adult).unwrap_or(true);
+    ui.set_faith(game.faith());
+    ui.set_faith_max(game.faith_max());
+    ui.set_lust(game.lust());
+    ui.set_temptation(game.temptation());
+    ui.set_vow_label(game.vow().label().into());
+    ui.set_can_reswear(game.vow() == logic::Vow::Broken);
+    ui.set_reswear_cost(logic::RESWEAR_COST);
+    ui.set_share(game.share_umbra());
+    ui.set_umbra_base(game.umbra_presence());
+    ui.set_vetoed_count(game.vetoed_count() as i32);
+    ui.set_day(game.day() as i32);
+    match game.pending() {
+        // The contracts mechanic is the adult register: with it
+        // off in Options, Umbra makes no proposals at all.
+        Some(clause) if adult => {
+            ui.set_has_proposal(true);
+            ui.set_proposal_label(game.pending_label().unwrap_or_default().into());
+            ui.set_proposal_text(clause.text().into());
+            ui.set_proposal_cost(clause.veto_cost);
+            ui.set_proposal_from(
+                match clause.proposer {
+                    logic::Proposer::Umbra => "A PROPOSAL FROM UMBRA",
+                    logic::Proposer::Solenne => "A PROPOSAL FROM SOLENNE",
+                    logic::Proposer::World => "A PROPOSAL FROM THE WORLD",
+                }
+                .into(),
+            );
+            let mut detail = match clause.track {
+                Some(t) => format!(
+                    "Signing writes {} marks on the {} path.",
+                    clause.value(),
+                    t.name()
+                ),
+                None => "Signing writes no marks.".to_string(),
+            };
+            let over = game.pending_overage();
+            if over > 0 {
+                detail += &format!(
+                    " Above the envelope: {over} {} paid in the open.",
+                    game.denomination()
+                );
+            }
+            if clause.self_play && game.vow().holds() {
+                detail += " Her own hands are sworn off: the vow suspends this clause.";
+            }
+            ui.set_proposal_detail(detail.into());
+        }
+        _ => ui.set_has_proposal(false),
+    }
+    let denom = game.denomination();
+    let rows: Vec<LedgerRow> = game
+        .ledger()
+        .iter()
+        .enumerate()
+        .map(|(i, c)| LedgerRow {
+            label: game.ledger_label(i).unwrap_or_default().into(),
+            text: c.text().into(),
+            struck: c.status == logic::ClauseStatus::Struck,
+            suspended: c.status == logic::ClauseStatus::Suspended,
+            cost: match game.strike_cost(i) {
+                Some(cost) if c.status != logic::ClauseStatus::Struck => {
+                    format!("{cost} {denom}").into()
+                }
+                _ => "".into(),
+            },
+        })
+        .collect();
+    ui.set_ledger(ModelRc::new(VecModel::from(rows)));
+    let tracks: Vec<TrackRow> = Track::ALL
+        .iter()
+        .map(|t| {
+            let s = game.track(*t);
+            TrackRow {
+                name: t.name().into(),
+                tier: s.tier(),
+                marks: s.marks,
+                need: s.need,
+                investment: s.investment,
+                desire: t.desire_line().into(),
+                boon: t.boon().into(),
+                cost: t.cost().into(),
+                act: t.act_name().into(),
+                installed: s.installed(),
+            }
+        })
+        .collect();
+    ui.set_tracks(ModelRc::new(VecModel::from(tracks)));
+    let log_lines: Vec<slint::SharedString> = game
+        .log()
+        .iter()
+        .rev()
+        .take(5)
+        .map(|l| l.as_str().into())
+        .collect();
+    ui.set_log_lines(ModelRc::new(VecModel::from(log_lines)));
+}
+
+/// Refresh the save-slot panel and the title's Continue gate.
+fn scan_slots(ui: &AppWindow, shell: &Shell) {
+    let mut any = false;
+    let rows: Vec<SlotRow> = (1..=SLOT_COUNT)
+        .map(|slot| match shell.read_slot(slot) {
+            Some(game) => {
+                any = true;
+                SlotRow {
+                    title: format!("Slot {slot} — Day {}", game.day()).into(),
+                    detail: format!(
+                        "{} clause(s) in force · Umbra {}% · Faith ◆{}/{}",
+                        game.live_clause_count(),
+                        game.share_umbra(),
+                        game.faith(),
+                        game.faith_max()
+                    )
+                    .into(),
+                    exists: true,
+                }
+            }
+            None => SlotRow {
+                title: format!("Slot {slot} — Empty").into(),
+                detail: "No night recorded.".into(),
+                exists: false,
+            },
+        })
+        .collect();
+    ui.set_slots(ModelRc::new(VecModel::from(rows)));
+    ui.set_has_save(any);
+}
+
+/// Set the dialogue line, honoring the text-speed option: the
+/// typewriter in the tick reveals it; Fast lands it whole.
+fn set_line(ui: &AppWindow, shell: &Shell, speaker: Speaker, text: &str) {
+    ui.set_speaker(
+        match speaker {
+            Speaker::Solenne => "Solenne",
+            Speaker::Umbra => "Umbra",
+        }
+        .into(),
+    );
+    if let Ok(mut full) = shell.full_line.lock() {
+        *full = text.to_string();
+    }
+    let whole = shell
+        .settings
+        .lock()
+        .map(|s| s.chars_per_tick() == usize::MAX)
+        .unwrap_or(false);
+    let shown = if whole { text.chars().count() } else { 0 };
+    if let Ok(mut reveal) = shell.reveal.lock() {
+        *reveal = shown;
+    }
+    ui.set_line(text.chars().take(shown).collect::<String>().into());
+}
+
+/// Run the shell until the window closes. `data_dir` roots the
+/// save slots and the options file.
+pub fn run(data_dir: PathBuf) -> Result<(), slint::PlatformError> {
+    let _ = std::fs::create_dir_all(&data_dir);
+    let settings = Settings::load(&data_dir.join("settings.json"));
+    let shell = Arc::new(Shell {
+        game: Mutex::new(Game::new()),
+        settings: Mutex::new(settings),
+        sink: Mutex::new(SilentSink::new()),
+        data_dir,
+        slots_mode: Mutex::new(SLOTS_LOAD),
+        slots_from: Mutex::new(SCREEN_TITLE),
+        full_line: Mutex::new(String::new()),
+        reveal: Mutex::new(0),
+        ident_ticks: Mutex::new(0),
+        subspace_day: Mutex::new(0),
+    });
+    let touch = Arc::new(Mutex::new(Touch::default()));
+    let started = Instant::now();
+
+    let ui = AppWindow::new()?;
+    ui.set_screen(SCREEN_IDENT);
+    if let Ok(s) = shell.settings.lock() {
+        ui.set_master_vol(s.master as f32);
+        ui.set_bgm_vol(s.bgm as f32);
+        ui.set_voice_vol(s.voice as f32);
+        ui.set_text_speed(s.text_speed);
+        ui.set_opt_autosave(s.autosave);
+        ui.set_opt_adult(s.adult);
+    }
+    refresh(&ui, &shell);
+    scan_slots(&ui, &shell);
+
+    // ---- the animation clock: ident timing, breathing, sway,
+    // blink, pendulum, trance, and the dialogue typewriter. One
+    // 50 ms tick drives every living motion. ----
+    let timer = Timer::default();
+    {
+        let weak = ui.as_weak();
+        let shell = Arc::clone(&shell);
+        let touch = Arc::clone(&touch);
+        timer.start(TimerMode::Repeated, Duration::from_millis(50), move || {
+            let Some(ui) = weak.upgrade() else { return };
+            let t = started.elapsed().as_secs_f32();
+            // The ident plays for ~2.4 s, or until tapped.
+            if ui.get_screen() == SCREEN_IDENT {
+                let ticks = shell
+                    .ident_ticks
+                    .lock()
+                    .map(|mut n| {
+                        *n += 1;
+                        *n
+                    })
+                    .unwrap_or(0);
+                if ticks >= 48 {
+                    ui.set_screen(SCREEN_TITLE);
+                }
+            }
+            let holding = touch.lock().map(|tc| tc.holding).unwrap_or(false);
+            // Trance: rises while held (~2.5 s to full), ebbs after.
+            let trance = if holding {
+                (ui.get_trance() + 0.02).min(1.0)
+            } else {
+                (ui.get_trance() - 0.03).max(0.0)
+            };
+            ui.set_trance(trance);
+            // Subspace: the first tick a hold completes each
+            // day, the core hears of it — the vow prices the
+            // entry (logic::Game::enter_subspace).
+            if trance >= 0.99 {
+                let day = shell.game.lock().map(|g| g.day()).unwrap_or(0);
+                let fresh = shell
+                    .subspace_day
+                    .lock()
+                    .map(|mut d| {
+                        if *d != day {
+                            *d = day;
+                            true
+                        } else {
+                            false
+                        }
+                    })
+                    .unwrap_or(false);
+                if fresh {
+                    if let Ok(mut g) = shell.game.lock() {
+                        g.enter_subspace();
+                    }
+                    pump(&shell);
+                }
+            }
+            // Breathing: a slow swell; sway: a gentle rock.
+            ui.set_breath((t * std::f32::consts::TAU / 4.2).sin() * 0.5 + 0.5);
+            ui.set_sway_deg((t * std::f32::consts::TAU / 7.0).sin() * 0.55);
+            // The pendulum wakes with the trance and swings wider.
+            ui.set_pendulum_deg((t * std::f32::consts::TAU / 1.6).sin() * 16.0 * trance);
+            // Blink: shut for ~150 ms every ~3.4 s.
+            ui.set_blinking((t % 3.4) / 3.4 < 0.045);
+            // Typewriter: reveal the current line at the set speed.
+            if let (Ok(full), Ok(mut reveal)) = (shell.full_line.lock(), shell.reveal.lock()) {
+                let total = full.chars().count();
+                if *reveal < total {
+                    let step = shell
+                        .settings
+                        .lock()
+                        .map(|s| s.chars_per_tick())
+                        .unwrap_or(3);
+                    *reveal = (*reveal + step).min(total);
+                    ui.set_line(full.chars().take(*reveal).collect::<String>().into());
+                }
+            }
+        });
+    }
+
+    // ---- screen flow ----
+
+    {
+        let weak = ui.as_weak();
+        ui.on_ident_skip(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            if ui.get_screen() == SCREEN_IDENT {
+                ui.set_screen(SCREEN_TITLE);
+            }
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_new_game(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            if let Ok(mut game) = shell.game.lock() {
+                *game = Game::new();
+            }
+            refresh(&ui, &shell);
+            pump(&shell);
+            scene_enter(&shell);
+            set_line(
+                &ui,
+                &shell,
+                Speaker::Solenne,
+                "The moonwell, again. She is already here — I can feel the ink drying.",
+            );
+            shell.autosave();
+            scan_slots(&ui, &shell);
+            ui.set_screen(SCREEN_SCENE);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_open_slots(move |mode| {
+            let Some(ui) = weak.upgrade() else { return };
+            if let Ok(mut m) = shell.slots_mode.lock() {
+                *m = mode;
+            }
+            if let Ok(mut f) = shell.slots_from.lock() {
+                *f = ui.get_screen();
+            }
+            ui.set_slots_mode(mode);
+            ui.set_slot_status("".into());
+            scan_slots(&ui, &shell);
+            ui.set_screen(SCREEN_SLOTS);
+        });
+    }
+
+    {
+        let weak = ui.as_weak();
+        let shell = Arc::clone(&shell);
+        ui.on_slots_back(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            let from = shell.slots_from.lock().map(|f| *f).unwrap_or(SCREEN_TITLE);
+            ui.set_screen(from);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_pick_slot(move |index| {
+            let Some(ui) = weak.upgrade() else { return };
+            let slot = index + 1;
+            let mode = shell.slots_mode.lock().map(|m| *m).unwrap_or(SLOTS_LOAD);
+            if mode == SLOTS_SAVE {
+                shell.write_slot(slot);
+                scan_slots(&ui, &shell);
+                let summary = shell
+                    .read_slot(slot)
+                    .map(|g| {
+                        format!(
+                            "Saved — Day {} · {} clause(s) in force.",
+                            g.day(),
+                            g.live_clause_count()
+                        )
+                    })
+                    .unwrap_or_else(|| "Save failed.".to_string());
+                ui.set_slot_status(summary.into());
+            } else if let Some(loaded) = shell.read_slot(slot) {
+                let day = loaded.day();
+                if let Ok(mut game) = shell.game.lock() {
+                    *game = loaded;
+                }
+                refresh(&ui, &shell);
+                pump(&shell);
+                scene_enter(&shell);
+                set_line(
+                    &ui,
+                    &shell,
+                    Speaker::Solenne,
+                    &format!("Day {day} — the night resumes where the ink dried."),
+                );
+                ui.set_screen(SCREEN_SCENE);
+            } else {
+                ui.set_slot_status("That slot is empty.".into());
+            }
+        });
+    }
+
+    {
+        let weak = ui.as_weak();
+        ui.on_open_options(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            ui.set_screen(SCREEN_OPTIONS);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_options_back(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            // Harvest the panel: the options take effect as it
+            // closes, and persist beside the slots.
+            if let Ok(mut s) = shell.settings.lock() {
+                s.master = ui.get_master_vol().round() as i32;
+                s.bgm = ui.get_bgm_vol().round() as i32;
+                s.voice = ui.get_voice_vol().round() as i32;
+                s.text_speed = ui.get_text_speed();
+                s.autosave = ui.get_opt_autosave();
+                s.adult = ui.get_opt_adult();
+                s.save(&shell.settings_path());
+            }
+            if !ui.get_opt_adult() {
+                ui.set_card_open(false);
+            }
+            refresh(&ui, &shell);
+            ui.set_screen(SCREEN_TITLE);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_title_return(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            scan_slots(&ui, &shell);
+            ui.set_screen(SCREEN_TITLE);
+        });
+    }
+
+    // ---- scene input ----
+
+    {
+        let touch = Arc::clone(&touch);
+        ui.on_hold_changed(move |pressed| {
+            if let Ok(mut tc) = touch.lock() {
+                tc.holding = pressed;
+                if pressed {
+                    tc.press_started = Some(Instant::now());
+                } else if let Some(since) = tc.press_started.take() {
+                    tc.last_hold = Some((Instant::now(), since.elapsed()));
+                }
+            }
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let touch = Arc::clone(&touch);
+        let weak = ui.as_weak();
+        ui.on_tapped(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            // A press-and-hold is a trance, not a tap: swallow the
+            // click a long hold produces when the finger lifts. The
+            // trance level is the ordering-proof witness — the click
+            // can be dispatched before the held-change callback that
+            // records the hold, but it cannot precede the deepening.
+            if ui.get_trance() > 0.15 {
+                return;
+            }
+            if let Ok(mut tc) = touch.lock() {
+                if let Some((ended, held_for)) = tc.last_hold {
+                    if ended.elapsed() < Duration::from_millis(400)
+                        && held_for > Duration::from_millis(600)
+                    {
+                        tc.last_hold = None;
+                        return;
+                    }
+                }
+            }
+            let Ok(mut g) = shell.game.lock() else { return };
+            let (speaker, line) = g.tap();
+            drop(g);
+            set_line(&ui, &shell, speaker, line);
+            refresh(&ui, &shell);
+            pump(&shell);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_rest(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            let day = if let Ok(mut g) = shell.game.lock() {
+                g.rest();
+                g.day()
+            } else {
+                return;
+            };
+            set_line(
+                &ui,
+                &shell,
+                Speaker::Solenne,
+                &format!(
+                    "Day {day}. I rested at the well's edge — she let me. That worries me more."
+                ),
+            );
+            refresh(&ui, &shell);
+            pump(&shell);
+            shell.autosave();
+            scan_slots(&ui, &shell);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_sign(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            let result = shell.game.lock().map(|mut g| g.sign());
+            match result {
+                Ok(Ok(label)) => set_line(
+                    &ui,
+                    &shell,
+                    Speaker::Solenne,
+                    &format!("Signed. {label} is law now — her law, written in my hand."),
+                ),
+                Ok(Err(e)) => set_line(&ui, &shell, Speaker::Solenne, &format!("{e}")),
+                Err(_) => return,
+            }
+            ui.set_card_open(false);
+            refresh(&ui, &shell);
+            pump(&shell);
+            shell.autosave();
+            scan_slots(&ui, &shell);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_veto(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            let result = shell.game.lock().map(|mut g| g.veto());
+            match result {
+                Ok(Ok(())) => set_line(
+                    &ui,
+                    &shell,
+                    Speaker::Solenne,
+                    "No. — The word costs me, and buys me. She withdraws… to ask again.",
+                ),
+                Ok(Err(e)) => set_line(&ui, &shell, Speaker::Solenne, &format!("{e}")),
+                Err(_) => return,
+            }
+            ui.set_card_open(false);
+            refresh(&ui, &shell);
+            pump(&shell);
+            shell.autosave();
+            scan_slots(&ui, &shell);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_strike(move |index| {
+            let Some(ui) = weak.upgrade() else { return };
+            let result = shell.game.lock().map(|mut g| g.strike(index as usize));
+            match result {
+                Ok(Ok(())) => set_line(
+                    &ui,
+                    &shell,
+                    Speaker::Solenne,
+                    "Struck. The ink lifts like it was never sworn — read the numbers now.",
+                ),
+                Ok(Err(e)) => set_line(&ui, &shell, Speaker::Solenne, &format!("{e}")),
+                Err(_) => return,
+            }
+            refresh(&ui, &shell);
+            pump(&shell);
+            shell.autosave();
+            scan_slots(&ui, &shell);
+        });
+    }
+
+    // ---- the Body & Tracks wheel verbs ----
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_practice(move |index| {
+            let Some(ui) = weak.upgrade() else { return };
+            let Some(track) = Track::ALL.get(index as usize).copied() else {
+                return;
+            };
+            let result = shell.game.lock().map(|mut g| g.practice(track));
+            match result {
+                Ok(Ok(vented)) => set_line(
+                    &ui,
+                    &shell,
+                    Speaker::Solenne,
+                    &format!(
+                        "{} — the {} path breathes out. {vented} of pressure, gone the only way it goes.",
+                        track.act_name(),
+                        track.name()
+                    ),
+                ),
+                Ok(Err(e)) => set_line(&ui, &shell, Speaker::Solenne, &format!("{e}")),
+                Err(_) => return,
+            }
+            refresh(&ui, &shell);
+            pump(&shell);
+            shell.autosave();
+            scan_slots(&ui, &shell);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_invest(move |index| {
+            let Some(ui) = weak.upgrade() else { return };
+            let Some(track) = Track::ALL.get(index as usize).copied() else {
+                return;
+            };
+            let result = shell.game.lock().map(|mut g| g.invest(track));
+            match result {
+                Ok(Ok(())) => set_line(
+                    &ui,
+                    &shell,
+                    Speaker::Solenne,
+                    &format!(
+                        "Invested in the {} path. Lust spent is marks written — the ledger remembers what the act was.",
+                        track.name()
+                    ),
+                ),
+                Ok(Err(e)) => set_line(&ui, &shell, Speaker::Solenne, &format!("{e}")),
+                Err(_) => return,
+            }
+            refresh(&ui, &shell);
+            pump(&shell);
+            shell.autosave();
+            scan_slots(&ui, &shell);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_purify(move |index| {
+            let Some(ui) = weak.upgrade() else { return };
+            let Some(track) = Track::ALL.get(index as usize).copied() else {
+                return;
+            };
+            let result = shell.game.lock().map(|mut g| g.purify(track));
+            match result {
+                Ok(Ok(burned)) => set_line(
+                    &ui,
+                    &shell,
+                    Speaker::Solenne,
+                    &format!(
+                        "Purified: {burned} marks burned off the {} ledger. The need stays — purification is not relief.",
+                        track.name()
+                    ),
+                ),
+                Ok(Err(e)) => set_line(&ui, &shell, Speaker::Solenne, &format!("{e}")),
+                Err(_) => return,
+            }
+            refresh(&ui, &shell);
+            pump(&shell);
+            shell.autosave();
+            scan_slots(&ui, &shell);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_reswear(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            let result = shell.game.lock().map(|mut g| g.reswear());
+            match result {
+                Ok(Ok(())) => set_line(
+                    &ui,
+                    &shell,
+                    Speaker::Solenne,
+                    "Sworn again. The church charged double, and she paid it gladly.",
+                ),
+                Ok(Err(e)) => set_line(&ui, &shell, Speaker::Solenne, &format!("{e}")),
+                Err(_) => return,
+            }
+            refresh(&ui, &shell);
+            pump(&shell);
+            shell.autosave();
+            scan_slots(&ui, &shell);
+        });
+    }
+
+    let result = ui.run();
+    drop(timer);
+    result
+}
+
+/// Android entry point (NativeActivity). The activity loads this
+/// library and calls `android_main`; Slint's backend owns the
+/// window from there. Save slots and options live in the app's
+/// private data path.
+///
+/// The item-level allow is the crate's one unsafe surface: the FFI
+/// entry point itself. In edition 2024 the `unsafe_code` lint also
+/// covers the `#[unsafe(no_mangle)]` attribute that exports it.
+#[cfg(target_os = "android")]
+#[allow(unsafe_code)]
+#[unsafe(no_mangle)]
+fn android_main(app: slint::android::AndroidApp) {
+    let data_dir = app
+        .internal_data_path()
+        .unwrap_or_else(|| PathBuf::from("/data/local/tmp/moondeep"));
+    slint::android::init(app).expect("slint android backend init");
+    let _ = run(data_dir);
+}

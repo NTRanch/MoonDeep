@@ -1,0 +1,18 @@
+[package]
+name = "moondeep-slint"
+version = "0.2.0"
+edition = "2024"
+license = "BSD-2-Clause"
+rust-version = "1.87"
+description = "MoonDeep — the moonwell negotiation as a Slint Android shell over a pure-Rust state machine: the contracts grammar (§12) on the merged economy (§13), the five conditioning tracks (§15), Umbra's conditioning pressure (§16), and the Untouched vow. Version line continues the Bevy demo's (0.1.0 → 0.2.0, Decision 9)."
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+slint = { version = "=1.19.1", features = ["backend-android-activity-06"] }
+
+[build-dependencies]
+slint-build = "=1.19.1"
