@@ -70,6 +70,51 @@ rite-keepers (design-setting.md, design-conditioning-
 tracks.md) — are not members' classes and are not
 changed.
 
+**Personality and energy 2026-11-27 05:45 PT (Owner
+ruling; this note governs the party's registers in §1
+and the delivery of §§7, 8, 11, 12).** On the five
+candidate portraits ("they all look too serious,
+unhappy"), the Owner rules the whole party's energy
+**upbeat**: no member of this cast reads serious or
+unhappy as a resting register. §1's personality specs
+are amended under this note, one per member:
+**Wrenna** is nurturing and clumsy, with a
+lucky-lecher lure — she keeps accidentally ending up
+in lewd situations (trips, slips, wardrobe accidents
+that land her in compromising positions), played as
+her oblivious misfortune, never as her intent.
+**Petra** is nerdy and lasciviously experimental —
+the lab-brain whose experiments keep turning erotic;
+curiosity first, propriety a distant second. **Sable**
+is boisterous, big-energy — and comedically easy to
+arouse and fluster; the loud confidence collapses
+into a flustered wreck at a touch or a word.
+**Tamsin** is a hippie, good-vibes druid who
+genuinely enjoys natural mind-altering substances —
+her own grown herbs and preparations, in-world and
+natural — as part of her pleasure and relaxation;
+mellow, unhurried, sensory. **Vesper** is absurdly
+strong — strength, not mass; the 05:32 PT body canon
+stands — and loves all cute and moe things with
+total sincerity; that cute-struck energy converts
+into physically impressive sex acts with her
+partner, feats of strength in bed powered by
+adoration. Kink tracks, affinities, hidden-desire
+lines, instigator structures (§7), bench machinery
+(§8), join order (§11), and dream-scene structures
+and kink wording (§12) do **not** change. What
+changes is register: §1's personality paragraphs
+and art-direction briefs are rewritten under this
+note, and delivery notes are added to §§7, 8, 11,
+and 12 — delivery only, never the kink wording or
+the scene structures. Where earlier prose in this
+doc was written in a solemn register (§3's arcs
+included), its structures stand and its delivery
+reads in the amended registers. Every textual
+change is itemized in the lane record
+(~/workspace/moondeep-personality-20261127/
+RECORD.md) for the Owner's confirmation.
+
 **Standing laws this doc is written under.**
 
 - **Decision 2 stands.** Clause subjects in v1 are Solenne
@@ -137,12 +182,32 @@ milk and herbs in every scene she is in; the art
 direction should treat that as her signature the way
 rope-marks are the Bondage track's.
 
-**Personality.** Warm, unembarrassed, professionally
+**Personality.** Nurturing and clumsy, and upbeat past
+the point of sense: warm, unembarrassed, professionally
 matter-of-fact about bodies — the one member who can say
 any anatomical word in the game without the register
-changing. Her humour is the infirmary's humour. She joined the
-party because Solenne's expedition needed a white mage
-and she asked to be it, twice.
+changing — and constitutionally incapable of crossing a
+room without incident. She has a **lucky lecher lure**:
+she keeps accidentally ending up in lewd situations —
+tripping over her own hem into someone's lap, slipping
+on wet infirmary stone and landing bare and tangled, a
+sash catching and undoing itself at the exact wrong
+moment, a dropped tray recovered from a position nobody
+planned. It is played always as her oblivious
+misfortune, never as her intent: she does not notice
+what the room noticed, apologises to the furniture, and
+carries on fussing over whoever she landed on. Her
+humour is the infirmary's humour. She joined the party
+because Solenne's expedition needed a white mage and
+she asked to be it, twice — the second time from the
+floor, where she had just fallen.
+
+**Expression/energy brief (art direction).** Resting
+register: bright, warm, mid-smile, cheeks quick to
+colour; expressions run to cheerful fussing, oblivious
+surprise, and delighted relief. Poses are caught
+mid-motion — mid-trip, mid-spill, mid-rescue, arms full
+of supplies — never posed, never solemn.
 
 **Support function.** White magic, in three forms:
 restorative spells and dressings (the standard heal),
@@ -185,11 +250,28 @@ clothes that she keeps immaculate in conditions that
 defeat everyone else's. Her posture is squared, braced,
 braced *for orders she gives herself*.
 
-**Personality.** Dry, exact, funny in the way of people
-who run things. She manages the camp, the coin, the
-rations, the roster; the party's domestic order is her
-authorship and she is proud of it in the open. Nothing in
-her reads as submissive. That is the point of her.
+**Personality.** Nerdy and lasciviously experimental —
+the camp's lab-brain, and the lab keeps winning. Dry,
+exact, funny in the way of people who run things, yes:
+she manages the camp, the coin, the rations, the roster,
+and the party's domestic order is her authorship, worn
+proudly in the open. But every system she builds drifts
+toward the same research question. Her tonics get tested
+for side effects she then *studies*; her massage
+protocols, her sleep draughts, her fitting sessions for
+new gear all run a little long and a little close, and
+are written up afterward in the formula-ledger in
+flawless experimental notation. Curiosity first,
+propriety a distant second — she is never leering, she
+is *measuring*, and the measuring is the tell. Nothing
+in her reads as submissive. That is the point of her.
+
+**Expression/energy brief (art direction).** Resting
+register: bright-eyed curiosity, head tipped, the grin
+of a hypothesis working; expressions run to delighted
+concentration and wicked note-taking satisfaction.
+Never stern, never bored: if she is looking at
+something, she is wondering what it does.
 
 **Support function.** The camp economy, worked as
 alchemy: brewed buffs — tonics, elixirs, and field
@@ -223,23 +305,44 @@ nothing.
 
 ### 1.3 Sable — Brainwashed — the black mage
 
-**Appearance.** Early twenties, slight and still,
-lean-athletic under the stillness, with a spellcaster's
-posture: chin level, hands folded, a voice the design
-should treat as a physical feature — low, even, trained
-first to carry a chapel and now to carry incantation.
+**Appearance.** Early twenties, slight and rarely
+still, lean-athletic under the motion, with a
+spellcaster's posture she keeps striking and abandoning:
+chin up, hands in the air mid-declaration, a voice the
+design should treat as a physical feature — big,
+carrying, trained first to fill a chapel and now to
+carry incantation, and audible two rooms away when she
+is excited, which is often.
 Her hair is worn loose, the one vanity she allows
 herself, and she touches it when she is listening,
 which is most of the time. Her black mage's garb is
 dark, functional, and fairly form-fitting — cut for
 casting, not ceremony.
 
-**Personality.** Serene on the surface and gently funny
-underneath, the party's confessor-by-default: everyone
-tells Sable things, because Sable listens the way the
-order taught her to — without answering. She sings the
-offices, keeps the party's morale the way Petra keeps its
-coin, and never, ever talks about herself.
+**Personality.** Boisterous — the loudest laugh in any
+camp, big-energy, big declarations, a black mage who
+announces her spells, her opinions, and her entrances
+at the same volume. And comedically easy to arouse and
+fluster: the confidence is real and it is load-bearing,
+and one touch, one word, one look held a breath too long
+collapses it entirely — voice climbing, hands
+fluttering, the great mage reduced to a flustered wreck
+mid-sentence, which only makes her louder when she
+recovers. Everyone still tells Sable things: her warmth
+is a bonfire, not a candle, and people confess to a
+bonfire the way they confess to a friend who will
+absolutely react. She sings the offices like she is
+headlining them, keeps the party's morale the way Petra
+keeps its coin, and talks about herself constantly — at
+length, with gestures — while somehow never once saying
+the true thing.
+
+**Expression/energy brief (art direction).** Two
+registers, both hers, switching on a word: at rest, the
+big grin — mid-declaration, mid-laugh, volume visible
+in the pose; flustered, wide eyes, hands up, composure
+entirely gone. Never serene, never still, never
+downcast.
 
 **Support function.** Black magic, in three forms:
 elemental burst damage (the party's ranged offence),
@@ -285,11 +388,28 @@ stillness is comfortable to watch. Her hands are never
 idle except when she makes them be, which she does,
 visibly, as a discipline.
 
-**Personality.** Blunt, loyal, dry to the point of
-rudeness and then past it into comedy. She is the party's
-guard and knows it is also her cage: the druid is the
-one who never sleeps first, never leaves her ground,
-never gets to be the one who is kept safe.
+**Personality.** A hippie in a guard's job: good-vibes
+to the bone, mellow, unhurried, sensory — loyal past
+reason, and blunt only in the way of people too relaxed
+to dress a thing up. She genuinely enjoys natural
+mind-altering substances — her own grown herbs and
+preparations, smoked, brewed, and steeped, all of them
+hers and all of them of the valley — as part of her
+pleasure and her relaxation, at rest and off the watch,
+and she shares them the way she shares everything:
+without ceremony, with a running commentary on what the
+light is doing. She is the party's guard and knows it
+is also her cage: the druid is the one who never sleeps
+first, never leaves her ground, never gets to be the
+one who is kept safe — which is exactly why her
+off-hours softness matters to her, and why she guards
+it as faithfully as the wall.
+
+**Expression/energy brief (art direction).** Resting
+register: mellow half-smile, heavy-lidded contentment,
+shoulders down; poses unhurried and tactile — fingers
+in leaves, face turned to sun or smoke. Tense only on
+post, and the contrast is the point.
 
 **Support function.** Tank and control: she holds ground
 the way the Anchorhold holds it (a positional ward of
@@ -324,9 +444,12 @@ surfaces this; it installs nothing.
 
 ### 1.5 Vesper — Breeding — the knight
 
-**Appearance.** Mid-twenties, severe and beautiful in
-the shrine's formal register: the most built of the
-five — athletic, strong-shouldered, a swordswoman's
+**Appearance.** Mid-twenties, beautiful in the
+shrine's formal register — formal, that is, until
+something small and cute crosses her path and the
+severity comes off her like a dropped shield: the most
+built of the five — athletic, strong-shouldered, a
+swordswoman's
 frame, and still not beefy: dark hair dressed high,
 the fertility office's sash over fitted knight's kit —
 mail and plate cut close, functional, fairly
@@ -336,12 +459,39 @@ like someone officiating even when she is walking to
 lunch, and the other four tease her for it with the ease
 of long familiarity.
 
-**Personality.** Precise, devout, and privately furious —
-the office's rising star, trusted with the liturgy,
+**Personality.** Absurdly strong and absurdly
+soft-hearted, in that order and at the same time. The
+strength is a plain fact of her: she hauls consecrated
+stones one-handed, carries two people's kit without
+noticing, once bent a portcullis bar straight in an
+emergency and apologised to it — strength, not mass
+(the 05:32 PT body canon stands: the most built of the
+five, not beefy) — and Vesper herself treats it as
+unremarkable. What undoes her, totally and sincerely,
+is cute things: small animals, small charms, small
+gestures, moe in any form the world offers it — her
+voice goes soft, her hands come up, the office's rising
+star is gone and a girl in love with the world's
+smallest things is standing in her armour. She is
+precise and devout besides: trusted with the liturgy,
 permitted everything except the thing the liturgy is
-about. She believes in the rite with her whole heart.
-That is not in tension with her kink; it is her kink's
-engine.
+about, and she believes in the rite with her whole
+heart. That is not in tension with her kink; it is her
+kink's engine — and in bed the two halves of her meet:
+the adoration she pours on everything cute pours onto
+her partner, and it comes out as feats of strength — a
+partner lifted, held, turned, kept aloft and utterly
+attended to, physically impressive sex acts powered
+entirely by how precious she finds the person in her
+arms.
+
+**Expression/energy brief (art direction).** Resting
+register: earnest brightness, easily delighted, smile
+quick and unguarded; poses pair a knight's formal
+bearing with cute-struck softness — hands clasped at
+something small — and her strength is shown casually,
+in effortless carries and one-handed lifts, never in
+bulk.
 
 **Support function.** Frontline damage and blessing
 craft: blade-work as rite (the office's martial liturgy,
@@ -1078,6 +1228,29 @@ instigator face).**
   no longer only a door Umbra opens; she is a practitioner
   Umbra points.
 
+**Delivery note 2026-11-27 05:45 PT (Owner ruling;
+§1's personality amendment).** The practices below
+stand as written; their *delivery* is in each member's
+amended register (§1). Wrenna's milking sessions are
+punctuated by her lure — spilled milk, a caught sash,
+the white mage ending a procedure tangled and bared
+and apologising to the equipment while her hands never
+lose their rhythm. Petra's keeping is experimental:
+she invents protocols, tests variations on Solenne,
+and takes notes with a researcher's delight — every
+order is also a hypothesis. Sable's talk-down is
+delivered loud-to-soft: the boisterous voice dropping
+into the trained register is the scene's audible tell,
+and she flusters visibly whenever Solenne answers her
+in kind — the emptying cuts both ways, and the scene
+may show it. Tamsin's bindings are worked mellow and
+unhurried, sensory, vine by vine, with a running
+murmur of commentary. Vesper's officiation keeps
+breaking into delight — and her strength is in the
+handling: Solenne is lifted, positioned, and held by
+the knight as if she weighed nothing, the rite
+conducted on a body Vesper carries through it.
+
 ### 7.1 Wrenna — Dairy — she milks her
 
 Wrenna's instigator practice is the milking itself, done
@@ -1260,6 +1433,22 @@ own domain, by her own desire. Its shapes, per member:
   her at camp: the knight collecting the
   officiation she was owed, with the shrine's grammar
   entire.
+
+**Delivery note 2026-11-27 05:45 PT (Owner ruling;
+§1's personality amendment).** Recompense arrives in
+the collector's register (§1): Wrenna's overdue
+milking is a cascade of fussing and accidents she
+sails through oblivious; Petra's rota comes with a
+new experimental protocol attached, purely for
+research; Sable's private rite is announced at full
+volume for days beforehand — she cannot build
+suspense, only volume — and the telegraphing below
+reads inverted on her: where the others stop asking,
+the boisterous one *going quiet* at rest is the sign
+her gauge is climbing; Tamsin's drill is called in
+her mellowest voice and worked at leaf-pace; Vesper's
+rite is conducted with a knight's full strength in
+the handling and a girl's full delight in the vessel.
 
 **Caps.** Recompense targets **Solenne only**, in the
 **member's own domain only** — no member collects in
@@ -2097,6 +2286,22 @@ keyed to system complexity, gentlest lesson first:
 | Sable | Body | **The subtle feeds**: witness pressure (§2.1), the voice-and-trance register, seduction recon — the least mechanical track arrives when the player can read quiet systems |
 | Vesper | World | **Rites and blessings**: blessing craft, sanctified ground, the Breeding endgame — the knight arrives when rites matter |
 
+**Delivery note 2026-11-27 05:45 PT (Owner ruling;
+§1's personality amendment).** Join scenes play in
+the joiner's register (§1): Wrenna's presence in the
+start pair means the player's first hour includes her
+lure at full strength — she will have fallen into,
+onto, or out of something before the first rest.
+Petra joins mid-experiment and explains it at length.
+Tamsin's arrival is the calmest event of her chapter.
+Sable's row above names her *systems* quiet — the
+systems are quiet; her delivery of them is the
+loudest in the game, and the Body chapter's lesson
+lands at volume. Vesper arrives carrying the rite
+office's furniture one-handed, and loses her
+composure entirely over something small in the camp
+within the hour.
+
 **Called is not joined.** §9.1 and §10.1 already
 establish that the call gathered all five to the
 valley before the game opens. Joining is the second
@@ -2252,6 +2457,34 @@ scene's structure, beat order, and kink wording intent
 stand exactly as ruled at 04:52 PT, and each swap is
 itemized in the lane record for the Owner's
 confirmation.
+
+**Delivery note 2026-11-27 05:45 PT (Owner ruling;
+§1's personality amendment).** The scenes below stand
+entire — structure, beat order, questions, kink
+wording — and are *delivered* in each girl's amended
+register (§1). Wrenna's dream opens in her lure's
+grammar: she trips, in her own infirmary, into the
+occupied bed, and is laid in it still apologising.
+Petra's dream is played as her delight at being
+out-experimented — the auditor at her table is
+running a protocol on *her*, and some part of her is
+taking notes to the end. Sable arrives in her dream
+at full volume, and the voice flusters her down
+register by register; the player reads the emptying
+beginning in the collapse of the noise. Tamsin's
+dream is sensory and unhurried, her own preparations
+present in its texture — smoke on the post, the dead
+hour gone soft at the edges — and her relief arrives
+at leaf-pace. Vesper's dream keeps breaking on small
+beautiful things in the rite chamber, and her
+strength is in the handling throughout: vessels,
+furniture, and finally the vessel herself, all moved
+like things that weigh nothing. The waking beats
+stand as authored — chart, column, secret, doubled
+watch, register entry — each now played in her upbeat
+key: none of the five wakes unhappy; they wake
+*alight*, and the comedy and the hunger are the same
+flame.
 
 **Ruling.** Owner, 2026-11-27 04:52 PT: "have it for
 moondeep that the first night for each of the party
