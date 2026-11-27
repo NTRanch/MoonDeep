@@ -379,7 +379,7 @@ law outranks the grammar.
 
 | System | Direction | Shared data and owner |
 |---|---|---|
-| `depth` | Both | Depth tiers gate proposer pools and Umbra's initiation rights (existing rules); a tier's named trigger can be *bound* to a clause via CONTRACT_EVENT (the tracks doc §4.5 bound triggers become clause triggers); Depth-session discounts can be clause obligations (RESOURCE/META). Owner: `depth` owns tiers and triggers; `contracts` owns their ledger representation |
+| `depth` | Both | Depth tiers gate proposer pools and Umbra's initiation rights (existing rules); a tier's named trigger can be *bound* to a clause via CONTRACT_EVENT (the tracks doc §4.6 bound triggers become clause triggers); Depth-session discounts can be clause obligations (RESOURCE/META). Owner: `depth` owns tiers and triggers; `contracts` owns their ledger representation |
 | `conditioning` / `tracks` | contracts → tracks | TRACK_GAIN is the only clause write into conditioning; rate classes are the tracks doc's numbers (4/7/10), multiplied by subspace ×1.5 and Depth ×(1 + 0.25 × tier) in the tracks doc's documented order — `contracts` never re-implements the multipliers |
 | `craving` | Both | Craving-overdue is a STATE_RECEIVED trigger; satisfying a craving through a clause-negotiated service resets the period exactly as a session does (tracks doc §3) |
 | `battle` | Both | Battle contexts fire clauses; clause-sourced entries join the disobedience table alongside craving-sourced ones and are cited by § in the battle log; ABILITY obligations modify verbs the battle module owns — `battle` validates, `contracts` proposes |
@@ -862,13 +862,16 @@ sensation, exhibition, submission, and their kin — and
 defers the fixed track set to registry discipline at
 authoring time. The registry of record
 (design-conditioning-tracks.md §4, which this doc defers to
-throughout) fixes four paths: the **Dairy** track, the
-**Slave** track, the **Doll** track, and the **Bondage**
-track. Dairy is §14, the
+throughout) fixes five paths: the **Dairy** track, the
+**Slave** track, the **Doll** track, the **Bondage**
+track, and the **Breeding** track. Dairy is §14, the
 worked exemplar, and is not repeated here. This section
-covers Slave (§15.2), Doll (§15.3), and Bondage (§15.7 —
+covers Slave (§15.2), Doll (§15.3), Bondage (§15.7 —
 admitted from the shelf by Owner ruling, 2026-11-27
-00:48 PT). The tracks doc's
+00:48 PT), and Breeding (§15.8 — admitted by Owner
+ruling, 2026-11-27 01:03 PT; never a shelf candidate,
+it enters on its hidden-desire line directly, as
+§15.4's test requires of any path). The tracks doc's
 remaining shelf candidates (its §4.6 — Oral, Exhibition,
 Feet) are not yet paths: each waits for its own per-heroine
 hidden-desire line, and §15.4 states what the pattern will
@@ -1071,6 +1074,14 @@ spec beside the other tracks, its dynamics at §15.7 below.
 It is struck from the shelf this section keeps: the shelf
 is now Oral, Exhibition, Feet, and any later candidate.
 
+A second path has been admitted since, by the other door:
+**Breeding**, by Owner ruling (2026-11-27 01:03 PT).
+Breeding was never on the shelf, so nothing is struck for
+it: it was proposed as a new candidate and carried straight
+through the test — hidden-desire line first (tracks doc
+§4.5), dynamics at §15.8 below. The shelf is unchanged:
+Oral, Exhibition, Feet, and any later candidate.
+
 ### 15.5 Open tuning — undecided, labelled as such
 
 Tuning for §15 as a whole. Its design-shape questions were
@@ -1272,6 +1283,232 @@ this track's need curve and cap, endurance and depth step
 sizes, and the knot sequence's timing windows — fixed when
 its content is authored, not invented here.
 
+### 15.8 The Breeding track — filled, and the quickening
+
+**Commission.** Owner, 2026-11-27 01:03 PT: "lets go
+breeding where she'll be driven by lust to be cum into by
+enemies that blesses them massively and she'll become
+'pregnant' with an ethereal nephilim that will spiritually
+appear and give a blessing or lustful event / increase her
+kink path A great deal depending on how many times she let
+herself be cum into that can be, corruption where [Umbra]
+becomes the outer and [Solenne] the inner and brainwashing
+where she and umbra are completely subjugated and she
+becomes blissfully blank as an obedient pleasure doll to
+their owner as a permanent reprieve from all the tough
+decisions and choices she had to make."
+
+Breeding was never a shelf candidate. It enters by the
+other door §15.4 names: proposed whole, carried straight
+through the admission test — the hidden-desire line first,
+at the tracks doc's §4.5 head — and authored here against
+§15.1 as a checklist.
+
+The Breeding track (tracks doc §4.5): the craving to be
+*filled* — to be cum into by enemies, in the field, and to
+carry what they leave in her: an ethereal gestation whose
+completion manifests a nephilim. Its arena is **battle**,
+like Dairy and Doll, and for the same kind of reason
+§15.2's arena is the table: the craving's object is an
+enemy act, and enemies are in battle. Decision 14's dated
+enumeration is left as its record, as §15.7 left it; this
+section defines its own arena up front. At cap outside
+battle she is distracted, per Decision 14, and the state
+waits for the field.
+
+- **Threshold and boon.** At threshold, receptivity
+  becomes something her body knows how to *do*: she can
+  **receive** as an embodied battle action — she presents
+  to an enemy and takes him, and his finishing in her
+  writes a conception (tracks doc §4.5). The boon is this
+  design's honest bargain, and it is stated without
+  softening: **the payout flows to the enemy.** An enemy
+  who finishes in her is **blessed, massively** — healed
+  whole, might and ward raised, fear and charm burned off
+  him: he leaves the act sanctified and stronger than he
+  entered it, for the remainder of the fight, and the
+  party must now fight him that way. What she gets is
+  deferred and stranger: each conception charges the
+  gestation, the only road to the manifestation below. And
+  the craving itself does the drawing — enemies come for
+  her, prefer her, spend their turns reaching her; she is
+  a taunt the whole enemy side answers. This is the cost
+  structure, named as §15.1 names every path's cost: the
+  party fights blessed enemies because she needed them.
+  No other boon in this doc pays the other side. That is
+  what this craving costs, and the track does not pretend
+  the blessing is secretly a benefit to her party in the
+  moment it lands — the benefit is the quickening, and it
+  comes later, or it does not come at all.
+- **Investment.** Two axes, in Decision 15's shape — the
+  feed is proportional to the output actually produced,
+  and investment raises the ceiling, never the per-unit
+  price: **receptivity** — how the need expresses: how
+  readily the receive action is available to her, how
+  strongly enemies prefer her, how early in a fight she
+  can offer; and **vessel depth** — how much each
+  conception advances the gestation, and the magnitude of
+  what the nephilim brings when it comes. Investment
+  deepens both ends of the bargain at once: a deeper
+  vessel is filled more meaningfully and blesses more
+  massively. No spend exempts her from either half.
+- **Need.** Each receiving feeds the need to be filled
+  again — proportionally to the blessing actually
+  bestowed (Decision 15): a massively blessed enemy feeds
+  massive need. The gestation is also a clock inside the
+  need: a charged vessel at high pressure is a body
+  mid-purpose, wanting the purpose finished. Pressure is
+  visible as it builds (Decision 13), and purification
+  slows its accrual without venting it (§15.1's standing
+  law): only being filled vents this pressure — or the
+  manifestation that completes what the fillings started.
+- **Fixation — the presenting.** At cap in battle, fired
+  need consumes her turns in the act itself: she presents
+  to the nearest enemy and the receiving runs to
+  completion — he is blessed, the conception writes —
+  whether or not the player wanted *that* enemy blessed.
+  The fixation spends her positioning as well as her turn:
+  she goes to him, or offers where she stands, on the
+  craving's ground, not the player's. Per the standing
+  law, the presenting consents to nothing: it takes her
+  turns and her place in the formation, not her agreement,
+  and an enemy who takes what the state offers acts under
+  the ordinary battle rules, not under anything the state
+  gives him (§13.6). The framing is becoming, not damage
+  (D-1180): she is not broken by the state; she *wants*
+  it, and the wanting takes the turns. That is the
+  problem, and it is also the point.
+- **Resolution — the quickening rite.** This path's
+  fixation is not its resolution; the gestation is. When
+  the quickening's charge completes (tracks doc §4.5), the
+  manifestation is armed, and it resolves only by the rite
+  completing, at the shrine or an induction site: the
+  player performs the **quickening rite** as a sequence
+  fitted to the act — present the vessel, name the charges
+  in the order they were written (each conception, in the
+  order she let it happen), open the vessel, receive the
+  manifestation. A step out of order does not advance the
+  rite and does not punish; there is no shortcut and no
+  resist roll, as everywhere in §15.1. At the rite's
+  completion the nephilim **spiritually appears** — a
+  manifestation, never a child, never a body, never a
+  party member (the boundary is written at tracks doc
+  §4.5 and binds here) — and bestows one of two gifts:
+  **a blessing** (party-facing: a major boon in the
+  blessing's own register — the Faith reserve refilled,
+  the party warded at gestation scale — or bestowed on a
+  patron at the fertility office, which is the track's
+  gold) or **a lustful event**: a scene in which **her
+  kink path advances a great deal**. The advancement is
+  scaled by the gestation's **conception count** — the
+  more times she let herself be cum into, the greater the
+  advance; the count is the track's ledger and the rite
+  reads it aloud, step by step, before it pays. The
+  advancement lands as marks on her **dominant track**
+  (the tracks doc's §4.6 dominance — which may be Breeding
+  itself): *her* kink path, the one the ledger says is
+  hers, read at the moment of manifestation. It is a
+  mark-write, not a pressure transfer — Decision 16 is
+  untouched, because marks are not pressure.
+- **Vow note.** The boon is not self-play — the act is
+  enemy-sourced by definition — and the vow reads its two
+  halves the way §15.7's note reads Bondage's. The
+  *voluntary* receive action is her choosing, and under
+  the Untouched vow it suspends as a chosen act does
+  (§13.5): she cannot offer herself while the vow holds.
+  What enemies do is not hers: a finisher suffered in
+  battle still writes its conception, still charges the
+  gestation, and feeds Temptation at the double rate
+  (§12.4) — the vow prices the world's route into her; it
+  does not close it.
+
+**The two deep endpoints.** The ruling names two, and
+they are this track's ending flags (tracks doc §4.5). Both
+are corruption endpoints read from the ledger's *pattern*
+(§13.2) — never from a raw conception count, per §7's
+no-count-gating law: the count scales manifestations; it
+does not gate endings. Purification (§13.4) is the
+player's counterplay to both, priced in Faith as
+everywhere: burning Breeding marks down before the pattern
+sets is how a campaign declines these endings, and the
+declining is itself a cost the economy feels.
+
+- **The Inversion — Umbra outer, Solenne inner.** Gated
+  on Breeding dominant *and* Umbra ascendant: sustained
+  breeding corruption carries Control Share (§13.2) past
+  its flip threshold, and the duality **inverts and
+  locks**. Mechanically: the scene grade (art bible §2)
+  defaults to the Umbra register — the minimal dialogue
+  bar becomes the standing register and parchment becomes
+  the exception, surfacing for the paperwork of a life now
+  run from inside; presentation, portrait, and idle are
+  Umbra's; and Solenne takes the position Umbra held —
+  the inner voice, arguing from inside in the parchment
+  register's voice, present at exactly the moments the old
+  Solenne would have surfaced. The person is unchanged as
+  a clause subject — Decision 2 binds the *girl*, and the
+  girl is one person under either presentation. The Faith
+  machinery reads the flip plainly: the battery does not
+  care who holds it — Faith earned under Solenne's
+  discipline stays in the reserve — but the vow is a
+  keeper's act, and its keeper no longer holds the outer
+  life: **the Untouched vow, if held, lapses with the
+  inversion** — not broken by Temptation failure, but
+  ended by the changing of the keeper, its stacks spent
+  into the reserve. Purification rites remain available —
+  they are now Umbra's to choose, at Umbra's prices, in
+  Umbra's scenes, which is most of what the inversion
+  means in play: the same machinery, run by the other
+  tenant, toward the other tenant's ends.
+- **The Reprieve — the subjugation.** Gated on Breeding
+  dominant *and* the Doll track deep (tier 4+): the
+  used-mind trained first, then the vessel filled until
+  the deciding stopped. She and Umbra are **both
+  subjugated** — an owner takes both — and she becomes
+  blissfully blank: an obedient pleasure doll, in the
+  Doll track's endpoint register (tracks doc §4.3: not
+  quiet, not empty — a mind full of service, arousal, and
+  pride in being good at it) with the one thing the Doll
+  track never took now taken too: the choosing itself.
+  The design reads it as the ruling names it — **a
+  permanent reprieve from every decision she ever had to
+  make** — and its root is Bondage's root (tracks doc
+  §4.6): the rope answers *stop deciding* with *someone
+  holds her still*; the subjugation answers it with
+  *someone holds her life*. Mechanically, the agency
+  systems that express every other track **stop firing**:
+  there is no disobedience table, because there is no
+  disobedience — there is obedience; dialogue narrowing
+  completes to its limit state, the offer-and-please
+  family no longer a pressure state but the whole of the
+  surface; Control Share is moot — neither identity holds
+  a share, because the share is *held for her*, by the
+  owner. The vow is neither kept nor broken here — it is
+  moot, a rule for a girl who decided things; Faith still
+  backs her power (the battery is the body's), but rites
+  happen on the schedule she is given. The owner is
+  whoever the campaign's pattern names — a keeper from her
+  tracks' town surfaces, standing where proposers stand
+  (§12.3, §16.5); the design invents no new character for
+  it. And the consent framing is the standing one, stated
+  because this endpoint is the one most easily misread:
+  the subjugation is an *ending*, not a fixation — reached
+  the way endings are reached, by the pattern of a whole
+  campaign of acts the ledger records as hers (D-1180:
+  becoming, not damage). "Fixation never consents"
+  (§15.1) is untouched: no fixation state in this track —
+  or any other — signs her into this. The blankness is
+  not something a state did to her mid-scene; it is where
+  the road she kept choosing ends.
+
+**Open tuning.** Numeric only, under §15.5's discipline:
+the blessing's magnitude and duration, the
+conception-to-charge curve, the manifestation advancement
+per conception, the Inversion's Control Share threshold,
+the Reprieve's pattern thresholds, and the quickening
+rite's sequence windows — fixed when its content is
+authored, not invented here.
+
 ---
 ## 16. Amendment 2026-11-26 22:46 PT — Umbra's conditioning: the corrupter is her
 
@@ -1316,7 +1553,10 @@ harvest round; the cycle's definition is tuning — the
 party-facing outputs of the embodied abilities are a
 limited supply: milk servings (§14.2), the Afterglow's
 benefit (§15.3), service rendered (§15.2), the vigil kept
-(§15.7). What is given
+(§15.7), the nephilim's blessing (§15.8 — the scarcest
+supply in this enumeration: one per completed gestation,
+bestowed where the rite bestows it, and a blessing given
+to one member is not given to another). What is given
 to one member is not given to another.
 
 Each party member carries an **attention condition**: an
@@ -1498,7 +1738,7 @@ discipline as §4:
   telegraphed in Umbra's register (Decision 19; §16.9).**
 
 **Cross-references.** Attention and the boons: §14.2,
-§15.2, §15.3, §15.7. Marks and track composition: §13.2.
+§15.2, §15.3, §15.7, §15.8. Marks and track composition: §13.2.
 Accrual: §13.1, §13.3. Proposers: §5, §13.2; the harvest
 moment: §12.3. The vow split and Temptation: §12.4,
 §13.5. Gain cross-talk: Decision 16 (§15.6). Consent

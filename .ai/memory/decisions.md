@@ -465,3 +465,31 @@
   fixed point she cannot be moved, knocked down, or
   interrupted — restraint turned to the party's fixed
   point. Remaining shelf: Oral, Exhibition, Feet.
+- FIFTH TRACK — BREEDING ADMITTED NEW (2026-11-27
+  01:03 PT): Owner ruling — she is driven by lust to be
+  cum into by enemies, which blesses them massively; she
+  becomes "pregnant" with an ethereal nephilim that
+  manifests at the quickening rite to bestow a blessing
+  or a lustful event advancing her kink path a great
+  deal, scaled by the conception count. Breeding was
+  never a shelf candidate; it enters on Solenne's
+  hidden-desire line (tracks §4.5 head — the vessel kept
+  unused, craved as used; the stop-deciding root shared
+  with Bondage). Spec at docs/design-conditioning-tracks.md
+  §4.5 (Track interactions renumbered §4.6, extension
+  template §4.7), dynamics at docs/design-contracts.md
+  §15.8, authored against the §15.1 six-element pattern:
+  boon = the enemy's blessing + the charged gestation;
+  investment = receptivity / vessel depth; fixation =
+  the presenting (battle); resolution = the quickening
+  rite and the manifestation. The nephilim is a
+  manifestation only — never a child, never a body,
+  never a party member; the boundary is written into
+  §4.5. Two corruption endpoints as the track's ending
+  flags: *The Inversion* (Umbra outer, Solenne inner;
+  vow lapses by the keeper changing) and *The Reprieve*
+  (the subjugation — both identities subjugated,
+  blissfully blank, an obedient pleasure doll to their
+  owner; a permanent reprieve from deciding). §16.2's
+  boon-supply enumeration gains the nephilim's blessing.
+  Remaining shelf: Oral, Exhibition, Feet.

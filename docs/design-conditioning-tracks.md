@@ -168,7 +168,7 @@ matrix stays shippable.
 
 Each spec: the act, what it installs, tier effects, benefits, the craving's
 disobedience act, presentation stages, and the town/NPC surface. Extension
-tracks (§4.6) prove the frame is general: any kink that fits *act → craving
+tracks (§4.7) prove the frame is general: any kink that fits *act → craving
 → economy* can be added without new systems.
 
 ### 4.1 The Dairy Track — breasts → the hucow (studio-specified)
@@ -316,7 +316,7 @@ inside the arrangement, not the arrangement's name.
   the holding so her will can stop performing it and rest
   inside it: restraint she outwardly endures as one more
   discipline and inwardly craves as the one place she is
-  allowed to stop deciding. (Written 2026-11-27 under §4.6's
+  allowed to stop deciding. (Written 2026-11-27 under §4.7's
   rule: no track ships for a heroine before her line exists.)
 - **Acts.** In subspace she practices on herself — wrist and
   ankle ties, a training harness, breath-and-stillness drills
@@ -377,7 +377,127 @@ inside the arrangement, not the arrangement's name.
   without her hands or her leave, and her own rope hangs by
   her own door, for her own asking).
 
-### 4.5 Track interactions
+### 4.5 The Breeding Track — womb → the vessel (Owner-admitted 2026-11-27)
+
+- **Hidden desire — Solenne.** Her order kept the body the
+  way it kept the chapel: swept, ordered, and *unused* —
+  the vessel polished and never filled, purity as a
+  discipline of holding herself in reserve for a purpose
+  that never came. Umbra's version is the purpose arriving
+  from the wrong direction: she wants the vessel *used* —
+  taken in the field by the enemies she was trained to
+  destroy, filled by them, and made to carry what they
+  leave in her. The monastery's discipline turned entirely
+  toward fertility rites: the same body, the same obedience
+  to a function, the function inverted. And underneath it
+  sits the root she shares with the rope (§4.4): to be bred
+  is to stop deciding — the body's purpose decides, and she
+  only has to receive it. (Written 2026-11-27 under §4.7's
+  rule: no track ships for a heroine before her line
+  exists.)
+- **Acts.** In subspace she rehearses receptivity — the
+  fertility liturgy performed alone as drill, presenting
+  practice, belly-pressing and holding what she is given to
+  hold in training; partners are the shrine's rite-keepers
+  and a lover's deliberate attempts. Enemy source — and
+  this track's signature: the enemy source is not residue
+  to be cleansed but the *point*. Grapples and lust
+  finishers that end with an enemy finishing in her,
+  mesmerist sowing attacks: the dungeon does not merely
+  train this craving, it is the craving's preferred
+  supplier, at the full enemy-imprint rate.
+- **What it installs.** The craving to **be filled** — to
+  be cum into, by enemies, in the field. Progression runs
+  sensation first (fullness as a felt state, kin to the
+  Dairy track's), then receptivity (her body presents
+  before her mind has agreed — the disobedience act
+  arriving early), then gestation: the craving gains an
+  object beyond the act itself — not the filling but what
+  the filling *starts*.
+- **The gestation and the conception count.** Each enemy
+  finishing in her is a **conception**, and conceptions are
+  this track's ledger: the **conception count**, written
+  per gestation. Conceptions charge a **gestation** — an
+  ethereal pregnancy, tracked as the **quickening**
+  sub-meter: how charged the vessel is, advanced per
+  conception (contracts §15.8's vessel-depth investment
+  scales the charge). At completion the gestation is
+  *armed*: the manifestation waits on the quickening rite
+  (contracts §15.8), performed at the shrine or an
+  induction site — the pregnancy completes on consecrated
+  ground, never mid-battle.
+- **The nephilim — the boundary, stated plainly.** What
+  she carries is ethereal and spiritual, and what manifests
+  is a **manifestation, not a person**: the nephilim has no
+  body, no childhood, no name of kinship, no dialogue of
+  its own and no will she must answer to. It appears at the
+  rite's completion, it bestows — a blessing, or a lustful
+  event (contracts §15.8) — and it is gone. No system in
+  this design ages it, raises it, fields it as a party
+  member, or gives it a body's needs; her body is never
+  depicted changed by a physical pregnancy — the gestation
+  shows as light (see Presentation), because what she is
+  pregnant with is her own wanting, given a shape bright
+  enough to hand something back.
+- **Economy.** The track pays in *blessing*, and blessing
+  converts to gold at one remove: the shrine's fertility
+  office pays rite-fees when the nephilim's blessing is
+  bestowed on patrons — fields, marriages, voyages blessed
+  at the quickening rite — and enemies who leave her
+  blessed drop sanctified spoils that sell at a premium.
+  Deliberately the least reliable income in the game: it
+  pays in lumps, only when a gestation completes, and the
+  party pays the other half of the price in the field,
+  fighting the blessed men her craving made (contracts
+  §15.8).
+- **Benefits.** Paired stat: VIT (the body as vessel) /
+  LUK (what the manifestation brings is luck-shaped).
+  Skills: **Draw the Eye** (taunt-by-offering, kin to the
+  Slave track's Present — enemies come for her, and hers
+  is the only taunt that is also the craving),
+  **Blessed Ground** (after a conception in a fight, the
+  ground she holds is sanctified: the party is warded
+  while she holds position — the blessing leaks), **The
+  Vessel's Calm** (while a gestation is charged, her Faith
+  reserve rebuilds faster — a vessel at purpose is a
+  battery at rest; contracts §13.4).
+- **Disobedience act.** Presenting — turning and offering
+  herself to the nearest enemy, positioning spent by the
+  craving. At deep tiers: moving to be taken mid-fight, the
+  craving spending not just her turn's command but her
+  place in the formation.
+- **Presentation.** The gestation shows as light, never as
+  a body's change: a faint luminous sigil over the womb
+  that brightens with the quickening's charge, readable
+  through cloth at full charge. Posture stages — early:
+  hands resting low over the womb in idle; set: the
+  presenting stance enters her walk and her portrait gains
+  the far look of a girl listening inward; deep: the sigil
+  worn openly, and the empty ache (this track's analogue
+  of looseness — a manifested or unfilled vessel reads as
+  unspent purpose) in her town idle.
+- **Town surface.** The shrine's fertility office
+  (rite-fees, the quickening rite performed as a service —
+  the craving's table form), the rite-keeper (partner
+  source, and the liturgy's teacher), a sanctified-goods
+  buyer at the market who fences blessed spoils.
+- **Ending flags.** This track's pair breaks the
+  kept-vs-agency-flip shape the other tracks carry: both
+  of Breeding's endings are corruption endpoints, the two
+  deep states the Owner's ruling names, and there is no
+  agency-flip ending for the vessel — what the flips give
+  the other girls (the barn, the house, the loft) this
+  track gives to nobody, because its endings are about who
+  is left inside her, not about what she runs. ***The
+  Inversion*** (Umbra becomes the outer identity and
+  Solenne the inner — the duality flipped and locked;
+  contracts §15.8 carries the mechanics) vs ***The
+  Reprieve*** (the subjugation: she and Umbra both
+  subjugated, blissfully blank, an obedient pleasure doll
+  to their owner — a permanent reprieve from every decision
+  she ever had to make; contracts §15.8).
+
+### 4.6 Track interactions
 
 - **Dominance.** Her highest track is her *dominant* track: it owns the
   majority share of her disobedience table, her deep-tier dialogue
@@ -396,8 +516,32 @@ inside the arrangement, not the arrangement's name.
   learn a *bound* trigger own a remote control for a specific appetite —
   and allies who know it own the antidote (satisfy or soothe her before
   the disobedience table does it for them).
+- **Breeding and Bondage share a root.** Both tracks' hidden
+  desires end at the same place — *stop deciding* — and differ
+  in what answers it: the rope holds her still; the vessel's
+  purpose holds her life. A girl deep in both is a girl two
+  systems are offering the same mercy, and *The Reprieve*
+  (§4.5) is where the two answers meet: it is gated through
+  the Doll track's trained used-mind as much as through
+  either root track (contracts §15.8). The kinship is stated
+  here so that ending's shape is not a surprise.
+- **The nephilim's advancement is a mark-write, not a
+  transfer.** A manifestation writes marks on her dominant
+  track (contracts §15.8) — ordinary ledger entries for acts
+  that were hers (§13.2 of the contracts doc). Pressure
+  stocks still never move between tracks (contracts
+  Decision 16); marks are not pressure, and nothing about
+  the manifestation touches that law.
+- **Dominance and the Inversion.** *The Inversion* (§4.5)
+  is the one ending that reads Control Share as well as the
+  ledger: Breeding dominant is necessary and not sufficient
+  — Umbra must also be ascendant. Contracts §15.8 carries
+  the mechanics; the tracks doc states the shape here
+  because it is dominance, this section's subject, taken to
+  its limit: the dominant track's inner voice stops
+  competing for her and simply *is* her.
 
-### 4.6 Extension template (future tracks)
+### 4.7 Extension template (future tracks)
 
 Any kink that fits the frame slots in with no new systems: **act** (the
 subspace practice), **install** (the craving + its object), **economy**
@@ -419,6 +563,17 @@ shape — *the rope-bunny inversion: escape-artist and
 contortion skills — the track that pays in freedom* — and
 §4.4 keeps the inversion (Slipknot) while ruling the
 craving's object to be the holding, not the escape.
+
+**Admitted new — *Breeding* (Owner ruling, 2026-11-27
+01:03 PT).** Breeding was never a shelf candidate and is
+struck from nothing: it was proposed and admitted in one
+ruling, on Solenne's hidden-desire line at §4.5's head,
+its spec at §4.5, its dynamics at contracts §15.8. It is
+the template's second proof — a kink that fit *act →
+craving → economy* with no new systems, its strangeness (a
+boon that pays the enemy, a pregnancy that is a
+manifestation and never a child) carried entirely by the
+existing pattern.
 
 ---
 
@@ -496,7 +651,7 @@ it's why Temptation has to be felt rather than merely counted.
 ## 6. Surfaces and production notes
 
 - **UI.** One new screen: the **Body & Tracks wheel** — her portrait,
-  four track dials with tier pips, craving clocks, Depth
+  five track dials with tier pips, craving clocks, Depth
   pips, and — only while sworn — the Temptation needle. In combat nothing
   new is drawn: cravings express through the existing Battle-Lust bar and
   disobedience system, which is the point — this system lives inside the
