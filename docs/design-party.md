@@ -632,7 +632,14 @@ Her hair is worn loose, the one vanity she allows
 herself, and she touches it when she is listening,
 which is most of the time. Her black mage's garb is
 dark, functional, and fairly form-fitting — cut for
-casting, not ceremony.
+casting, not ceremony. Over the garb, her
+black mage's hat — wide-brimmed, tall-crowned and
+pointed, black as the robe beneath it — the
+silhouette that announces her a half-second before
+her voice does. *(Amendment 2026-11-27 07:48 PT,
+Owner ruling: Sable's outfit gains the black mage
+hat; struck to her cured portrait the same morning
+— conditioning-pass restrike-1.)*
 
 **Personality.** Boisterous — the loudest laugh in any
 camp, big-energy, big declarations, a black mage who
@@ -752,15 +759,22 @@ installs nothing.
 **Appearance.** Thirtyish, the oldest of the five,
 athletic and solid without hardness — strong the way a
 grown oak is strong, not the way a wall is built:
-scarred at the knuckles, hair bound back in a keeper's
-knot of twisted vine. She wears a druid's field garb —
-greens and browns, functional and fairly form-fitting,
+scarred at the knuckles, hair worn loose in abundant
+curls, with leaves woven through them. She wears a
+druid's field garb — greens and browns, functional and fairly form-fitting,
 never without living vine worked through it — over a
 frame that fills it, and she stands the way Solenne
 stands at vigil — motionless past the point where
 stillness is comfortable to watch. Her hands are never
 idle except when she makes them be, which she does,
-visibly, as a discipline.
+visibly, as a discipline. *(Amendment
+2026-11-27 07:48 PT, Owner ruling: the keeper's
+knot of the earlier text is superseded — Tamsin's
+hair is curly and loose, leaves woven in, no bun;
+her direction is mother-nature Woodstock hippie
+meets sex sherpa: earthy, warm, a guide's
+confidence. Struck to her portrait the same
+morning — conditioning-pass restrike-1.)*
 
 **Personality.** A hippie in a guard's job: good-vibes
 to the bone, mellow, unhurried, sensory — loyal past
