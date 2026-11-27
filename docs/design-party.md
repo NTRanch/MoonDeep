@@ -298,6 +298,12 @@ own terms. Lane record:
 ~/workspace/moondeep-personality-20261127/
 RECORD.md, follow-up section.
 
+**Superseded in scope 2026-11-27 06:51 PT:**
+the exception ruled here is no longer Sable's
+alone — the training generalises party-wide
+(head note below; §12.1). This note stands as
+the ruling that first opened the guard.
+
 **Tamsin's preparations — a light mechanical face
 2026-11-27 06:46 PT (Owner ruling; this note
 governs §1.4 and resolves flag 3 of the
@@ -355,6 +361,61 @@ carry-over is **not** decided by this ruling; it
 is flagged in the lane record as an open
 consequence, with Pax's read on it, for the Owner.
 Lane record: ~/workspace/moondeep-personality-20261127/
+RECORD.md, follow-up section.
+
+*(The flagged consequence is resolved
+2026-11-27 06:51 PT: the Owner rules the
+carry-over DOES generalise — head note below;
+§12.1. Pax's flagged read is overruled. The
+limit stated above stands as this ruling's
+own, answered within the hour by the next.)*
+
+**The training generalises — the dreams teach
+her, and the game teaches the player
+2026-11-27 06:51 PT (Owner ruling; this note
+governs §12.1's guard, §12.3's teaching, and
+§12.6's record).** The Owner resolves the
+consequence flagged at 06:48 PT, in his
+words: *yes the training does generalize
+because umbra is teaching them and the player
+how to interact kink wise with solenne. later
+dreams can go deeper and further but I want
+it to be very clear to ensure the teaching
+the mechanics of how it works are deliberate
+and linked right after the dream sequences.*
+Four things follow. **(1) Carry-over training
+is party-wide.** Every member's dream may
+train, on the 06:48 PT ground: the desires
+are verifiably hers, so nothing foreign is
+installed — Umbra **teaches**; she does not
+plant. Sable is no longer an exception; she
+is the **first and fullest worked example**
+of the general rule, and §12.6 remains its
+fullest staging. Pax's flagged read — that
+the carry-over stays Sable's alone — is
+**overruled**, and is recorded as overruled.
+**(2) The dream has two students.** Umbra
+teaches the girl, on her own body, how to
+interact kink-wise with Solenne — and she
+teaches **the player** the same, through the
+dream and what follows it. **(3) Dream depth
+progresses.** The first-night dream is the
+shallow end; later dreams can go deeper and
+further. **(4) The teaching is linked,
+deliberately, immediately after the dream**
+— §12.3's linkage rule: the mechanics of how
+the interaction works are taught to the
+player right after each dream sequence,
+explicitly tied to what the dream just
+showed; the player is never left to infer
+mechanics from the dream alone. **What does
+not change:** §16.7's waking refusal law
+stands entire — training shapes wanting and
+craft; it never holds a mouth — and the
+no-foreign-desire ground stands: nothing is
+installed in anyone, in any dream, at any
+depth. Lane record:
+~/workspace/moondeep-personality-20261127/
 RECORD.md, follow-up section.
 
 **Standing laws this doc is written under.**
@@ -3230,6 +3291,13 @@ mouth), §12.2's mark mechanics, and §4's open
 ending-depth item, which this ruling does not
 decide.
 
+*(Scope superseded 2026-11-27 06:51 PT: the
+carry-over ruled here is no longer Sable's
+alone — see the generalisation passage below.
+This passage stands as the ruling that first
+opened the guard, and as Sable's ground
+stated in full.)*
+
 **The party-wide ground, and what it does not
 change (Owner ruling 2026-11-27 06:48 PT).** The
 ground this exception stands on — desires
@@ -3246,6 +3314,63 @@ everything further is earned awake under the
 ordinary rules. The general principle names why
 nothing Umbra does is an installation; it does
 not make every dream a training.
+
+*(The conclusion stated here is superseded
+2026-11-27 06:51 PT: the Owner rules the
+exception DOES follow the ground — see the
+generalisation passage below. The ground
+stated here stands entire.)*
+
+**The generalisation — every dream may train
+(Owner ruling 2026-11-27 06:51 PT).** The
+Owner resolves the open consequence flagged
+above, and this passage supersedes the two
+above it in scope: **carry-over training is
+the class's rule, not Sable's exception.**
+Every member's dream may train, and what it
+teaches — disposition and craft, the wanting
+given a practice — **carries into her waking
+life**, exactly as §12.6's staging has it for
+Sable, who stands now as the rule's first and
+fullest worked example rather than its
+exception. The ground is the one stated above
+and it is sufficient: the desires are
+verifiably hers before Umbra speaks, so the
+training works nothing foreign; Umbra
+**teaches**, she does not install. Pax's
+flagged read — permission for the four,
+training for Sable alone — is **overruled**
+by this ruling and is recorded as overruled.
+What the generalisation does **not** touch:
+§16.7's refusal law in waking life (a refusal
+spoken awake binds exactly as it ever did,
+for every member, Sable included; the
+training shapes her wanting and her craft, it
+does not hold her mouth), §12.2's mark
+mechanics, and §4's open ending-depth item.
+The guard's core stands entire, for the class
+and for Solenne: **no dream installs a foreign
+desire in anyone** — what changes is only
+that teaching a girl her own desire's craft
+is not an installation, for any of them.
+
+**Two students, and deepening dreams.** The
+dream teaches **two students at once**: the
+girl, on her own body (§12.3's law of the
+middle), and **the player**, who is being
+taught how to interact kink-wise with Solenne
+through her — §12.3's linkage rule makes the
+player's half deliberate, and immediate. And
+the dreams are **not one depth**: the
+first-night dream is the **shallow end** of a
+progression — later dreams can go **deeper
+and further**, in what they teach and in what
+the teaching carries, under the same ground
+and the same refusal law at every depth.
+(Which later dreams there are, and their
+cadence, are not specified by this ruling;
+they are flagged in the lane record as
+proposal-space, not canon.)
 
 **The middle is the teaching** (§12.3): held inside
 the seduction, Umbra turns the act into instruction —
@@ -3588,6 +3713,36 @@ reckoning; the dreams are where the player is told
 what each path costs by the voice that profits from
 it, and is expected to notice that too.
 
+**The linkage rule — the dream demonstrates;
+the game then teaches (Owner ruling 2026-11-27
+06:51 PT).** The Owner wants this very clear,
+and the design states it as a hard rule, not a
+hope: **the mechanics teaching is deliberate,
+and it is linked immediately after each dream
+sequence.** The dream is a demonstration — the
+player watches Umbra work the interaction on
+the girl, on the pupil's own body, and learns
+it the way the girl does, from inside the
+fiction. That is not enough, and the design
+does not leave it there. **Right after the
+dream sequence ends, the game deliberately
+teaches the player the mechanics of how that
+interaction works** — how her instigation
+engages at the table (§7), how partnering reads
+and answers her (§9), what her track's practice
+does to Solenne (§15) — **explicitly tied, by
+name and by image, to what the dream just
+showed**: this lever is the one Umbra's hands
+were on; this cost is the one her boon-and-bane
+reckoning named. The linkage is authored, not
+emergent: no mechanic a dream demonstrates is
+left for the player to infer from the dream
+alone, and no mechanics teaching floats free of
+a dream that demonstrated it first. The dream
+teaches the girl; the linkage teaches the
+player; the two teachings are one curriculum,
+delivered in that order, every time.
+
 ### 12.4 Wrenna — Dairy — the infirmary, at night
 
 **The dream.** Her own infirmary after the last
@@ -3926,6 +4081,13 @@ re-names the mark as the call's. Blank is named in
 her teaching below as a station on the way — it is
 not reached here, and nothing here reaches it.
 
+**Note 2026-11-27 06:51 PT:** the contrast
+drawn above — Sable taught, the other four
+merely wanting — is superseded: since the
+generalisation (§12.1) every member wakes
+*taught*. This passage stands as the fullest
+statement of what waking taught means.
+
 **The guard, amended for Sable — the record
 (Owner ruling 2026-11-27 06:39 PT).** This passage
 carried, from its authoring at 06:38 PT until this
@@ -3947,6 +4109,18 @@ the other four members the guard stands unchanged,
 and §12.2's ignition vocabulary stands for all
 five, with Sable's exception named as hers at
 §12.1 and here.
+
+**Generalised 2026-11-27 06:51 PT (Owner
+ruling).** Within the hour the guard moved
+again: the Owner rules the training
+**generalises** — every member's dream may
+train, on the same ground this passage records
+for Sable (§12.1's generalisation passage).
+Sable's staging stands unchanged as the rule's
+fullest worked example; what changes is only
+that she is no longer its exception. §16.7's
+refusal law and the no-foreign-desire ground
+are untouched by the generalisation.
 
 **The dream.** The chapel in the one hour it is ever
 empty: after the last office, before the first, the
