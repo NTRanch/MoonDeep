@@ -115,6 +115,33 @@ change is itemized in the lane record
 (~/workspace/moondeep-personality-20261127/
 RECORD.md) for the Owner's confirmation.
 
+**Sable's biography 2026-11-27 05:54 PT (Owner
+ruling; this note governs §1.3's biography and
+resolves two open flags).** The Owner rules Sable's
+backstory: she **started down the liturgy path** —
+the choir and cantor formation in her spec is real —
+but she was **too loud and rambunctious** for it, and
+a **family friend** (unnamed in the ruling, and left
+unnamed here) took her under their wing and turned
+her explosive energy toward **magic**, where she
+**excels**: the competence is canon, not a pose over
+the noise. Her fluster and arousal trigger is named
+by the same ruling: **Acknowledgment** — being
+recognized, praised, seen for what she is and what
+she can do. She performs loudly; being actually
+Acknowledged collapses her. §1.3 gains a Biography
+paragraph under this note, and delivery notes at §7
+and §12 record the lever where those sections touch
+praise and recognition — delivery only; no kink
+wording, scene structure, or D-numbered text
+changes. This ruling **resolves** the
+class-reassignment lane's open questions Q1 and Q2
+(the liturgical register and the §1.3 biography stand
+as her formation, not her class) and the personality
+lane's flag 1 (the biography is re-voiced by ruling).
+Lane record: ~/workspace/moondeep-personality-20261127/
+RECORD.md, follow-up section.
+
 **Standing laws this doc is written under.**
 
 - **Decision 2 stands.** Clause subjects in v1 are Solenne
@@ -337,12 +364,41 @@ keeps its coin, and talks about herself constantly — at
 length, with gestures — while somehow never once saying
 the true thing.
 
+**Biography.** Sable began on the liturgy path:
+choir-raised, formed for the offices, the
+confessional ear trained early. The formation is
+real, and it is hers — it simply did not fit. She
+was too loud and too rambunctious for the chapel's
+quiet: responses sung at declaration volume, laughter
+in the silences, a voice built to fill the building
+and a body that could not sit still inside it.
+Thankfully, a family friend took her under their
+wing and pointed the explosive energy at magic
+instead — and there she **excels**. The big voice
+carries incantation the way it never quite carried
+chant; the restlessness is a caster's tempo; the
+chapel training became the black mage's craft. The
+competence is not a pose stretched over the noise —
+the noise is what the competence sounds like. And
+what undoes her has a name: **Acknowledgment**,
+capital-A, a trait of the girl and not a mood of the
+moment — being recognized, praised, *seen* for what
+she is and what she can do. She performs loudly for
+rooms that applaud the performance; to be
+Acknowledged — thanked for the confessional labor
+she is never thanked for, praised for the true thing
+she never says — collapses the performance entirely,
+into fluster and arousal together. The louder she
+performs, the further the collapse falls.
+
 **Expression/energy brief (art direction).** Two
 registers, both hers, switching on a word: at rest, the
 big grin — mid-declaration, mid-laugh, volume visible
 in the pose; flustered, wide eyes, hands up, composure
 entirely gone. Never serene, never still, never
-downcast.
+downcast. The flustered register has a name for its
+trigger: **Acknowledgment** — praise, recognition,
+being seen land exactly there.
 
 **Support function.** Black magic, in three forms:
 elemental burst damage (the party's ranged offence),
@@ -1250,6 +1306,21 @@ breaking into delight — and her strength is in the
 handling: Solenne is lifted, positioned, and held by
 the knight as if she weighed nothing, the rite
 conducted on a body Vesper carries through it.
+
+**Delivery note 2026-11-27 05:54 PT (Owner ruling;
+§1.3's biography amendment).** Sable's practice has
+one named lever, and delivery should know it:
+**Acknowledgment**. Applause for the performance —
+volume, flair, the show of the talk-down — she rides
+easily. Recognition aimed at *her* is another
+matter: the talk-down praised as hers, her craft seen
+and named, thanks for the confessional labor she is
+never thanked for. That collapses her mid-practice,
+fluster and arousal together — the talker talked
+down by a sentence of thanks — and delivery may play
+the lever in either direction, including Solenne
+answering in kind and Acknowledging her without
+knowing the lever's name.
 
 ### 7.1 Wrenna — Dairy — she milks her
 
@@ -2485,6 +2556,20 @@ watch, register entry — each now played in her upbeat
 key: none of the five wakes unhappy; they wake
 *alight*, and the comedy and the hunger are the same
 flame.
+
+**Delivery note 2026-11-27 05:54 PT (Owner ruling;
+§1.3's biography amendment).** For Sable, the dream's
+engine is **Acknowledgment** (§1.3): the voice in the
+choir's place has *heard her* — every confession she
+has carried for other people, and her own, the one
+she has never made, known entire — and §12.6's
+acknowledgment beat is where the lever lands. She is
+not only emptied; she is *recognized*, by the one
+voice that knows the true thing. Delivery plays both
+at once: the emptying in the collapse of the noise,
+and the Acknowledgment in what the collapse costs
+her — the loudest girl in the party, undone by being
+seen.
 
 **Ruling.** Owner, 2026-11-27 04:52 PT: "have it for
 moondeep that the first night for each of the party
