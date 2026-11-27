@@ -896,6 +896,16 @@ Conditioning is telegraphed in Umbra's register (D19,
   reading of the ruling, flagged in §8 for the Owner's
   one-line correction if he meant four total.
 
+- **The curse draw, member erosion, partnering (§9)**
+  — ruled 2026-11-27 04:07 PT and buildable; their
+  magnitudes (erosion accrual and restoration rates,
+  partnering gate thresholds) are tuning, owned by the
+  tuning spec alongside T-47–T-51. §9 fixes shapes only.
+- **Partnership dissolution** — not ruled and not
+  authored: a partnership, once formalized, stands for
+  the campaign (§9.3). Ending one would need its own
+  ruling.
+
 ---
 
 ## 7. Amendment 2026-11-27 03:59 PT — the instigator face (Owner ruling)
@@ -1209,3 +1219,399 @@ cure reads on bench temptation as it reads on depth) —
 and a player who watches a benched woman's gauge climb
 for three cycles and does nothing has chosen the scene
 she collects.
+
+**Amendment note 2026-11-27 04:07 PT (Owner ruling;
+§9.2).** What this section calls bench temptation is
+one feeder of a general quantity the 04:07 PT ruling
+names: **member reason erosion** (§9.2). The bench is
+the sharpest driver — exclusion with no venting — but
+erosion also accrues to fielded members under sustained
+favoritism and unmet share. This section's gauge, caps,
+and discharge stand as written; §9.2 is the quantity
+they feed, and recompense is what erosion discharges as
+when its driver was the bench.
+
+## 9. Amendment 2026-11-27 04:07 PT — the curse draw, member reason erosion, and partnering (Owner ruling)
+
+**Ruling.** Owner, 2026-11-27 04:07 PT: "the main reason
+the party members end up somewhat betraying solenne —
+even though they do care for her — is that the nature of
+the curse that powers umbra has the effect of drawing
+in, arousing and seducing people that share kinks with
+solenne to satisfy those kinks with solenne, a source of
+erotic tension seeing the effect that not giving
+attention/swapping out/favors to party members makes
+them lose their reason more and more until they want to
+corrupt/be partners with solenne completely in their
+shared kink. this opens up that you can choose to
+partner with one or multiple partners but only if you
+meet certain gates, the more partners, the more gates.
+you can always partner with at least one party member
+but its not required."
+
+This section writes the ruling's three systems: the
+substrate (§9.1), the member-side quantity (§9.2), and
+the chosen road (§9.3). It edits no decision text and
+no earlier section; §8 gains one dated note pointing
+here, and contracts §16.7 gains the companion note.
+Numbers are tuning throughout, owned by the tuning
+spec alongside T-47–T-51.
+
+### 9.1 The curse draw — why these five women
+
+**The curse.** The ruling's word is *curse*, and the
+setting doc's precision stands: this is not a
+malediction laid by an enemy (design-setting.md §6).
+It is the moonwell's loosening as it lives in Solenne —
+Solenne's own desire to be corrupted, given a voice —
+and the loosening does not stop at her skin. Its
+operative effect on other people is the **draw**, and
+the draw has the ruling's three verbs:
+
+- **It draws in.** People who share a kink with
+  Solenne find their roads bending toward her —
+  postings, pilgrimages, accidents of the campaign's
+  geography that the fiction never has to strain for,
+  because the draw is the strain, working underneath.
+- **It arouses.** In her presence, the shared kink
+  wakes in them and sharpens. §2.1's witness pressure
+  is this verb's gauge: what a member feels watching
+  Solenne undergo her path's act is the draw, measured.
+- **It seduces.** Sustained, the pull thins their
+  reason toward one conclusion: satisfy the kink *with
+  her*. §9.2's erosion is this verb's gauge.
+
+The draw adds no gauge of its own. It is the causal
+story the existing gauges measure — which is why this
+doc could be written before it was named, and why
+naming it changes no rate anywhere.
+
+**Affinity is to Solenne, not to kink in general.** The
+draw works on a match: a woman is drawn because her
+kink is one of Solenne's tracks — because what wakes in
+her is something Umbra can answer. (Umbra cannot want
+anything Solenne does not want; the draw is Solenne's
+wanting, propagated by the curse, finding the people
+already tuned to it.) A woman whose desires matched
+nothing in Solenne would feel nothing and pass by. The
+draw is bounded in the other direction too: it is not
+a general corruption field, it does not operate on the
+town, and it does not operate on enemies (§9.4).
+
+**The party's composition is the curse's selection.**
+Retroactively, in-world: the order posted five sisters
+to a divided sister's pilgrimage by need and
+temperament, and noticed nothing. What actually
+gathered them is that each woman's kink matches one of
+Solenne's tracks — Wrenna's hands, Petra's keeping,
+Sable's emptying, Tamsin's holding, Vesper's rite are
+the five tracks wearing party faces (§1). The roster
+was never a sample of the order; it is the set of women
+within the draw's reach whose desires rhyme with
+Solenne's. If the roster grows (§8), new members arrive
+the same way — the campaign meets the women the draw
+has already chosen — and §1's admission question for
+any future member is whether her kink is one of
+Solenne's. If it is not, she is not drawn, and she does
+not join this party's story.
+
+**The betrayal shape.** The ruling's emotional spine,
+stated plainly because §§7–9 all hang on it: the
+members *care for Solenne*, and the curse works on
+them, and both are true at once, all campaign long.
+Their furthering of her corruption (§§2–3, §7) is not
+malice, not weakness of character, and not Umbra
+puppeteering strangers — it is women whose own deepest
+wants happen to be the exact shape of her fall, placed
+beside her by the thing that powers her fall, loving
+her while it happens. The design never asks the player
+to forgive them or to condemn them; it asks the player
+to *watch* it. The tension the ruling names is the
+watching.
+
+**Reconciliation with §16 and Decision 18 (dated note;
+§16's and D18's texts unedited).** §16's conditioning
+now has its substrate named: **Umbra's conditioning
+rides on the draw.** She does not create the pull
+toward Solenne — the curse does that before she
+speaks. What conditioning adds is *aim*: the staging
+(§16.3), the affinity keying, the proposer standing —
+Umbra taking a pull that already exists and giving it
+Solenne's tracks for a grammar. And the draw installs
+nothing foreign, for the same reason conditioning never
+did: each member's desire is her own and biographical
+(§1's hidden desires predate Solenne — Wrenna wanted
+the other side of her own hands before she ever met
+the girl she now milks), and it matches a wanting that
+is Solenne's own. The studio narrative rule —
+conditioning surfaces or unblocks a desire already
+present; it never installs one — stands exactly as
+written, now with its mechanism named: amplification
+and aim, never authorship. Decision 18's law is
+untouched: the draw explains why starvation *can* open
+a member; starvation remains the door (§2.2).
+
+**Umbra and the curse, precisely.** Setting §6's
+account is the whole origin the design asserts — the
+moonwell loosened the grip of the will, and in Solenne
+it let a held thing speak — and this section adds no
+origin past it. The relation, in one line: **Umbra is
+the curse speaking in Solenne; the draw is the curse
+speaking to everyone who already hums its note.** She
+is the voice; the draw is the same voice, heard at a
+distance, by the tuned.
+
+### 9.2 Member reason erosion — the mirror quantity
+
+**The quantity.** Each member carries **reason
+erosion**: a derived readout, not a currency — how
+thin her deciding stands against her shared kink with
+Solenne. It is the member-side mirror of Solenne's
+§15.9 erosion, and deliberately *not* the same system:
+different drivers (attention, not enemy triggers),
+different counterplay (equity, not purification),
+different subject (a woman deciding about someone she
+loves). It reads from what the ledger already holds —
+her conditioning depth and arc stage (the accumulation
+axis) together with her live attention state: cycles
+benched, cycles since her share was met, favors
+witnessed flowing to others, witness pressure standing
+unvented.
+
+**The drivers.** Erosion accrues under attention
+deficit, in the ruling's own list: **benched or swapped
+out** (§8 — exclusion with no witness venting, the
+sharpest driver), **unfavored** (attention and favors
+visibly flowing to other members while hers are due),
+and **unmet equity share** (§16.2's starvation, T-47 —
+the floor driver: the deficit §16 already priced, now
+read for what it does to her reason as well as her
+openness). A fielded, favored, fully shared member
+does not erode: the draw pulls on her (§9.1) and
+fairness answers it, and that equilibrium is §16.10's
+coherence wearing its new name.
+
+**§8 reconciled, not duplicated.** Bench temptation
+(§8) is this quantity's bench feeder: the gauge §8
+fixes is the pressure exclusion applies, and erosion
+is what sustained pressure — from the bench, or from
+favoritism in the field — does to her reason over
+time. Recompense (§8) is erosion's discharge when its
+driver was the bench: the want, denied every sanctioned
+outlet, collects itself. Nothing in §8 is superseded;
+§9.2 is the general form §8's rule is a case of, and a
+member who is never benched can still erode — slower,
+quieter, at the rest screen's other rows.
+
+**Depth, and the terminal want.** Erosion's depth
+tracks her arc (§3). At steadfast it is wistfulness,
+mechanically inert. Tempted, it thins her resistance
+to conditioning's early stages — an eroded member's
+stages land faster, which is the join §16.3's staging
+reads. Instrument, it is why she *initiates*: the
+instigator face (§7) seeking its occasions is erosion
+with a practice. At proposer depth, erosion completes
+into the ruling's terminal want: **to corrupt Solenne,
+or be her partner, completely in their shared kink** —
+total in-domain, and specific. Her reason is intact
+everywhere else: she keeps the camp's books flawlessly,
+fights clear-eyed, loves her sisters clear-eyed. The
+thinning is only where the kink and Solenne meet,
+which is what makes it seduction rather than madness.
+That terminal want is the bridge both ways: answered
+by choice, it is partnering (§9.3); refused every
+outlet, it discharges as recompense (§8) or deepens
+toward §3's endstates (§4's open question, untouched).
+
+**Caring doesn't erode — only reason does.** Written
+plainly, because it is the ruling's heart: a member's
+love for Solenne is not a resource the curse spends
+and not a quantity on any gauge. A fully eroded member
+loves Solenne exactly as much as she did at depth zero
+— and acts on the kink anyway. That is the betrayal
+shape §9.1 names: not hatred wearing her face, not her
+feeling corrupted, but her *governance* gone while her
+feeling stands untouched. The fiction never grades her
+for it. Neither does the ledger.
+
+**Counterplay — reason can be given back.** Unlike
+Solenne's marks, member erosion is reversible while it
+is still erosion: equity answers it (§16.10's sustained
+equity decays conditioning; attention, inclusion, and
+met shares restore reason on the same shape — the
+tuning spec owns both rates). The asymmetry is the
+design's mercy and its discipline: the player is never
+watching an unstoppable member-side clock, only an
+unanswered one. What erosion converts into past §3's
+pattern threshold — the endstates — is §4's open
+amendment, and this section does not reach it.
+
+**Telegraphing.** Decision 19's discipline, entire:
+erosion reads in the same visible bands as §5.3's
+gauges, beside her attention row; §5.3's portrait creep
+now double-reads — the teal that enters her treatment
+is depth *and* erosion in one visual language, because
+in Umbra's register they are one fact. Her dialogue
+escalates at rest (she asks, then requests, then —
+§8's tell, generalized — she stops asking), and
+nothing about her state is ever hidden from the player
+who looks. A member's fall, like Solenne's, is
+something the player watches happen in the open and
+prices every cycle.
+
+### 9.3 Partnering — the chosen road to the same place
+
+**The system.** The player may formalize a party
+member as Solenne's **partner in their shared kink**:
+a standing, ledgered bond in the member's domain,
+chosen at a rest point (where roster decisions live,
+§8), recorded like everything the Mediation touches —
+witnessed, priced, on the book. Partnering is this
+game's philosophy applied to the party: the same
+becoming §9.2's erosion drives toward, reached *on the
+book* instead of off it.
+
+**The first partnership is always available.** No gate
+may lock it: no arc stage, no equity standing, no
+state of Solenne's track may be required before the
+player may partner Solenne with one member of the
+roster. The ruling is absolute on this point — *you
+can always partner with at least one party member* —
+and any future content that would condition the first
+partnership on anything but the choice itself
+contradicts this section. (The member must be on the
+roster, and the choice is made at a rest point; those
+are the system's grammar, not gates.)
+
+**Additional partners are gated, and the gates
+multiply.** Each partnership past the first must be
+earned, and the gate set grows with the household it
+joins. Structural classes only — every threshold is
+tuning, owned by the tuning spec:
+
+- **The candidate's standing.** Her desire must be
+  awake (arc stage: opened, §3 — a partnership
+  formalizes a wanting; it does not manufacture one);
+  her equity share must not be in starvation (a
+  partnership built on the deficit that erodes reason
+  is the curse's road wearing the player's signature,
+  and the ledger refuses the resemblance); and
+  Solenne's shared track must be live in fact — marks
+  on it, its occasions real — because the bond is *in*
+  that kink, not in the affinity alone.
+- **The household's standing.** Every existing
+  partner's erosion must stand below the deep band:
+  adding a partner while a current partner is deep in
+  erosion converts favoritism pressure into betrayal
+  pressure on the spot, and the gate exists to make
+  the player tend the household before growing it.
+  Each existing partnership also adds its own
+  settledness to the checklist — no recompense pending
+  from her, her shares current — so the Nth partnership
+  carries N−1 household gates beside the candidate's
+  own. **The more partners, the more gates**, as a
+  structure, not a slogan.
+- **The pattern's standing** (third partner and
+  beyond). The campaign pattern must show the existing
+  partnerships *working* — their scenes engaged, their
+  tracks advancing — read the way endings are read
+  (§13.2's pattern; §7's no-count-gating law): not a
+  quota of scenes, but a household the ledger can see
+  is real.
+
+**Partnering is never required.** No ending, clause
+supply, gate, or progression may require a
+partnership, silently or otherwise; a campaign with
+zero partners is a complete campaign, and a campaign
+with one is not a lesser one. The three endings
+(§15.8) read from the ledger's pattern of *tracks*,
+and partnering writes on tracks only through the
+scenes it schedules — it nominates no ending and locks
+none. Texture, stated so it is not mistaken for
+gating: at the Blessed Womb, gestation's sources
+already widen to men or women, and a partnered member
+stands inside that widened grammar as a chosen source
+— the ending is unchanged; its cast is not. At the
+Reprieve, the owner is named by the campaign's pattern
+from the tracks' town surfaces (§15.8); a partner is a
+witness to that ending, never its owner — partnering
+cannot appoint one of the five to the subjugation. At
+the Inversion, Control Share reads as it reads; a
+partner's presence changes who stands beside the
+inverted girl, not the inversion.
+
+**What partnering changes.** Conservatively, from
+existing parts:
+
+- **Instigation becomes structure.** A partnered
+  member's instigator face (§7) stops discharging
+  through temptation and recompense and becomes
+  *scheduled*: her scenes are proposed at rest, entered
+  in the ledger, priced in the open — the Mediation's
+  grammar for a party member. Her scenes write marks
+  at the same rates as any engaged scene (§2.3,
+  T-48); partnering invents no rate.
+- **Her erosion halts, and vents.** (Design call,
+  stated as this section's rule.) The partnership is
+  the terminal want *answered by choice* — the thing
+  erosion was thinning her reason toward, granted as
+  structure. Accrual stops while the partnership is
+  tended; standing erosion vents through the
+  partnership's ordinary course, on §16.10's decay
+  shape. A partnership the player then starves is not
+  protected by its title: her share still falls due
+  (§8's denominator never shrinks), and an unmet
+  partnered share reopens accrual. The bond formalizes
+  the claim; it does not retire it.
+- **Recompense no longer targets from her.** She is
+  not neglected in the way the bench punishes: even
+  benched, she holds a standing claim already honored,
+  and her bench pressure vents through the partnership's
+  scheduled scenes on her return instead of collecting
+  itself as grievance. §8's caps are untouched for
+  everyone else.
+- **The cost is the household.** Attention committed
+  to partners is attention the unpartnered watch being
+  committed: each partnership sharpens every
+  unpartnered member's favoritism driver (§9.2) — her
+  expected share reads against a household with named
+  favorites, and the draw does the rest. This is a
+  designed consequence, priced in the open like
+  everything else: partnering one woman is a decision
+  about all five, and the rest screen shows it.
+- **Solenne's side.** Partnered scenes are Solenne's
+  track occasions (§2.3's hooks, entire): choosing a
+  partner is choosing a direction of her corruption
+  and advancing it at scene rates, openly, instead of
+  letting the same track advance by erosion and
+  accident. The player who partners is not avoiding
+  the fall; they are *authoring* it.
+
+**The meaning, in one paragraph.** §9.2's road and
+this section's road end at the same place — a woman
+bound to Solenne completely in their shared kink — and
+the whole difference is how they arrive. Erosion's
+road is the curse's: attention withheld until reason
+thins and wanting is all that is left standing.
+Partnering is the Mediation's road: the same union,
+chosen, gated, witnessed, and priced, with her reason
+intact and her caring unspent. The design holds both
+roads open all campaign and grades neither — but it
+makes the player look at which one they are walking
+each woman down, every rest, in her own handwriting.
+
+### 9.4 What this ruling does not decide
+
+- **§4 stands open.** The ending-depth amendment
+  (party endstates) is not decided by the draw, by
+  erosion, or by partnering. Partnering is a campaign
+  structure, not an endstate, and §9.3's bonds neither
+  need nor imply §4's adoption.
+- **The draw does not reach enemies.** Enemy triggers
+  remain enemy mechanics (design-enemies.md); no enemy
+  is a kink-sharer drawn to her, and §15.9's overwhelm
+  is untouched by this section.
+- **Solenne's §15.9 erosion is untouched.** The mirror
+  in §9.2 is a member-side quantity under this ruling;
+  the two erosions are mirrors, not one system, and
+  are never summed, averaged, or read as one gauge.
