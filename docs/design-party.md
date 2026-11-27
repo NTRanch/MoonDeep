@@ -1432,6 +1432,13 @@ doc does not propose it.
 Until the Owner rules, stage 4 is PROPOSAL and stages
 0–3 are the buildable design.
 
+**Ruled 2026-11-27 09:45 PT — adopted, ending-gated
+extremes only (§13):** §3's stage-4 endstates — a member
+"possibly even brainwashed / enslaved by Umbra" — are
+lawful under the amendment as adopted, by §16.10's
+ending-gated exception and §16.7's scope note, for
+members only and at ending depth only.
+
 ---
 
 ## 5. Mechanics integration — numbers, stacking, and what the player sees
@@ -4395,3 +4402,39 @@ been entered in the register.
   stage-landing speed the ignition confers, the
   teaching-focus choice's content ordering in
   practice. This section is structure only.
+
+---
+
+## 13. Amendment 2026-11-27 09:45 PT — the ending-depth amendment adopted: §4 resolved (Owner ruling)
+
+**RULED 2026-11-27 09:45 PT (Owner ruling).** The
+decision §4 framed is taken: **adopt, as ending-gated
+extremes only.** Stage 4 (§3) is buildable design
+from this ruling. The two clauses §4.2 named are
+amended as follows, **for party members only, at
+ending depth only**:
+
+1. **§16.10 gains an ending-gated exception.** At
+   ending depth, and only at ending depth, the decay
+   rule can close: a member whose conditioning pattern
+   completes her endstate does not decay back, and her
+   conditioning at endstate need not remain reversible.
+   In play the rule stands entire — sustained equity
+   decays conditioning at every depth where the
+   campaign is still being played. The precedent is
+   the design's own: Solenne's *The Reprieve* (§15.8),
+   an ending in which the choosing itself is what the
+   road took.
+2. **§16.7 gains a scope note.** The endstate is
+   desire fulfilled past self-recovery: the member is
+   not overridden; she is *answered*, completely, by
+   the thing she always wanted. At every depth short
+   of endstate, §16.7 stands entire — conditioning
+   never overrides a refusal and never becomes mind
+   control, in the endstates' shadow as everywhere
+   else.
+
+What this ruling does **not** amend: Decision 2,
+§15.1, and §16.4. They stand as written, and no
+endstate is entered except along a road every scene
+of which was chosen under the ordinary rules.
