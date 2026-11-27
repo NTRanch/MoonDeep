@@ -40,6 +40,36 @@ keeps the status the head states. In particular the
 rulings do **not** decide §4: the D18 ending-depth item
 remains open on its own terms, exactly as §4 frames it.
 
+**Class reassignment 2026-11-27 05:32 PT (Owner ruling;
+this note supersedes the class axis of §1 and every
+class address in this doc).** The five party members'
+classes are reassigned: **Wrenna is a white mage,
+Petra an alchemist, Sable a black mage, Tamsin a
+druid, Vesper a knight** — replacing healer,
+quartermaster, cantor, warden, and rite-keeper on the
+class/function axis only. Their kink tracks,
+affinities, instigator roles (§7), chapter assignments
+(§11.2), and dream-scene structures (§12) do **not**
+change. Tamsin's druid identity fuses with her Bondage
+track: she can and does use **vines and nature** for
+her kink — living restraints, grown bindings — as her
+method, in place of tool-and-rope warden imagery.
+**Body canon, all five:** athletic but **not** hard
+muscular; Vesper, the knight, is the most built of the
+five and still **not** beefy. **Outfits:** functional
+and fairly form-fitting, class-appropriate, per §1's
+rewritten specs. §1's specs are rewritten under this
+note; class addresses elsewhere in this doc are
+swapped in place under this note, and every such
+textual change is itemized in the lane record
+(~/workspace/moondeep-class-reassignment-20261127/
+RECORD.md) for the Owner's confirmation. Class words
+that belong to the *world* rather than to a member —
+the Vigil order's wardens, the shrine office's
+rite-keepers (design-setting.md, design-conditioning-
+tracks.md) — are not members' classes and are not
+changed.
+
 **Standing laws this doc is written under.**
 
 - **Decision 2 stands.** Clause subjects in v1 are Solenne
@@ -76,14 +106,14 @@ one-member-one-path-one-effect rule:
 
 | Member | Affinity | Party role | Support function (the reason she is kept) |
 |---|---|---|---|
-| **Wrenna** | Dairy | Healer | The party's only full healer: restorative draughts, craving relief, expedition triage |
-| **Petra** | Slave | Quartermaster | Camp economy and buffs: cooking, upkeep, wages discipline, command-follow bonuses |
-| **Sable** | Brainwashed | Cantor | Morale and tempo: chant-buffs, the Afterglow's party face, seduction recon |
-| **Tamsin** | Bondage | Warden | Tank and control: holds ground, roots and pins enemies, ward-anchoring |
-| **Vesper** | Breeding | Rite-keeper | Burst damage and blessing craft: rite support, sanctified-ground wards, spoils |
+| **Wrenna** | Dairy | White mage | The party's only white mage: restorative white magic, craving relief, expedition triage |
+| **Petra** | Slave | Alchemist | Camp economy and buffs: brewed tonics and elixirs, upkeep, wages discipline, command-follow bonuses |
+| **Sable** | Brainwashed | Black mage | Black-magic offence and tempo: elemental burst, tempo hexes, seduction recon |
+| **Tamsin** | Bondage | Druid | Tank and control: holds ground, roots and pins enemies with living vines, living-root anchoring |
+| **Vesper** | Breeding | Knight | Frontline burst damage and blessing craft: the office's martial arm, sanctified-ground wards, spoils |
 
 The support functions are load-bearing, not cover. A
-party that benches its healer to starve her heals less;
+party that benches its white mage to starve her heals less;
 the starvation of §16.2 is worked through the boon
 distribution, and each member's expected share (tuning
 proposal T-47) is denominated in the outputs of *her own
@@ -93,26 +123,30 @@ and neglect of a woman the party genuinely needs is a
 price the player feels in the field before it is ever
 felt at the table.
 
-### 1.1 Wrenna — Dairy — the infirmary sister
+### 1.1 Wrenna — Dairy — the white mage
 
-**Appearance.** A lay sister of the infirmary in her
-mid-twenties, soft-built where Solenne is trained: round
-face, kind heavy-lidded eyes, hair in a practical braid
-she is always re-doing. Her habit is the infirmary's
-undyed linen, sleeves rolled past the elbow by ten in the
-morning. She smells faintly of milk and herbs in every
-scene she is in; the art direction should treat that as
-her signature the way rope-marks are the Bondage track's.
+**Appearance.** A white mage of the order in her
+mid-twenties, athletic and soft-finished where Solenne
+is trained — fit, never hard: round face, kind
+heavy-lidded eyes, hair in a practical braid she is
+always re-doing. Her white mage's garb is the
+infirmary's undyed linen re-cut for the field:
+functional, fairly form-fitting, sleeves rolled past
+the elbow by ten in the morning. She smells faintly of
+milk and herbs in every scene she is in; the art
+direction should treat that as her signature the way
+rope-marks are the Bondage track's.
 
 **Personality.** Warm, unembarrassed, professionally
 matter-of-fact about bodies — the one member who can say
 any anatomical word in the game without the register
-changing. Her humour is a nurse's humour. She joined the
-party because Solenne's expedition needed a healer and
-she asked to be it, twice.
+changing. Her humour is the infirmary's humour. She joined the
+party because Solenne's expedition needed a white mage
+and she asked to be it, twice.
 
-**Support function.** Healing, in three forms: draughts
-and dressings (the standard heal), craving relief for
+**Support function.** White magic, in three forms:
+restorative spells and dressings (the standard heal),
+craving relief for
 party members (a Gentle-Hands analogue: she can talk and
 work a member's pressure down by care, never by rite —
 purification is Solenne's ledger, §16.10, and Wrenna's
@@ -140,14 +174,16 @@ taken in by mouths, emptied by hands, until needing her
 and using her are the same act.* Conditioning surfaces
 this; it installs nothing.
 
-### 1.2 Petra — Slave — the quartermaster
+### 1.2 Petra — Slave — the alchemist
 
-**Appearance.** Late twenties, tall and strong-shouldered,
-the party's mule and its spine: close-cropped hair, a
-ledger-book carried like a weapon, an apron over travel
+**Appearance.** Late twenties, tall and athletic —
+strong without hardness, the party's mule and its
+spine: close-cropped hair, her alchemist's
+formula-ledger carried like a weapon, a fitted
+alchemist's apron and a belt of vials over travel
 clothes that she keeps immaculate in conditions that
-defeat everyone else's. Her posture is a quartermaster's
-— squared, braced, braced *for orders she gives herself*.
+defeat everyone else's. Her posture is squared, braced,
+braced *for orders she gives herself*.
 
 **Personality.** Dry, exact, funny in the way of people
 who run things. She manages the camp, the coin, the
@@ -155,8 +191,10 @@ rations, the roster; the party's domestic order is her
 authorship and she is proud of it in the open. Nothing in
 her reads as submissive. That is the point of her.
 
-**Support function.** The camp economy: cooking buffs and
-upkeep (the Household benefit's party face), wages and
+**Support function.** The camp economy, worked as
+alchemy: brewed buffs — tonics, elixirs, and field
+cooking run through her craft — and upkeep (the
+Household benefit's party face), wages and
 supply discipline (the Slave track's steady-gold backbone,
 run as a service to the party), and a command-follow
 bonus in battle (a Perfect-Service analogue: a party that
@@ -183,14 +221,18 @@ choosing, is the rest she has been organising for
 everyone else.* Conditioning surfaces this; it installs
 nothing.
 
-### 1.3 Sable — Brainwashed — the cantor
+### 1.3 Sable — Brainwashed — the black mage
 
-**Appearance.** Early twenties, slight and still, with
-the order's choir posture: chin level, hands folded, a
-voice the design should treat as a physical feature —
-low, even, trained to carry a chapel. Her hair is worn
-loose, the one vanity the choir allows, and she touches
-it when she is listening, which is most of the time.
+**Appearance.** Early twenties, slight and still,
+lean-athletic under the stillness, with a spellcaster's
+posture: chin level, hands folded, a voice the design
+should treat as a physical feature — low, even, trained
+first to carry a chapel and now to carry incantation.
+Her hair is worn loose, the one vanity she allows
+herself, and she touches it when she is listening,
+which is most of the time. Her black mage's garb is
+dark, functional, and fairly form-fitting — cut for
+casting, not ceremony.
 
 **Personality.** Serene on the surface and gently funny
 underneath, the party's confessor-by-default: everyone
@@ -199,10 +241,12 @@ order taught her to — without answering. She sings the
 offices, keeps the party's morale the way Petra keeps its
 coin, and never, ever talks about herself.
 
-**Support function.** Tempo and morale: chant-buffs that
-raise party speed and hold morale (the Afterglow's buff
-machinery, §4.3, carried by a party member instead of a
-state), a voice that can steady a fixated ally's scene
+**Support function.** Black magic, in three forms:
+elemental burst damage (the party's ranged offence),
+tempo hexes that raise party speed and hold its nerve
+(the Afterglow's buff machinery, §4.3, carried by a
+party member instead of a state), a voice that can
+steady a fixated ally's scene
 without ending it, and seduction recon (a Read-a-Partner
 analogue: her listening learns an NPC's hidden desire or
 an enemy's track weakness — the design's intel surface,
@@ -226,34 +270,44 @@ emptied herself in prayer a thousand times, and does not
 give the thoughts back.* Conditioning surfaces this; it
 installs nothing.
 
-### 1.4 Tamsin — Bondage — the warden
+### 1.4 Tamsin — Bondage — the druid
 
-**Appearance.** Thirtyish, the oldest of the five, built
-like the wall she is: broad, scarred at the knuckles, hair
-bound back in a keeper's knot. She wears the warden's
-grey over a frame that fills it, and she stands the way
-Solenne stands at vigil — motionless past the point where
+**Appearance.** Thirtyish, the oldest of the five,
+athletic and solid without hardness — strong the way a
+grown oak is strong, not the way a wall is built:
+scarred at the knuckles, hair bound back in a keeper's
+knot of twisted vine. She wears a druid's field garb —
+greens and browns, functional and fairly form-fitting,
+never without living vine worked through it — over a
+frame that fills it, and she stands the way Solenne
+stands at vigil — motionless past the point where
 stillness is comfortable to watch. Her hands are never
 idle except when she makes them be, which she does,
 visibly, as a discipline.
 
 **Personality.** Blunt, loyal, dry to the point of
 rudeness and then past it into comedy. She is the party's
-guard and knows it is also her cage: the warden is the
-one who never sleeps first, never leaves her post, never
-gets to be the one who is kept safe.
+guard and knows it is also her cage: the druid is the
+one who never sleeps first, never leaves her ground,
+never gets to be the one who is kept safe.
 
 **Support function.** Tank and control: she holds ground
-the way the Anchorhold holds it (a positional ward the
-party fights around), roots and pins enemies (grapple
-control, restraint as a combat verb), and reads rigging,
-traps, and captors' work at a glance (a Read-the-Rope
-analogue: the expedition's trap and ambush surface). A
-party without Tamsin is a party that gets moved.
+the way the Anchorhold holds it (a positional ward of
+root and vine the party fights around), roots and pins
+enemies with living vines (grapple control, grown
+restraint as a combat verb), and reads bindings — grown
+or knotted — traps, and captors' work at a glance (a
+Read-the-Rope analogue: the expedition's trap and
+ambush surface). A party without Tamsin is a party that
+gets moved.
 
 **Her kink — Bondage, lived from the other side.** Tamsin
-is drawn to being *held*: restraint as rest, the rope
-doing the holding so her will can stop performing it.
+is drawn to being *held*: restraint as rest, the living
+vine doing the holding so her will can stop performing
+it. Her own bindings are grown, not tied — she works
+her kink through vines and nature, living restraints
+that hold the way her hands do — and what she envies
+in the held is exactly what her craft gives others.
 Watching Solenne take the Anchorhold — bound, unmovable,
 *kept still by something that is not her own effort* —
 lands on Tamsin as envy before it lands as anything else:
@@ -262,18 +316,22 @@ allowed to stop.
 
 **Hidden-desire line — Tamsin.** *She has held every
 post she was ever given and never once been held at one;
-underneath the warden's pride is the wish to be tied and
-left — stillness imposed, the watch kept by someone
-else's rope, her body finally the thing that is guarded
+underneath the druid's pride is the wish to be bound
+and left — stillness imposed, the watch kept by someone
+else's vines, her body finally the thing that is guarded
 instead of the thing that guards.* Conditioning
 surfaces this; it installs nothing.
 
-### 1.5 Vesper — Breeding — the rite-keeper
+### 1.5 Vesper — Breeding — the knight
 
-**Appearance.** Mid-twenties, severe and beautiful in the
-shrine's formal register: dark hair dressed high, the
-fertility office's sash over her habit, a womb-sigil
-pendant she is permitted and Solenne is not. She moves
+**Appearance.** Mid-twenties, severe and beautiful in
+the shrine's formal register: the most built of the
+five — athletic, strong-shouldered, a swordswoman's
+frame, and still not beefy: dark hair dressed high,
+the fertility office's sash over fitted knight's kit —
+mail and plate cut close, functional, fairly
+form-fitting under the sash — a womb-sigil pendant she
+is permitted and Solenne is not. She moves
 like someone officiating even when she is walking to
 lunch, and the other four tease her for it with the ease
 of long familiarity.
@@ -285,9 +343,10 @@ about. She believes in the rite with her whole heart.
 That is not in tension with her kink; it is her kink's
 engine.
 
-**Support function.** Burst damage and blessing craft:
-rite-shaped attacks (the office's martial liturgy),
-sanctified-ground wards (a Blessed-Ground analogue: the
+**Support function.** Frontline damage and blessing
+craft: blade-work as rite (the office's martial liturgy,
+fought at the front), sanctified-ground wards (a
+Blessed-Ground analogue: the
 ground she holds is warded ground), and the expedition's
 blessing economy — she reads gestation, consecrates
 ground, and works the fertility office's patron side, so
@@ -306,7 +365,7 @@ vessel to be *her*.
 
 **Hidden-desire line — Vesper.** *The office kept her the
 way it kept Solenne: polished, trusted, and unused — the
-rite's keeper, never its subject. Underneath the devotion
+rite's knight, never its subject. Underneath the devotion
 is the heresy she has never said aloud: she wants the
 purpose to arrive for her — to be taken, filled, and made
 to carry the light she has spent her life preparing other
@@ -439,8 +498,8 @@ ask and is **PROPOSAL** throughout — §4 states the
 amendment it needs.
 
 - **Stage 0 — Steadfast (depth 0, or unopened).** She is
-  what her roster entry says: the party's healer,
-  quartermaster, cantor, warden, rite-keeper. Her kink
+  what her roster entry says: the party's white mage,
+  alchemist, black mage, druid, knight. Her kink
   is present as character — jokes, glances, the way she
   lingers at her path's scenes — and mechanically inert.
   She furthers nothing.
@@ -504,8 +563,8 @@ Stage by stage: the tempted Wrenna asks to be present at
 every milking "for the records," then to do the milking
 herself, then — the stage-2 tell — begins preparing
 servings she doses her own draughts with. As proposer she
-tables Dairy clauses in a nurse's vocabulary: dosages,
-schedules, the patient's needs. Her scenes are the
+tables Dairy clauses in a white mage's vocabulary:
+remedies, schedules, the patient's needs. Her scenes are the
 milking done *properly*, by the woman who knows the body
 best, and each one writes its marks while teaching
 Solenne that her fullness is a clinical fact other women
@@ -530,7 +589,7 @@ orders in the ledger's margins and asking Solenne —
 only Solenne, at first — to check her work. At stage 2
 she demonstrates service: she takes the Yield stance in
 training, serves the table scenes she proposes, and her
-proposals are Household clauses in a quartermaster's
+proposals are Household clauses in an alchemist's
 hand — rotas, duties, the discipline of a house being
 arranged around Solenne. Each engaged scene is Solenne
 practising being *kept by proxy*: giving the orders,
@@ -553,7 +612,7 @@ the Slave path's most credible advocate precisely
 because everyone at the table knew she was describing
 her own wish.
 
-### 3.3 Sable — Brainwashed — *The Emptied Cantor*
+### 3.3 Sable — Brainwashed — *The Emptied Black Mage*
 
 Stage by stage: the tempted Sable begins asking Solenne
 to read the offices aloud to her — to be the voice, for
@@ -561,7 +620,7 @@ once, instead of the listener. At stage 2 her scenes are
 talk-downs she requests and then, deepening, talk-downs
 she *gives*: she demonstrates the emptying on herself at
 Solenne's command and talks Solenne down in turn, her
-cantor's voice doing to Solenne what she begs voices to
+black mage's voice doing to Solenne what she begs voices to
 do to her. Her proposals arrive as liturgy: Brainwashed
 clauses phrased as responses in a rite, offer-and-please
 in the grammar of a choir. Each scene writes its marks,
@@ -574,7 +633,7 @@ register (tracks §4.3) at its standing depth: Sable
 reaches her path's **Blank-adjacent** condition — not the
 track's Blank gate itself, which is Solenne's embodiment
 law and not a member's to hold, but its party-side image:
-a cantor whose thinking is done by the voice she serves,
+a black mage whose thinking is done by the voice she serves,
 blissful, busy, and chosen-for, her days full of the
 offices she sings and nothing she had to decide. The
 machinery is the track's own — this is *The Emptied*
@@ -592,20 +651,20 @@ ends in ropes, and starts touching her wrists together
 at rest — her path's disobedience act, worn by the wrong
 girl, which is exactly how Umbra's work reads. At stage 2
 she demonstrates the Anchorhold *for* Solenne: takes the
-tie, holds the ground, shows the party what a held woman
-can carry — and proposes Bondage clauses in a warden's
-vocabulary of posts, vigils, and relieved watches. Her
-scenes put Solenne in the rope with the party's own
-warden as the rigger and the witness, and the marks they
-write carry a warden's authority: this is discipline,
+binding, holds the ground, shows the party what a held woman
+can carry — and proposes Bondage clauses in a druid's
+vocabulary of ground, growth, and relieved watches. Her
+scenes put Solenne in the vine with the party's own
+druid as the binder and the witness, and the marks they
+write carry a druid's authority: this is discipline,
 this is duty, this is *allowed*.
 
 **Endstate (PROPOSAL).** The Bondage track's *Held*
 ending flag (tracks §4.4): Tamsin is kept bound in a
 keeper's house — displayed, cherished, let out exactly
 as often as the arrangement says — the stillness finally
-someone else's job, the watch kept by the rope she
-envied all campaign. For Solenne she becomes the held
+someone else's job, the watch kept by the living vine
+she envied all campaign. For Solenne she becomes the held
 vigil made permanent: the party's former wall, at rest
 at last, in the posture Solenne's own Bondage fixation
 keeps reaching for.
@@ -620,7 +679,7 @@ path's act is the one she officiates. At stage 2 she
 demonstrates receptivity's liturgy and proposes Breeding
 clauses as rite: present, receive, name the charges in
 order. Her scenes are the fertility office's own grammar
-turned on Solenne by its keeper — the craving supplied by
+turned on Solenne by its knight — the craving supplied by
 the institution that was supposed to police it. As
 proposer she is the most dangerous of the five, because
 her clauses arrive with the shrine's seal-shape on them:
@@ -629,7 +688,7 @@ they read as *duty*.
 **Endstate (PROPOSAL).** Vesper gets the purpose: she
 becomes a vessel herself — taken, filled, carrying a
 quickening of her own under the office's horrified and
-then accommodating eye, the rite-keeper become the rite.
+then accommodating eye, the knight become the rite.
 There is no agency-flip ending for the vessel (tracks
 §4.5) and this doc invents none for her: her endstate is
 the craving fulfilled in the direction it always pointed,
@@ -816,12 +875,12 @@ the cascade:
   decision per cycle (T-47/T-51), and feeding five
   members their shares on a day the boons flowed is a
   logistics problem Petra — while she is still the
-  party's quartermaster and not its first casualty —
+  party's alchemist and not its first casualty —
   is mechanically built to solve. The roster is the
   balance: the member who runs the distribution is
   herself distributable, and her starvation is the
   cascade's most dangerous first domino, because a
-  neglected quartermaster degrades the very attention
+  neglected alchemist degrades the very attention
   economy that defends everyone else. (Design intent,
   stated: Petra's stage-1 requests should be the
   loudest in the attention ledger.)
@@ -991,11 +1050,11 @@ instigator face).**
 
 - **Stage 0 — Steadfast.** The face is present as
   professional contact only: Wrenna handles Solenne's
-  milk as the infirmary sister, Petra assigns Solenne
-  duties as the quartermaster, Sable sings her down from
-  a fixation scare as the cantor, Tamsin rigs her
-  Anchorhold as the warden, Vesper officiates her rites
-  as the rite-keeper. The hands are already on Solenne;
+  milk as the white mage, Petra assigns Solenne
+  duties as the alchemist, Sable talks her down from
+  a fixation scare as the black mage, Tamsin binds her
+  Anchorhold as the druid, Vesper officiates her rites
+  as the knight. The hands are already on Solenne;
   the wanting behind them is inert.
 - **Stage 1 — Tempted.** She seeks the contact: asks to
   do the milking herself, checks Solenne's service
@@ -1008,9 +1067,9 @@ instigator face).**
   instigator scenes (§16.4: declinable at no cost): the
   milking done *to* Solenne as an end in itself, the
   order given for the order's sake, the talk-down
-  carried past steadiness into emptying, the tie held
+  carried past steadiness into emptying, the binding held
   past the drill, the rite conducted on Solenne by its
-  keeper. Each engaged scene writes its marks (T-48)
+  knight. Each engaged scene writes its marks (T-48)
   and deepens her by its step.
 - **Stage 3 — Proposer.** Her instigation gains standing:
   the scenes she works on Solenne are the rehearsal for
@@ -1042,8 +1101,8 @@ inspects the work. Where §3.2's scenes had Solenne
 practising the keeper's side by proxy, the instigator
 face makes it direct — Solenne is *kept by Petra*, in
 miniature and then not in miniature: kneeling to the
-quartermaster's inspection, waiting on the
-quartermaster's word, the household's discipline
+alchemist's inspection, waiting on the
+alchemist's word, the household's discipline
 arranged around Solenne by the woman who runs it. At the
 §15.9 join, Petra's order in-domain at deep Slave
 erosion fires the obedience response the way an enemy
@@ -1053,7 +1112,7 @@ feeds her.
 ### 7.3 Sable — Brainwashed — she talks her down
 
 Sable's instigator practice is the talk-down: her
-cantor's voice, trained to carry a chapel and to stop
+black mage's voice, trained to carry a chapel and to stop
 deciding in anyone who listens, turned on Solenne
 deliberately. §3.3 already carried the seed — talk-downs
 she *gives* — and the ruling names it her face: she
@@ -1067,14 +1126,15 @@ word of the woman who sings the offices.
 
 ### 7.4 Tamsin — Bondage — she binds and holds her
 
-Tamsin's instigator practice is the rigging: she ties
-Solenne, sets her Anchorhold, holds her ground for her —
-the warden as rigger and witness (§3.4's seed, named).
-Her scenes carry a warden's authority into the rope:
-this is discipline, this is duty, this is *allowed*, and
-the marks they write land under that authority. She is
-also the party's restraint-safety surface in fiction —
-the one who checks knots and circulation — which makes
+Tamsin's instigator practice is the binding: she binds
+Solenne in living vine, sets her Anchorhold, holds her
+ground for her — the druid as binder and witness
+(§3.4's seed, named). Her scenes carry a druid's
+authority into the vine: this is discipline, this is
+duty, this is *allowed*, and the marks they write land
+under that authority. She is also the party's
+restraint-safety surface in fiction — the one who
+checks bindings and circulation — which makes
 her instigation the most trusted and therefore, at the
 §15.9 join, the hardest to refuse from inside: the hands
 Solenne's body trusts to hold her are the hands holding
@@ -1087,7 +1147,7 @@ conducts Solenne's breeding rite — consecrates the
 ground, directs the manifestation, names the charges in
 order, stands as the office over Solenne's body. Her
 scenes are the fertility office's grammar turned on
-Solenne by its keeper, and they obey the track's arena
+Solenne by its knight, and they obey the track's arena
 law entire (§15.8): at the table her officiation writes
 no conceptions; in battle the rite she conducts is the
 fight's own. As proposer she was already the most
@@ -1180,11 +1240,11 @@ own domain, by her own desire. Its shapes, per member:
 - **Wrenna** claims Solenne for the infirmary: an
   examination, a milking "overdue by the schedule she
   keeps" — care as the pretext she no longer bothers to
-  make convincing, the healer collecting the patient she
+  make convincing, the white mage collecting the patient she
   was denied.
 - **Petra** issues Solenne a rota: a service shift owed
   to the house, presented as camp discipline catching
-  up — the quartermaster billing the expedition for the
+  up — the alchemist billing the expedition for the
   labour it left unbought, payable in obedience.
 - **Sable** requests Solenne sit the offices with her —
   a private rite she has been saving through every bench
@@ -1192,12 +1252,12 @@ own domain, by her own desire. Its shapes, per member:
   collecting the one confession she was never given, in
   the voice that empties.
 - **Tamsin** calls a drill: posture inspection, the
-  Anchorhold set and held past drill length — the warden
+  Anchorhold set and held past drill length — the druid
   left off the watch taking her watch out on the one
   body she is entitled to hold.
 - **Vesper** summons Solenne to a rite the bench kept
   her from officiating in the field and conducts it on
-  her at camp: the rite-keeper collecting the
+  her at camp: the knight collecting the
   officiation she was owed, with the shrine's grammar
   entire.
 
@@ -1708,24 +1768,24 @@ heard a voice and obeyed it. Each experienced her
 coming as entirely her own choice, because on the
 surface it was one:
 
-- **Wrenna** asked for the expedition's healer posting
+- **Wrenna** asked for the expedition's white mage posting
   herself — twice (§1.1). The call wore her eagerness:
   the infirmary sister who could not say why this
   posting, of all postings, would not let her alone.
-- **Petra** took the quartermaster's transfer as
+- **Petra** took the alchemist's transfer as
   ordinary duty, one more camp to run (§1.2). The call
   wore her competence: a posting accepted without a
   second thought, by the woman who gives everything a
   second thought.
 - **Sable** came with the choir's pilgrimage, the
-  expedition's cantor by assignment (§1.3). The call
+  expedition's black mage by assignment (§1.3). The call
   wore the office's rota: her name simply on the list,
   unremarked by anyone, including her.
-- **Tamsin** accepted the warden's guard posting as
+- **Tamsin** accepted the druid's guard posting as
   she accepts every post (§1.4). The call wore duty:
   the one assignment she never considered refusing,
   and never asked herself why.
-- **Vesper** received the rite-keeper's assignment as
+- **Vesper** received the knight's assignment as
   the office's honour (§1.5). The call wore her
   devotion: of course the rising star was sent; the
   call let her believe the office had chosen as she
@@ -1967,7 +2027,7 @@ The rationale is register and mechanics together: her
 caretaking is the warmest voice in the roster, her
 hands-on tending gives a long-held flame its daily
 shape without a word needing to be said, and the
-healer is the mechanically kindest first companion —
+white mage is the mechanically kindest first companion —
 her system face (§11.2) is care the player already
 understands before any kink system asks to be learned.
 
@@ -2035,7 +2095,7 @@ keyed to system complexity, gentlest lesson first:
 | Petra | Battle | **The equity ledger itself**: expected shares (T-47), boon distribution, the camp economy — the second lesson is accounting for people |
 | Tamsin | Table | **Field control**: holding, rooting, the Anchorhold in battle — the first member whose presence and absence are tactical facts |
 | Sable | Body | **The subtle feeds**: witness pressure (§2.1), the voice-and-trance register, seduction recon — the least mechanical track arrives when the player can read quiet systems |
-| Vesper | World | **Rites and blessings**: blessing craft, sanctified ground, the Breeding endgame — the rite-keeper arrives when rites matter |
+| Vesper | World | **Rites and blessings**: blessing craft, sanctified ground, the Breeding endgame — the knight arrives when rites matter |
 
 **Called is not joined.** §9.1 and §10.1 already
 establish that the call gathered all five to the
@@ -2043,8 +2103,8 @@ valley before the game opens. Joining is the second
 step, and the two are never conflated: before her
 join, a member is **present** — in her post, in the
 world, visible doing the work §1's support column
-names (Petra at the stores, Sable with the choir,
-Tamsin on the watch, Vesper at the rite office) — but
+names (Petra at the stores, Sable with the expedition's
+casters, Tamsin on the watch, Vesper at the rite office) — but
 **not sworn to Solenne's party**. She can be met,
 known, and watched; she cannot be fielded, fed from
 the ledger, or answered for.
@@ -2181,6 +2241,17 @@ question is recorded open exactly as it stood.
   scenes.
 
 ## 12. Amendment 2026-11-27 04:52 PT — the first-night dreams: the meeting, the lust mark, and the teaching (Owner ruling)
+
+**Class-address note 2026-11-27 05:32 PT (Owner
+ruling; see the head note at §1).** The class
+addresses in this section — the submission questions,
+the justifications, the waking beats — read under the
+class reassignment: white mage, alchemist, black mage,
+druid, knight. The swaps are word-level only; every
+scene's structure, beat order, and kink wording intent
+stand exactly as ruled at 04:52 PT, and each swap is
+itemized in the lane record for the Owner's
+confirmation.
 
 **Ruling.** Owner, 2026-11-27 04:52 PT: "have it for
 moondeep that the first night for each of the party
@@ -2522,7 +2593,7 @@ minimal grammar, dark against her skin, at a place
 shaped by her path — Wrenna's at the underside of the
 breast, Petra's at the throat where a collar would
 sit, Sable's behind the ear, where a close voice
-speaks, Tamsin's at the wrist, where the rope sits,
+speaks, Tamsin's at the wrist, where the vine sits,
 Vesper's low on the belly, where Solenne's womb-sigil
 brightens and where her own permitted pendant points.
 It does not fade. As the mark grows it **darkens and
@@ -2531,9 +2602,10 @@ growth the UI reads — so the girl carries her own
 telegraph: she can watch it change, and she does not
 know what it is. She knows only that it came with the
 dream, that it is hers, and that no one must see it:
-each girl conceals it (a healer's dressing, a collar's
-excuse, a choir's loose hair, a warden's wrist-wrap, a
-sash worn higher), and the concealment is part of her
+each girl conceals it (a white mage's dressing, a
+collar's excuse, a black mage's loose hair, a druid's
+wrist-wrap, a sash worn higher), and the concealment
+is part of her
 waking life from the first morning. The order has no
 name for it; §8's hiding (design-setting.md) covers it
 as it covers the draw — a private sign on a sister,
@@ -2666,12 +2738,13 @@ is how you will do it to her, at her fullest, and this
 is what it will teach her body to expect. The boon
 and the bane (§12.3): her milk will heal the party;
 her need will spend her turns; both are the same
-fullness, and a healer of all people should know a
+fullness, and a white mage of all people should know a
 dose from a dependency.
 
-**The embrace.** Wrenna's justification is a healer's,
-and it is airtight inside her own practice: *a healer
-who is never emptied sours, and a soured healer's
+**The embrace.** Wrenna's justification is a white
+mage's, and it is airtight inside her own practice:
+*a white mage who is never emptied sours, and a soured
+white mage's
 hands go cruel without her knowing.* She has dosed
 every craving in the valley but her own, and she
 names the dream as the treatment she has been
@@ -2685,7 +2758,7 @@ what makes it hers.
 **The question.** Umbra, at the end, hands still on
 her: **"Who fills you, sister — and who
 empties you?"** Wrenna names her, both times, in one
-breath — and the acknowledgment is a nurse's, exact
+breath — and the acknowledgment is a white mage's, exact
 even here: *you do.*
 
 **The waking.** She wakes soaked and shaking in the
@@ -2698,9 +2771,9 @@ acute arousal, cause unknown; no draught administered*
 — and then, the signal: she administers one anyway.
 A draught she has never prescribed for this, measured
 with a hand that does not shake, drunk with her eyes
-open. The healer has begun treating herself for the
-dream, on the dream's own schedule. Her lust cycle
-has begun, and it is wearing a nurse's handwriting.
+open. The white mage has begun treating herself for
+the dream, on the dream's own schedule. Her lust cycle
+has begun, and it is wearing a white mage's handwriting.
 
 ### 12.5 Petra — Slave — the camp, in perfect order
 
@@ -2709,7 +2782,7 @@ and never once seen it: stores tallied to the grain,
 fires banked, every rope coiled, every boot paired —
 the whole expedition asleep inside an order so
 complete it has a sound, like a held breath. On the
-quartermaster's table stand two ledgers: hers, and a
+alchemist's table stand two ledgers: hers, and a
 second she has never seen, ruled in teal, already
 open to a page with her name at its head. Umbra sits
 at her table wearing Solenne's face and the patience
@@ -2735,12 +2808,12 @@ her service will pay the party's wages and hold its
 house; her need will kneel her mid-scene and wait,
 initiative gone, until the service completes — the
 arrangement she craves is the arrangement that takes
-her deciding, and a quartermaster should price what
+her deciding, and an alchemist should price what
 she purchases.
 
 **The embrace.** Petra's justification is the
 ledger's, and she would defend it at any audit: *the
-camp's one unmanaged asset is its quartermaster.* She
+camp's one unmanaged asset is its alchemist.* She
 has budgeted every appetite in the expedition except
 the one holding the pen, and an unbudgeted appetite
 is how camps actually fall — not in battle, in the
@@ -2782,7 +2855,7 @@ carried for other people, weighed at all hours, and
 her own, the one she has never made, known entire.
 The seduction gives her §1.3's kept-pole as liturgy:
 the voice talks her down — slowly, kindly, with a
-cantor's own craft returned to her perfected — the
+black mage's own craft returned to her perfected — the
 thinking done elsewhere, the deciding set down piece
 by piece like the offices' responses, until the
 emptying she has rehearsed alone a thousand times is
@@ -2815,11 +2888,11 @@ completed — her turn, arrived at last, in the order
 she herself keeps. She is not falling. She is being
 relieved by the same mercy she has administered for
 years, and she accepts it for the confessional's sake
-and for Solenne's: a cantor who has been emptied
+and for Solenne's: a black mage who has been emptied
 herself will sing the girl down *truly*, not by rote.
 
 **The question.** Umbra, close, in the register of
-the responses: **"Who thinks for you, cantor, when
+the responses: **"Who thinks for you, black mage, when
 you are done thinking?"** Sable's acknowledgment
 comes in the offer-and-please grammar the dream has
 taught her to answer in — and it is an answer, hers,
@@ -2845,7 +2918,7 @@ of her life.
 **The dream.** Her post: the watch-wall above the
 valley's road, the Anchorhold ground, the dead hour
 when the watch is most alone. Everything is as she
-left it — except the second set of ropes laid out on
+left it — except the living vines laid out on
 the wall's stone in order, checked, coiled, waiting,
 in a keeper's arrangement she recognizes as her own
 standard and did not make. Umbra stands the relief
@@ -2855,55 +2928,55 @@ watch is handed over formally, the ground is held by
 another, and for the first time in Tamsin's service
 the stillness is not hers to perform. The seduction
 gives her §1.4's kept-pole as the post's own grammar:
-she is tied — expertly, safely, with her own knots
+she is bound — expertly, safely, with her own vines
 returned to her by better hands — and left, held,
-the watch kept by someone else's rope, her body
+the watch kept by someone else's living grip, her body
 finally the thing that is guarded.
 
-**The teaching.** On her own body, the rigging
-curriculum (§7.4): the tie laid in the order the rope
-was laid (§15.7's knot sequence, learned from inside
-it), circulation checked, the Anchorhold set and its
-ground chosen, the difference between a hold that
-rests a girl and a hold that merely stops her — and
-the transfer, in a warden's terms: you are the party's
+**The teaching.** On her own body, the binding
+curriculum (§7.4): the binding laid in the order the
+vine was laid (§15.7's knot sequence, learned from
+inside it), circulation checked, the Anchorhold set
+and its ground chosen, the difference between a hold
+that rests a girl and a hold that merely stops her —
+and the transfer, in a druid's terms: you are the party's
 restraint-safety surface, and Solenne's body will
 trust your hands exactly as yours have trusted these;
 that trust is the craft, and the craft is now yours
 to use on her. The boon and the bane (§12.3): her
 holding will make the party's ground untakeable; her
 need will take the Anchorhold unbidden, on the
-craving's ground — a warden should know which of her
+craving's ground — a druid should know which of her
 posts are hers and which are her body's.
 
 **The embrace.** Tamsin's justification is duty's own
 logic, and she states it the way she states
 everything, flatly: *a post with no relief written
 into its orders is a post its command has abandoned,
-and a warden does not refuse a lawful relief when it
+and a druid does not refuse a lawful relief when it
 finally arrives.* She has stood every watch she was
 ever given. Standing down, once, in the one place it
 could be offered, is not dereliction — it is what the
 orders are for. She takes it for the watch's sake,
 and for the girl she will hold the ground for
-tomorrow: a rested warden holds longer. The argument
+tomorrow: a rested druid holds longer. The argument
 is sound. She knows exactly what it is an argument
 for. Both things ride in her voice when she makes it.
 
-**The question.** Umbra checks the last knot, steps
+**The question.** Umbra checks the last binding, steps
 back, and asks it as a relief asks a post: **"Who
-holds the warden?"** Tamsin answers from inside the
-rope, in the flat voice she uses for reports: *you
+holds the druid?"** Tamsin answers from inside the
+vine, in the flat voice she uses for reports: *you
 do. Hold it properly.*
 
 **The waking.** She wakes in her bunk with her heart
 slamming and the evidence soaked through her
-nightclothes, and does a warden's round of the only
+nightclothes, and does a druid's round of the only
 post she has failed to secure: her own body. Door:
 barred. Watch: stood. Knots of her nightclothes:
 intact. The mark at her wrist: new, dark, and not in
 any report she will ever file. The signal: she
-re-ties her keeper's knot over it with hands that
+re-grows her keeper's vine over it with hands that
 shake — the wrist-wrap she will wear from that
 morning — and then goes to her post **early**, and
 when the bell relieves her at dawn she does not come
@@ -2923,8 +2996,8 @@ niche like a coal. Vesper officiates the opening
 alone, perfectly, for no one, until the voice speaks
 from the celebrant's place wearing Solenne's face and
 informs her, in the office's own register, of the
-error in the arrangements: the rite has a keeper and
-no subject, and the keeper has been the error all
+error in the arrangements: the rite has a knight and
+no subject, and the knight has been the error all
 along. The seduction gives her §1.5's kept-pole as
 sacrament: she is taken down from the officiant's
 place and put in the vessel's — present, receive, the
@@ -2941,11 +3014,11 @@ they were written (§15.8's rite sequence, learned
 from the vessel's side of it), the reading of a
 gestation's approach — and the transfer, in the
 office's grammar: you will conduct this on Solenne,
-keeper, and now you will conduct it *knowing* — every
+knight, and now you will conduct it *knowing* — every
 step of the liturgy is a thing that will be done to
 her body, by your hands, in the shrine's name. The
 boon and the bane (§12.3), and Umbra does not soften
-the track's bargain for its keeper: her receiving
+the track's bargain for its knight: her receiving
 will charge the gestation toward blessings the order
 runs on; and every filling blesses the enemy who
 gives it, massively, and the rite she will conduct
@@ -2954,9 +3027,9 @@ officiate a road whose price is paid by her own
 party, in the open, at her own hands.
 
 **The embrace.** Vesper's justification is the
-office's doctrine turned on its keeper, and it is
+office's doctrine turned on its knight, and it is
 the most dangerous of the five because it is
-*orthodox*: *a rite-keeper who has never been a
+*orthodox*: *an officiant who has never been a
 vessel cannot truly officiate — she conducts a door
 she has never walked through, and the office's whole
 authority rests on the rite being real.* She has
@@ -2972,11 +3045,11 @@ promotion.
 **The question.** Umbra takes up the office's seal,
 and asks it in the liturgy's own form — the celebrant
 examined at last: **"You conduct every rite but your
-own, keeper. Who conducts yours?"** Vesper answers
+own, knight. Who conducts yours?"** Vesper answers
 in the register she has used at a hundred altars, and
 means it for the first time as the subject: *you do.*
 
-**The waking.** She wakes in the rite-keeper's cell
+**The waking.** She wakes in the knight's cell
 with the arousal still on her like a second office
 and the bedding's evidence soaked plain, and she
 does the most Vesper thing available to her: she
