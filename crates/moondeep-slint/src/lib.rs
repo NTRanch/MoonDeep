@@ -45,7 +45,7 @@ use std::sync::{Arc, Mutex};
 use std::time::{Duration, Instant};
 
 use audio::{Cue, Levels, SilentSink, Sink};
-use logic::{Game, Speaker, Track};
+use logic::{Game, Member, MemberStatus, Speaker, Track};
 use settings::Settings;
 use slint::{ModelRc, Timer, TimerMode, VecModel};
 
@@ -271,6 +271,129 @@ fn refresh(ui: &AppWindow, shell: &Shell) {
         .map(|l| l.as_str().into())
         .collect();
     ui.set_log_lines(ModelRc::new(VecModel::from(log_lines)));
+
+    // ---- the campaign: the chapter and the party ----
+    let chapter = game.chapter();
+    ui.set_chapter_label(format!("Chapter {} — {}", chapter.number(), chapter.name()).into());
+    ui.set_chapter_intro(chapter.intro_line().into());
+    let objectives: Vec<slint::SharedString> = game
+        .chapter_objectives()
+        .iter()
+        .map(|(text, done)| format!("{} {text}", if *done { "✓" } else { "·" }).into())
+        .collect();
+    ui.set_objectives(ModelRc::new(VecModel::from(objectives)));
+    ui.set_can_advance(game.can_advance());
+    match game.pending_join() {
+        Some(member) => {
+            ui.set_join_pending(true);
+            ui.set_join_title(
+                format!(
+                    "{} — {} — waits at the chapter's turning",
+                    member.name(),
+                    member.role()
+                )
+                .into(),
+            );
+            ui.set_join_text(member.join_line().into());
+        }
+        None => {
+            ui.set_join_pending(false);
+            ui.set_join_title("".into());
+            ui.set_join_text("".into());
+        }
+    }
+    let party: Vec<MemberRow> = Member::ALL
+        .iter()
+        .map(|m| {
+            let s = game.member(*m);
+            let (status, detail) = match s.status {
+                MemberStatus::Present => (
+                    "at her post".to_string(),
+                    format!(
+                        "{} · her lesson, when she is sworn: {}",
+                        m.post(),
+                        m.lesson_name()
+                    ),
+                ),
+                MemberStatus::Active => (
+                    "fielded".to_string(),
+                    format!(
+                        "{} · neglect {} rest(s) · equity {} share(s){}",
+                        m.lesson_name(),
+                        s.neglect,
+                        s.equity,
+                        if s.dreamed {
+                            ""
+                        } else {
+                            " · her first-night dream has not come"
+                        }
+                    ),
+                ),
+                MemberStatus::Benched => (
+                    if s.announced {
+                        "benched — recompense announced".to_string()
+                    } else {
+                        "benched".to_string()
+                    },
+                    format!(
+                        "{} · neglect {} rest(s) · equity {} share(s) · the bench accrues",
+                        m.lesson_name(),
+                        s.neglect,
+                        s.equity
+                    ),
+                ),
+            };
+            MemberRow {
+                name: m.name().into(),
+                role: m.role().into(),
+                status: status.into(),
+                lesson: m.lesson_name().into(),
+                detail: detail.into(),
+                erosion: s.erosion,
+                joined: s.status != MemberStatus::Present,
+                active: s.status == MemberStatus::Active,
+                can_act: s.status == MemberStatus::Active
+                    && s.dreamed
+                    && s.last_act_day != game.day(),
+                attended: s.last_attend_day == game.day(),
+                act_label: m.verb_name().into(),
+            }
+        })
+        .collect();
+    ui.set_party(ModelRc::new(VecModel::from(party)));
+    match game.ending() {
+        Some(ending) => {
+            ui.set_campaign_complete(true);
+            ui.set_can_conclude(false);
+            ui.set_ending_label(
+                format!(
+                    "Filed by the chronicle: {}. The nights continue.",
+                    ending.name()
+                )
+                .into(),
+            );
+        }
+        None => {
+            ui.set_campaign_complete(false);
+            match game.ending_available() {
+                Some(ending) => {
+                    ui.set_can_conclude(true);
+                    ui.set_ending_label(
+                        format!(
+                            "Depth offers an ending: {}. {}",
+                            ending.name(),
+                            ending.line()
+                        )
+                        .into(),
+                    );
+                }
+                None => {
+                    ui.set_can_conclude(false);
+                    ui.set_ending_label("".into());
+                }
+            }
+        }
+    }
 }
 
 /// Refresh the save-slot panel and the title's Continue gate.
@@ -283,7 +406,8 @@ fn scan_slots(ui: &AppWindow, shell: &Shell) {
                 SlotRow {
                     title: format!("Slot {slot} — Day {}", game.day()).into(),
                     detail: format!(
-                        "{} clause(s) in force · Umbra {}% · Faith ◆{}/{}",
+                        "{} chapter · {} clause(s) in force · Umbra {}% · Faith ◆{}/{}",
+                        game.chapter().name(),
                         game.live_clause_count(),
                         game.share_umbra(),
                         game.faith(),
@@ -643,20 +767,26 @@ pub fn run(data_dir: PathBuf) -> Result<(), slint::PlatformError> {
         let weak = ui.as_weak();
         ui.on_rest(move || {
             let Some(ui) = weak.upgrade() else { return };
-            let day = if let Ok(mut g) = shell.game.lock() {
+            let (day, scene) = if let Ok(mut g) = shell.game.lock() {
                 g.rest();
-                g.day()
+                (g.day(), g.take_scene_line())
             } else {
                 return;
             };
-            set_line(
-                &ui,
-                &shell,
-                Speaker::Solenne,
-                &format!(
-                    "Day {day}. I rested at the well's edge — she let me. That worries me more."
+            match scene {
+                // The night had its own event — a dream, a
+                // telegraphed recompense, a collection. It
+                // speaks instead of the stock line.
+                Some(line) => set_line(&ui, &shell, Speaker::Solenne, &line),
+                None => set_line(
+                    &ui,
+                    &shell,
+                    Speaker::Solenne,
+                    &format!(
+                        "Day {day}. I rested at the well's edge — she let me. That worries me more."
+                    ),
                 ),
-            );
+            }
             refresh(&ui, &shell);
             pump(&shell);
             shell.autosave();
@@ -837,6 +967,178 @@ pub fn run(data_dir: PathBuf) -> Result<(), slint::PlatformError> {
                     &shell,
                     Speaker::Solenne,
                     "Sworn again. The church charged double, and she paid it gladly.",
+                ),
+                Ok(Err(e)) => set_line(&ui, &shell, Speaker::Solenne, &format!("{e}")),
+                Err(_) => return,
+            }
+            refresh(&ui, &shell);
+            pump(&shell);
+            shell.autosave();
+            scan_slots(&ui, &shell);
+        });
+    }
+
+    // ---- the campaign verbs ----
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_accept_join(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            let result = shell.game.lock().map(|mut g| {
+                let member = g.accept_join()?;
+                Ok::<_, logic::GameError>((member, g.take_scene_line()))
+            });
+            match result {
+                Ok(Ok((member, scene))) => set_line(
+                    &ui,
+                    &shell,
+                    Speaker::Solenne,
+                    &scene.unwrap_or_else(|| {
+                        format!(
+                            "{} is sworn. The party is larger, and so is the ledger.",
+                            member.name()
+                        )
+                    }),
+                ),
+                Ok(Err(e)) => set_line(&ui, &shell, Speaker::Solenne, &format!("{e}")),
+                Err(_) => return,
+            }
+            refresh(&ui, &shell);
+            pump(&shell);
+            shell.autosave();
+            scan_slots(&ui, &shell);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_advance_chapter(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            let result = shell.game.lock().map(|mut g| {
+                let chapter = g.advance_chapter()?;
+                Ok::<_, logic::GameError>((chapter, g.take_scene_line()))
+            });
+            match result {
+                Ok(Ok((chapter, scene))) => set_line(
+                    &ui,
+                    &shell,
+                    Speaker::Solenne,
+                    &scene.unwrap_or_else(|| chapter.intro_line().to_string()),
+                ),
+                Ok(Err(e)) => set_line(&ui, &shell, Speaker::Solenne, &format!("{e}")),
+                Err(_) => return,
+            }
+            refresh(&ui, &shell);
+            pump(&shell);
+            shell.autosave();
+            scan_slots(&ui, &shell);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_member_act(move |index| {
+            let Some(ui) = weak.upgrade() else { return };
+            let Some(member) = Member::ALL.get(index as usize).copied() else {
+                return;
+            };
+            let result = shell.game.lock().map(|mut g| g.member_act(member));
+            match result {
+                Ok(Ok(line)) => set_line(&ui, &shell, Speaker::Solenne, &line),
+                Ok(Err(e)) => set_line(&ui, &shell, Speaker::Solenne, &format!("{e}")),
+                Err(_) => return,
+            }
+            refresh(&ui, &shell);
+            pump(&shell);
+            shell.autosave();
+            scan_slots(&ui, &shell);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_attend(move |index| {
+            let Some(ui) = weak.upgrade() else { return };
+            let Some(member) = Member::ALL.get(index as usize).copied() else {
+                return;
+            };
+            let result = shell.game.lock().map(|mut g| g.attend(member));
+            match result {
+                Ok(Ok(())) => set_line(
+                    &ui,
+                    &shell,
+                    Speaker::Solenne,
+                    &format!(
+                        "{} is attended to — her share, in the open, where she can see it entered.",
+                        member.name()
+                    ),
+                ),
+                Ok(Err(e)) => set_line(&ui, &shell, Speaker::Solenne, &format!("{e}")),
+                Err(_) => return,
+            }
+            refresh(&ui, &shell);
+            pump(&shell);
+            shell.autosave();
+            scan_slots(&ui, &shell);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_swap_member(move |index| {
+            let Some(ui) = weak.upgrade() else { return };
+            let Some(member) = Member::ALL.get(index as usize).copied() else {
+                return;
+            };
+            let result = shell.game.lock().map(|mut g| g.swap_member(member));
+            match result {
+                Ok(Ok(())) => {
+                    let status = shell
+                        .game
+                        .lock()
+                        .map(|g| g.member(member).status)
+                        .unwrap_or(MemberStatus::Present);
+                    set_line(
+                        &ui,
+                        &shell,
+                        Speaker::Solenne,
+                        &match status {
+                            MemberStatus::Active => format!("{} is fielded. The roster is decided for this cycle.", member.name()),
+                            MemberStatus::Benched => format!("{} takes the bench. What the bench accrues, it accrues in the open.", member.name()),
+                            MemberStatus::Present => "The roster stands.".to_string(),
+                        },
+                    );
+                }
+                Ok(Err(e)) => set_line(&ui, &shell, Speaker::Solenne, &format!("{e}")),
+                Err(_) => return,
+            }
+            refresh(&ui, &shell);
+            pump(&shell);
+            shell.autosave();
+            scan_slots(&ui, &shell);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_conclude_ending(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            let result = shell.game.lock().map(|mut g| {
+                let ending = g.conclude_ending()?;
+                Ok::<_, logic::GameError>((ending, g.take_scene_line()))
+            });
+            match result {
+                Ok(Ok((ending, scene))) => set_line(
+                    &ui,
+                    &shell,
+                    Speaker::Solenne,
+                    &scene.unwrap_or_else(|| ending.line().to_string()),
                 ),
                 Ok(Err(e)) => set_line(&ui, &shell, Speaker::Solenne, &format!("{e}")),
                 Err(_) => return,

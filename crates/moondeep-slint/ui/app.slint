@@ -39,6 +39,20 @@ export struct SlotRow {
     exists: bool,
 }
 
+export struct MemberRow {
+    name: string,
+    role: string,
+    status: string,
+    lesson: string,
+    detail: string,
+    erosion: int,
+    joined: bool,
+    active: bool,
+    can-act: bool,
+    attended: bool,
+    act-label: string,
+}
+
 component Btn inherits Rectangle {
     in property <string> text;
     in property <bool> enabled: true;
@@ -181,6 +195,19 @@ export component AppWindow inherits Window {
     in property <[TrackRow]> tracks;
     in property <[string]> log-lines;
 
+    // --- the campaign (the levels): chapters and the party ---
+    in property <string> chapter-label: "Chapter 1 — Charter";
+    in property <string> chapter-intro: "";
+    in property <[string]> objectives;
+    in property <bool> can-advance: false;
+    in property <bool> join-pending: false;
+    in property <string> join-title: "";
+    in property <string> join-text: "";
+    in property <[MemberRow]> party;
+    in property <string> ending-label: "";
+    in property <bool> can-conclude: false;
+    in property <bool> campaign-complete: false;
+
     // --- saves & options ---
     in property <bool> has-save: false;
     in property <[SlotRow]> slots;
@@ -197,6 +224,7 @@ export component AppWindow inherits Window {
     in-out property <bool> card-open: false;
     in-out property <bool> show-ledger: false;
     in-out property <bool> show-tracks: false;
+    in-out property <bool> show-party: false;
     in-out property <float> parallax: (scene-touch.mouse-x / root.width) * 2.0 - 1.0;
     animate parallax { duration: 250ms; easing: ease-out; }
 
@@ -210,6 +238,12 @@ export component AppWindow inherits Window {
     callback invest(int);
     callback purify(int);
     callback reswear();
+    callback accept-join();
+    callback advance-chapter();
+    callback member-act(int);
+    callback attend(int);
+    callback swap-member(int);
+    callback conclude-ending();
     callback ident-skip();
     callback new-game();
     callback open-slots(int);
@@ -713,7 +747,7 @@ export component AppWindow inherits Window {
             x: 0px;
             y: 0px;
             width: 100%;
-            height: 232px;
+            height: 276px;
             background: #0d0a18d9;
 
             VerticalLayout {
@@ -774,6 +808,12 @@ export component AppWindow inherits Window {
                             font-size: 11px;
                             color: #9fd8ce;
                         }
+
+                        Text {
+                            text: root.chapter-label + (root.join-pending ? " · " + root.join-title + " waits to be sworn" : "") + (root.campaign-complete ? " · " + root.ending-label : "");
+                            font-size: 11px;
+                            color: #e8c87a;
+                        }
                     }
                 }
 
@@ -794,6 +834,7 @@ export component AppWindow inherits Window {
                         clicked => {
                             root.show-ledger = !root.show-ledger;
                             root.show-tracks = false;
+                            root.show-party = false;
                         }
                     }
 
@@ -802,12 +843,23 @@ export component AppWindow inherits Window {
                         clicked => {
                             root.show-tracks = !root.show-tracks;
                             root.show-ledger = false;
+                            root.show-party = false;
                         }
                     }
                 }
 
                 HorizontalLayout {
                     spacing: 8px;
+
+                    Btn {
+                        text: root.show-party ? "The Moonwell" : "Party & Chapter";
+                        bg: root.join-pending ? #4a2d5a : #2a2140;
+                        clicked => {
+                            root.show-party = !root.show-party;
+                            root.show-ledger = false;
+                            root.show-tracks = false;
+                        }
+                    }
 
                     Btn {
                         text: "Save";
@@ -1204,6 +1256,222 @@ export component AppWindow inherits Window {
                     text: "Return to the moonwell";
                     clicked => {
                         root.show-tracks = false;
+                    }
+                }
+            }
+        }
+
+        // ===== Party & Chapter — the campaign panel =====
+        // The level the campaign stands in, its exit
+        // conditions legible in the open, the roster with
+        // its gauges (party §5.3/§8: erosion and neglect
+        // read on the roster screen, never a surprise),
+        // and the rest-point decisions: swear, swap,
+        // attend, work a lesson, turn the chapter.
+        if root.show-party: Rectangle {
+            width: 100%;
+            height: 100%;
+            background: #f1e6cb;
+
+            VerticalLayout {
+                padding: 16px;
+                padding-top: 46px;
+                spacing: 10px;
+
+                Text {
+                    text: root.chapter-label;
+                    font-size: 24px;
+                    font-family: "serif";
+                    color: #3a2410;
+                }
+
+                Text {
+                    text: root.chapter-intro;
+                    font-size: 12px;
+                    color: #6a5a44;
+                    wrap: word-wrap;
+                }
+
+                VerticalLayout {
+                    spacing: 2px;
+
+                    for line in root.objectives: Text {
+                        text: line;
+                        font-size: 13px;
+                        color: #2b2118;
+                    }
+                }
+
+                if root.join-pending: Rectangle {
+                    background: #f7ecd2;
+                    border-color: #b08d3e;
+                    border-width: 1px;
+                    border-radius: 8px;
+
+                    VerticalLayout {
+                        padding: 12px;
+                        spacing: 6px;
+
+                        Text {
+                            text: root.join-title;
+                            font-size: 15px;
+                            font-weight: 700;
+                            color: #3a2410;
+                        }
+
+                        Text {
+                            text: root.join-text;
+                            font-size: 12px;
+                            color: #2b2118;
+                            wrap: word-wrap;
+                        }
+
+                        Btn {
+                            text: "SWEAR HER IN";
+                            bg: #4a2d5a;
+                            clicked => {
+                                root.accept-join();
+                            }
+                        }
+                    }
+                }
+
+                if root.can-conclude || root.campaign-complete: Rectangle {
+                    background: #171231;
+                    border-radius: 8px;
+
+                    VerticalLayout {
+                        padding: 12px;
+                        spacing: 6px;
+
+                        Text {
+                            text: root.ending-label;
+                            font-size: 13px;
+                            color: #f3e5c8;
+                            wrap: word-wrap;
+                        }
+
+                        if root.can-conclude: Btn {
+                            text: "FILE THE ENDING";
+                            bg: #8a6d2f;
+                            clicked => {
+                                root.conclude-ending();
+                            }
+                        }
+                    }
+                }
+
+                Btn {
+                    text: "TURN THE CHAPTER";
+                    enabled: root.can-advance;
+                    bg: #0f6a5e;
+                    clicked => {
+                        root.advance-chapter();
+                    }
+                }
+
+                ListView {
+                    for row[index] in root.party: Rectangle {
+                        height: 148px;
+                        border-radius: 8px;
+                        background: #f7ecd2;
+                        border-color: #b08d3e;
+                        border-width: 1px;
+
+                        VerticalLayout {
+                            padding: 10px;
+                            spacing: 4px;
+
+                            HorizontalLayout {
+                                spacing: 8px;
+
+                                Text {
+                                    text: row.name + " — " + row.role;
+                                    font-size: 15px;
+                                    font-weight: 700;
+                                    color: #3a2410;
+                                }
+
+                                Rectangle { }
+
+                                Text {
+                                    text: row.status;
+                                    font-size: 11px;
+                                    color: #7a5a20;
+                                    vertical-alignment: center;
+                                }
+                            }
+
+                            Text {
+                                text: row.detail;
+                                font-size: 11px;
+                                color: #6a5a44;
+                                wrap: word-wrap;
+                            }
+
+                            if row.joined: HorizontalLayout {
+                                spacing: 8px;
+
+                                Text {
+                                    text: "erosion " + row.erosion;
+                                    font-size: 11px;
+                                    color: row.erosion >= 60 ? #a33b3b : #2b2118;
+                                    vertical-alignment: center;
+                                }
+
+                                Rectangle {
+                                    width: 110px;
+                                    height: 8px;
+                                    background: #d8c49a;
+                                    border-radius: 4px;
+
+                                    Rectangle {
+                                        width: row.erosion * 1.1px;
+                                        height: 100%;
+                                        background: row.erosion >= 60 ? #e05555 : #8a6d2f;
+                                        border-radius: 4px;
+                                    }
+                                }
+
+                                Rectangle { }
+                            }
+
+                            if row.joined: HorizontalLayout {
+                                spacing: 8px;
+
+                                Btn {
+                                    text: row.act-label;
+                                    enabled: row.can-act;
+                                    bg: #0f6a5e;
+                                    clicked => {
+                                        root.member-act(index);
+                                    }
+                                }
+
+                                Btn {
+                                    text: "Attend ◆2";
+                                    enabled: !row.attended;
+                                    clicked => {
+                                        root.attend(index);
+                                    }
+                                }
+
+                                Btn {
+                                    text: row.active ? "Bench" : "Field";
+                                    bg: #6a4a3a;
+                                    clicked => {
+                                        root.swap-member(index);
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                Btn {
+                    text: "Return to the moonwell";
+                    clicked => {
+                        root.show-party = false;
                     }
                 }
             }
