@@ -310,3 +310,43 @@
   original naming. File paths, package ids, code identifiers
   (including the `odile-first` clause slug), and artefact
   names are not renamed.
+- NEED PRESSURE — VISIBLE; DETERMINISTIC AT CAP
+  (2026-11-26 22:40 PT): Walk part 2, Decision 13. Need
+  pressure is telegraphed — the player reads it as it
+  builds — and at the cap fixation fires deterministically
+  at her next turn in its arena; there is no probability
+  roll. Below the cap, enemy/world triggers raise pressure
+  faster on high tracks: susceptibility is a property of
+  pressure gain, never of fire chance. Written as
+  docs/design-contracts.md §15.6, resolving the trigger
+  items in §14.5/§15.5.
+- FIXATION — ARENA-ONLY FIRING (2026-11-26 22:40 PT):
+  Walk part 2, Decision 14. Pressure exists everywhere
+  (decaying at rest, §14.6) but a forced state fires only
+  in its path's own arena — battle for Dairy and Doll,
+  the table for Service. At cap outside the arena she is
+  visibly distracted, in portrait and dialogue, and the
+  state waits: entering the arena at cap is the player's
+  chosen consequence. §15.6.
+- NEED FEED — PROPORTIONAL TO OUTPUT (2026-11-26
+  22:40 PT): Walk part 2, Decision 15. Investment raises
+  the ceiling on a path's output axes; the need feed is
+  proportional to the output actually produced by a use.
+  Investment never reduces the per-unit price of the
+  body. §15.6.
+- CROSS-TRACK PRESSURE — GAIN, NOT STOCK (2026-11-26
+  22:41 PT): Walk part 2, Decision 16. Pressure stocks
+  never transfer between tracks — no bleed, no overflow,
+  no shared pool. Cross-talk is through gain only: while
+  one fixation is live, every other track's pressure gain
+  rises. §15.6.
+- SERVICE FIXATION — NO BATTLE EXCEPTION (2026-11-26
+  22:41 PT): Walk part 2, Decision 17. The waiting fires
+  only at the table; it never takes a battle turn. Battle
+  can load Service pressure to cap (enemy pressure under
+  §12.4, Decision 16 gain cross-talk), and the fixation
+  then fires on her return to the table. The Yield stance
+  remains a chosen tactic, not a fixation. With Decisions
+  13–17, walk part 2 is complete: every design-shape item
+  in §14.5/§15.5 is resolved (§15.6, §14.6); only numeric
+  tuning remains open. §15.6.

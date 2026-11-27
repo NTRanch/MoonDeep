@@ -762,26 +762,39 @@ it ends, as §14.3 states, by completing.
 
 ### 14.5 Open tuning — undecided, labelled as such
 
-The following are tuning, not law. None is decided by this
-section; each is fixed when content is authored, under the same
-registry discipline as §4:
+The following began as tuning, not law. Its design-shape
+questions were resolved by walk part 2 (§15.6); the struck
+items below point there. What remains open here is numeric
+only — values fixed when content is authored, under the
+same registry discipline as §4:
 
-- The need-pressure curve: how much each milking feeds, whether
-  and how fast pressure decays, and the level at which forced
-  need can fire.
-- Trigger shape: probabilistic once pressure is high, or
-  deterministic at a pressure cap.
+- The need-pressure curve: ~~how much each milking feeds,
+  whether and how fast pressure decays, and the level at
+  which forced need can fire~~ as a design shape. **RESOLVED
+  2026-11-26 22:40 PT — the feed is proportional to output
+  (Decision 15), pressure decays slowly at rest (§14.6),
+  and the cap fires deterministically (Decision 13); see
+  §15.6.** The curve's numeric values remain open tuning.
+- ~~Trigger shape: probabilistic once pressure is high, or
+  deterministic at a pressure cap.~~ **RESOLVED 2026-11-26
+  22:40 PT — deterministic at cap, telegraphed (Decision
+  13; §15.6).**
 - Heal numbers: base heal per serving, and the per-investment
   steps on both of §14.2's axes.
 - Rhythm window: press timing tolerance, and presses to
   complete.
-- Whether need pressure also builds or presses outside battle,
-  or is battle-only.
+- ~~Whether need pressure also builds or presses outside
+  battle, or is battle-only.~~ **RESOLVED 2026-11-26
+  22:40 PT — pressure exists everywhere; fixation fires
+  only in its arena (Decision 14; §15.6).**
 - ~~Whether purification rites (§13.4) vent need pressure
   between battles, and at what exchange.~~ **RESOLVED
   2026-11-26 22:34 PT — not tuning: purification does not vent
   need pressure (§14.6).**
-- Whether skill investment changes the need fed per milking.
+- ~~Whether skill investment changes the need fed per
+  milking.~~ **RESOLVED 2026-11-26 22:40 PT — the feed is
+  proportional to output; investment raises the ceiling
+  (Decision 15; §15.6).**
 
 **Cross-references.** The economy is §13's throughout: Lust
 spends (§13.1), track marks (§13.2), paired embodiment
@@ -1027,26 +1040,46 @@ only one this section grants.
 
 ### 15.5 Open tuning — undecided, labelled as such
 
-Tuning for §15 as a whole, decided per path when its
-content is authored, under the same registry discipline as
-§4 — not invented here:
+Tuning for §15 as a whole. Its design-shape questions were
+resolved by walk part 2 (§15.6); the struck items below
+point there. What remains open is numeric only — values
+decided per path when its content is authored, under the
+same registry discipline as §4 — not invented here:
 
-- Each track's need-pressure curve: feed per use, decay at
-  rest, and the level at which fixation can fire.
-- Trigger shape per path: probabilistic once pressure is
-  high, or deterministic at a pressure cap.
-- Investment steps on each path's axes, and whether
-  investment changes the need fed per use (carried open
-  from §14.5).
+- Each track's need-pressure curve: ~~feed per use, decay
+  at rest, and the level at which fixation can fire~~ as a
+  design shape. **RESOLVED 2026-11-26 22:40 PT — feed is
+  proportional to output (Decision 15), pressure decays at
+  rest (§14.6), and the cap fires deterministically
+  (Decision 13); see §15.6.** Each track's numeric curve
+  and cap value remain open tuning.
+- ~~Trigger shape per path: probabilistic once pressure is
+  high, or deterministic at a pressure cap.~~ **RESOLVED
+  2026-11-26 22:40 PT — deterministic at cap, telegraphed,
+  on every path (Decision 13; §15.6).**
+- Investment steps on each path's axes remain numeric
+  tuning. ~~Whether investment changes the need fed per
+  use (carried open from §14.5).~~ **RESOLVED 2026-11-26
+  22:40 PT — the feed is proportional to output; investment
+  raises the ceiling and never lowers the per-unit price
+  (Decision 15; §15.6).**
 - Each resolution sequence's timing: window tolerance, and
   inputs to complete.
-- Whether a path's fixation can fire in a secondary arena,
-  and at what pressure premium. (Doll's two forms are
-  ruled above as one state in two arenas; whether
+- ~~Whether a path's fixation can fire in a secondary
+  arena, and at what pressure premium. (Doll's two forms
+  are ruled above as one state in two arenas; whether
   Service's waiting can ever take a battle turn is open,
-  and defaults to no.)
-- Cross-track pressure: whether one path's fixation bleeds
-  pressure onto another track, or tracks stay sealed.
+  and defaults to no.)~~ **RESOLVED 2026-11-26 22:40–22:41 PT
+  — fixation fires only in its path's own arena (Decision
+  14), and the Service battle exception is denied
+  (Decision 17); see §15.6. Doll's two forms stand as one
+  state in the two arenas §15.3 rules native to that
+  track.**
+- ~~Cross-track pressure: whether one path's fixation
+  bleeds pressure onto another track, or tracks stay
+  sealed.~~ **RESOLVED 2026-11-26 22:41 PT — no stock
+  bleed; cross-talk through gain only (Decision 16;
+  §15.6).**
 
 **Cross-references.** The pattern is §13.3's
 paired-threshold law, generalized from §14's worked route:
@@ -1057,3 +1090,63 @@ resolution (§14.6). Track substance — acts, installs,
 skills, disobedience acts, endings — is the tracks doc's
 §4 throughout; this section adds the dynamic, and amends
 nothing there.
+
+### 15.6 Resolutions 2026-11-26 22:40–22:41 PT — walk part 2 (Decisions 13–17)
+
+**RESOLVED 2026-11-26 22:40–22:41 PT (Owner rulings).** Walk
+part 2 took the design-shape questions carried open in
+§14.5 and §15.5 and decided them. The struck items there
+point here; the text below governs. What part 2 did not
+decide is numeric tuning only, listed at the end.
+
+- **Decision 13 — trigger shape (22:40 PT).** Need pressure
+  is **visible**: the player can read it as it builds
+  (telegraphed). At the cap, fixation fires
+  **deterministically** at her next turn in its arena.
+  There is no probability roll. Below the cap, enemy and
+  world triggers raise pressure faster on high tracks:
+  susceptibility is a property of pressure **gain**, never
+  of fire chance.
+- **Decision 14 — arena-only firing (22:40 PT).** Pressure
+  is a body state and exists everywhere she goes, decaying
+  at rest (§14.6). A forced state fires **only in its
+  path's own arena** — battle for Dairy and Doll, the
+  table for Service (Doll's table form in §15.3 is that
+  track's second native arena, not an exception). At cap
+  outside the arena she is visibly **distracted** — the
+  telegraph carried in portrait and dialogue — and the
+  state waits. Entering the arena at cap is therefore the
+  player's chosen consequence, never an ambush.
+- **Decision 15 — need scales with output (22:40 PT).**
+  Investment raises the ceiling on a path's output axes
+  (§14.2, §15.1 element 3); the need feed is
+  **proportional to the output actually produced** by a
+  use. A light use feeds light need; a full use of a
+  deeply invested ability feeds heavily. Investment never
+  reduces the per-unit price of the body — §15.1's law
+  that no spend buys her out of the cost now has its
+  measure.
+- **Decision 16 — cross-track: gain, not stock (22:41 PT).**
+  Pressure stocks **never transfer** between tracks: no
+  bleed, no overflow, no shared pool. The cross-talk is
+  through gain only — while one path's fixation is live,
+  every other track's pressure **gain** rises. One body,
+  read legibly: each number still moves for a reason the
+  player can name.
+- **Decision 17 — the Service battle exception is denied
+  (22:41 PT).** The waiting fires only at the table; it
+  never takes a battle turn. Battle can still load Service
+  pressure — enemy pressure under §12.4, and the gain
+  cross-talk of Decision 16 while another fixation runs —
+  even to cap; the fixation then fires on her return to
+  its arena, per Decision 14. The Yield stance stays what
+  §15.2 ruled it: a tactic she elects, not a fixation.
+
+**Closing note.** With Decisions 13–17, walk part 2 is
+complete: every design-shape item in §14.5 and §15.5 is
+resolved above or in §14.6. **Only numeric tuning
+remains open** — per-track need-curve and cap values,
+heal and output numbers, investment step sizes, and
+resolution-sequence timing windows — to be fixed per path
+when its content is authored, under the registry
+discipline of §4.
