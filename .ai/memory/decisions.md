@@ -525,3 +525,21 @@
   history and dated decision records (Decision 14's
   enumeration, §15.5's resolved items) as their
   record. Remaining shelf: Oral, Exhibition, Feet.
+
+- WALK CLOSURE — BONDAGE CHOICES CONFIRMED + SNAPSHOTS
+  REFRESHED (2026-11-27 01:06–01:08 PT): the three
+  choices flagged by the Slave/Bondage authoring lane
+  were walked and ruled. (1) Bondage's boon is the
+  **Anchorhold**, confirmed as authored —
+  escape-artistry stays the Slipknot skill and the
+  hireable escape-test economy, not the boon; the
+  both-boons alternative was not taken. No text
+  change. (2) Bondage's arena is **battle**,
+  positionally, and §15.7 carries it as authored —
+  Decision 14's dated enumeration is NOT amended. No
+  text change. (3) The two dated founding snapshots —
+  skills/moondeep/SKILL.md and .ai/memory/current.md —
+  ARE refreshed to current canon (Solenne / Umbra;
+  five tracks: Dairy, Slave, Brainwashed, Bondage,
+  Breeding), each carrying a dated refresh note; the
+  founding text survives in git history.

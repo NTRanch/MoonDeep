@@ -5,12 +5,21 @@ description: "Project conventions for MoonDeep (Nice Thoughts Ranch): the core-f
 
 # MoonDeep — project conventions
 
+> **Refreshed 2026-11-27** (Owner ruling, walk closure):
+> this file was refreshed from its founding snapshot to
+> current canon — the heroine is **Solenne**, her cursed
+> alter ego **Umbra**, and the conditioning tracks are
+> five: Dairy, Slave, Brainwashed, Bondage, Breeding.
+> Only the stale names and enumerations were updated;
+> the founding text survives in git history.
+
 ## What this project is
 
-A painterly fantasy adventure RPG: Odette, a proud knight, and
-Odile, the cursed alter ego who shares her body. Battle-Lust is
+A painterly fantasy adventure RPG: Solenne, a proud knight, and
+Umbra, the cursed alter ego who shares her body. Battle-Lust is
 the expedition clock; Depth is the campaign-long conditioning
-ratchet; the conditioning tracks (Dairy, Service, Doll) are
+ratchet; the conditioning tracks (Dairy, Slave, Brainwashed,
+Bondage, Breeding) are
 cravings with economies and endings; the Untouched Path is the
 abstinence hard mode. The build doubles as the Moonlight Track
 (M1–M8) for Hands-On — building the game is the curriculum.
@@ -20,8 +29,8 @@ abstinence hard mode. The build doubles as the Moonlight Track
 - `docs/roadmap.md` owns the build — architecture, slices
   S0–S9, gates G0–G6, the new-tooling map, and the open forks.
 - `docs/design-conditioning-tracks.md` owns the tracks —
-  sessions, the benefit engine, craving, the three launch
-  tracks, track interactions, and the Untouched Path.
+  sessions, the benefit engine, craving, the five
+  conditioning tracks, track interactions, and the Untouched Path.
 - `docs/design-hypnosis.md` owns Depth — the tier bargain,
   triggers, imprinting, and the fusion with Battle-Lust.
 - `.ai/memory/` owns state — current, decisions, handoffs.
