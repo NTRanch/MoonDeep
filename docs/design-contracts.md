@@ -2198,6 +2198,26 @@ ending-depth question (design-party.md §4) remains
 open; this ruling does not decide it. §15.9 is not
 touched by this ruling.
 
+**Party class reassignment 2026-11-27 05:32 PT (Owner
+ruling; recorded here as a cross-reference, design-party.md
+§1 head note carries the ruling).** The five party members'
+classes are reassigned on the class/function axis only:
+Wrenna white mage, Petra alchemist, Sable black mage,
+Tamsin druid, Vesper knight. Tamsin's druid identity fuses
+with her Bondage track — vines and nature are her kink
+method (living restraints, grown bindings), replacing
+tool-and-rope warden imagery in her spec. All five are
+athletic but not hard muscular (Vesper the most built,
+still not beefy), in functional, fairly form-fitting,
+class-appropriate outfits. Their kink tracks, affinities,
+instigator roles, chapter assignments, and dream-scene
+structures do not change; nothing in this section's §16
+machinery is touched. §1's specs in design-party.md are
+rewritten under the ruling, and the class-address swaps
+elsewhere in that doc are itemized in the lane record
+(~/workspace/moondeep-class-reassignment-20261127/
+RECORD.md) for the Owner's confirmation.
+
 ### 16.8 Open tuning — undecided, labelled as such
 
 Its design-shape questions were resolved by Decisions 19
