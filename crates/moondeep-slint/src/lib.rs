@@ -17,10 +17,13 @@
 //!
 //! Audio: the cue contract is wired end to end (see
 //! [`audio`]) — core events drain to a sink at the player's
-//! levels after every verb. The sink bound tonight is silent
-//! by design: no MoonDeep audio assets exist yet, and no
-//! playback happens on any machine until a real backend is
-//! deliberately bound.
+//! levels after every verb. Since festival phase 1 (gap
+//! G1) the bound sink is the real playback backend (see
+//! [`playback`]): the 29 landed samples play on device.
+//! `MOONDEEP_SILENT` in the environment binds the silent
+//! sink instead — the explicit headless/test posture —
+//! and a device that cannot be opened degrades to the
+//! same silence rather than failing the game.
 //!
 //! Art: the admitted anchors of record — Solenne's bust
 //! (round-4 aus2, admitted 2026-11-27) and Umbra's adopted
@@ -38,6 +41,7 @@
 
 pub mod audio;
 pub mod logic;
+pub mod playback;
 pub mod settings;
 
 use std::path::PathBuf;
@@ -46,6 +50,7 @@ use std::time::{Duration, Instant};
 
 use audio::{Cue, Levels, SilentSink, Sink};
 use logic::{Game, Speaker, Track};
+use playback::PlaybackSink;
 use settings::Settings;
 use slint::{ModelRc, Timer, TimerMode, VecModel};
 
@@ -84,7 +89,7 @@ struct Touch {
 struct Shell {
     game: Mutex<Game>,
     settings: Mutex<Settings>,
-    sink: Mutex<SilentSink>,
+    sink: Mutex<Box<dyn Sink + Send>>,
     data_dir: PathBuf,
     slots_mode: Mutex<i32>,
     slots_from: Mutex<i32>,
@@ -329,6 +334,21 @@ fn set_line(ui: &AppWindow, shell: &Shell, speaker: Speaker, text: &str) {
     ui.set_line(text.chars().take(shown).collect::<String>().into());
 }
 
+/// Bind the session's sink. Default: the real playback
+/// backend over the default output device (which degrades
+/// to counted silence when no device can be opened).
+/// `MOONDEEP_SILENT` binds [`SilentSink`] instead — the
+/// explicit silent posture for headless runs and tests,
+/// where the cue log is the evidence and no sound may be
+/// made at all.
+fn bind_sink() -> Box<dyn Sink + Send> {
+    if std::env::var_os("MOONDEEP_SILENT").is_some() {
+        Box::new(SilentSink::new())
+    } else {
+        Box::new(PlaybackSink::open())
+    }
+}
+
 /// Run the shell until the window closes. `data_dir` roots the
 /// save slots and the options file.
 pub fn run(data_dir: PathBuf) -> Result<(), slint::PlatformError> {
@@ -337,7 +357,7 @@ pub fn run(data_dir: PathBuf) -> Result<(), slint::PlatformError> {
     let shell = Arc::new(Shell {
         game: Mutex::new(Game::new()),
         settings: Mutex::new(settings),
-        sink: Mutex::new(SilentSink::new()),
+        sink: Mutex::new(bind_sink()),
         data_dir,
         slots_mode: Mutex::new(SLOTS_LOAD),
         slots_from: Mutex::new(SCREEN_TITLE),
