@@ -15,10 +15,15 @@
 //! no playback happens on any machine unless a real backend
 //! is bound, and binding one is a later, deliberate act.
 //!
-//! When samples land, a cue point names its sample here, with
-//! the estate's identical-sample rule: one sample per cue
-//! point, hashed in the record. Tonight every cue's sample is
-//! `None` — the gap is named in the build record, not hidden.
+//! A cue point names its sample here, with the estate's
+//! identical-sample rule: one sample per cue point, hashed in
+//! the record. The 29 non-voice samples landed 2026-11-27
+//! (estate-produced on primo: torori DSP + deterministic
+//! synthesis; hashes and measurements in
+//! ~/workspace/moondeep-audio-20261127/ASSET-MANIFEST.md).
+//! The two `Voice` cue points still name `None`: no admitted
+//! Solenne voice exists and Umbra's candidate direction is
+//! not admitted — voice stays a named gap, never faked.
 
 use crate::logic::{Event, Speaker, Track};
 
@@ -56,12 +61,52 @@ pub enum Cue {
 }
 
 impl Cue {
-    /// The sample this cue point would play. `None` tonight:
-    /// no MoonDeep audio assets exist yet (named gap). When
-    /// assets land, this names the sample id — one per cue
-    /// point, per the identical-sample rule.
+    /// The sample this cue point plays: the file stem of its
+    /// asset under `assets/audio/` — one per cue point, per
+    /// the identical-sample rule. `None` only for `Voice`:
+    /// no admitted voice exists yet (named gap, see the
+    /// module doc).
     pub fn sample_id(self) -> Option<&'static str> {
-        None
+        match self {
+            Cue::SceneEnter => Some("bgm-scene-bed"),
+            Cue::DayTurn => Some("bgm-day-turn"),
+            Cue::Sign => Some("sfx-sign"),
+            Cue::Veto => Some("sfx-veto"),
+            Cue::Strike => Some("sfx-strike"),
+            Cue::Practice(t) => Some(match t {
+                Track::Dairy => "sfx-practice-dairy",
+                Track::Slave => "sfx-practice-slave",
+                Track::Brainwashed => "sfx-practice-brainwashed",
+                Track::Bondage => "sfx-practice-bondage",
+                Track::Breeding => "sfx-practice-breeding",
+            }),
+            Cue::Invest(t) => Some(match t {
+                Track::Dairy => "sfx-invest-dairy",
+                Track::Slave => "sfx-invest-slave",
+                Track::Brainwashed => "sfx-invest-brainwashed",
+                Track::Bondage => "sfx-invest-bondage",
+                Track::Breeding => "sfx-invest-breeding",
+            }),
+            Cue::Purify(t) => Some(match t {
+                Track::Dairy => "sfx-purify-dairy",
+                Track::Slave => "sfx-purify-slave",
+                Track::Brainwashed => "sfx-purify-brainwashed",
+                Track::Bondage => "sfx-purify-bondage",
+                Track::Breeding => "sfx-purify-breeding",
+            }),
+            Cue::Fixation(t) => Some(match t {
+                Track::Dairy => "sfx-fixation-dairy",
+                Track::Slave => "sfx-fixation-slave",
+                Track::Brainwashed => "sfx-fixation-brainwashed",
+                Track::Bondage => "sfx-fixation-bondage",
+                Track::Breeding => "sfx-fixation-breeding",
+            }),
+            Cue::VowBreak => Some("sfx-vow-break"),
+            Cue::VowHold => Some("sfx-vow-hold"),
+            Cue::Resworn => Some("sfx-resworn"),
+            Cue::Subspace => Some("sfx-subspace"),
+            Cue::Voice(_) => None,
+        }
     }
 
     /// The channel the cue rides: music, ambience, or voice —
@@ -241,7 +286,52 @@ mod tests {
         assert_eq!(sink.heard().len(), SilentSink::LOG_CAP);
         assert_eq!(sink.total(), SilentSink::LOG_CAP + 10);
         assert!(sink.heard().iter().all(|(c, _)| *c == Cue::Sign));
-        // No cue names a sample tonight — the gap is structural.
-        assert_eq!(Cue::Sign.sample_id(), None);
+        // The non-voice samples landed 2026-11-27 (Owner
+        // go-ahead, decision walk 06:41 PT): Sign names its
+        // sample. This assertion previously pinned
+        // `Cue::Sign.sample_id() == None` ("the gap is
+        // structural"); it was updated deliberately with the
+        // wiring, not silently — see the lane record at
+        // ~/workspace/moondeep-audio-20261127/RECORD.md.
+        assert_eq!(Cue::Sign.sample_id(), Some("sfx-sign"));
+        // Voice still names no sample: no admitted voice
+        // exists (named gap).
+        assert_eq!(Cue::Voice(Speaker::Solenne).sample_id(), None);
+        assert_eq!(Cue::Voice(Speaker::Umbra).sample_id(), None);
+    }
+
+    #[test]
+    fn named_samples_exist_on_disk() {
+        let tracks = [
+            Track::Dairy,
+            Track::Slave,
+            Track::Brainwashed,
+            Track::Bondage,
+            Track::Breeding,
+        ];
+        let mut cues = vec![
+            Cue::SceneEnter,
+            Cue::DayTurn,
+            Cue::Sign,
+            Cue::Veto,
+            Cue::Strike,
+            Cue::VowBreak,
+            Cue::VowHold,
+            Cue::Resworn,
+            Cue::Subspace,
+        ];
+        for t in tracks {
+            cues.push(Cue::Practice(t));
+            cues.push(Cue::Invest(t));
+            cues.push(Cue::Purify(t));
+            cues.push(Cue::Fixation(t));
+        }
+        assert_eq!(cues.len(), 29);
+        let dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("assets/audio");
+        for cue in cues {
+            let id = cue.sample_id().expect("non-voice cue must name a sample");
+            let path = dir.join(format!("{id}.wav"));
+            assert!(path.is_file(), "missing sample file for {cue:?}: {path:?}");
+        }
     }
 }
