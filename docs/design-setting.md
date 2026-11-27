@@ -351,6 +351,30 @@ The order is more right than it knows and wrong in the one
 way that matters: it thinks the echo is the moonwell's. It is
 hers.
 
+**The draw, as the valley fails to see it
+(cross-reference, 2026-11-27 04:07 PT).** The mechanics
+docs name one more effect of what powers Umbra
+(design-party.md §9.1): the curse *draws* — people whose
+kinks match Solenne's are pulled toward her, aroused
+toward her, seduced toward satisfying those kinks with
+her. In-world this has no name, and §8's hiding covers
+it entire: a divided sister gathering a household around
+her reads, to the order, as the gravity of a confessed
+sister — seniority, charisma, the confessional's pull —
+and to the town as friendship, devotion, or ambition,
+all sometimes true of somebody. The chronicle's pattern
+is visible only in retrospect and only at chapter:
+divided sisters are rarely alone, and the order has
+always read this as a mercy of the Mediation — a sister
+with a household is a sister witnessed. It is also why
+§8's two horror stories are the precise counter-case:
+girls whose becoming stayed unwitnessed because no one
+who shared their wanting was near enough to be drawn.
+The ledger is safety equipment (§8); the draw,
+unknowing, is what so often delivers the witnesses. The
+order cannot ward it, detect it, or name it. It can
+only do what it has always done: keep the book.
+
 ## 7. The surrounding society — how the valley sees the order
 
 The town's view of the Vigil is affectionate, commercial, and

@@ -1792,6 +1792,20 @@ as above), and touches no party member: §16.7's law for
 members stands as the scope note there and the 03:59 PT
 note after it record.
 
+**Amendment note 2026-11-27 04:07 PT (cross-reference
+only).** The Owner's ruling of this date names a
+member-side mirror of this section's quantity: **member
+reason erosion** (design-party.md §9.2), driven by
+attention deficit — benching, favoritism, unmet share —
+where this section's erosion is driven by enemy
+triggers, and answered by equity where this one is
+answered by purification and guard. The mirror is a
+separate quantity under a separate ruling; this
+section's scope (Solenne only) stands as written, and
+the two erosions are never summed or read as one gauge.
+The substrate under both is named at design-party.md
+§9.1 (the curse draw) and noted at §16.7.
+
 ---
 ## 16. Amendment 2026-11-26 22:46 PT — Umbra's conditioning: the corrupter is her
 
@@ -2029,6 +2043,45 @@ bench temptation discharging as recompense — is
 design-party.md §8 and amends no rule in this doc. The
 party-side ending-depth question (design-party.md §4)
 remains open; neither ruling decides it.
+
+**Amendment note 2026-11-27 04:07 PT (Owner ruling;
+cross-reference only — this section's text is not
+amended).** The Owner's ruling of this date names the
+substrate §16 has always ridden on: **the curse draw**
+(design-party.md §9.1). The curse that powers Umbra
+draws in, arouses, and seduces people who share kinks
+with Solenne, pulling them to satisfy those kinks with
+her; the party's five members are the women it gathered,
+each drawn because her kink matches one of Solenne's
+tracks. Recorded here because §16.7 is where the consent
+law lives, and the ruling leans on it: the draw changes
+nothing in this section. It installs nothing foreign —
+the desire it amplifies is the member's own,
+biographical, and already matched to Solenne's own
+wanting (Umbra cannot want what Solenne does not want;
+the draw is that wanting, propagated). Conditioning
+rides the draw and adds aim (§16.3's staging, §16.5's
+standing); the draw without conditioning is weather,
+conditioning without the draw would have nothing to aim.
+A member's refusal still closes her route unpriced,
+against the draw exactly as against conditioning: the
+pull explains her wanting; it never stands in for her
+agreement. The ruling also names **member reason
+erosion** (design-party.md §9.2) — the member-side
+mirror of §15.9, attention-driven where §15.9 is
+trigger-driven, answered by equity where §15.9 is
+answered by purification and guard. §15.9's scope note
+above stands as written for §15.9's own mechanic; the
+mirror is a separate quantity under this ruling, not an
+amendment of §15.9, and the two are never read as one
+gauge. **Partnering** (design-party.md §9.3) is recorded
+here for its two hard rules: the first partnership is
+always available — no gate in this doc or any other may
+lock it — and partnering is never required by any
+ending, gate, or progression (§15.8's endings read from
+track patterns, unchanged). The party-side ending-depth
+question (design-party.md §4) remains open; this ruling
+does not decide it.
 
 ### 16.8 Open tuning — undecided, labelled as such
 
