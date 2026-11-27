@@ -215,6 +215,56 @@ kink wording, or D-numbered text changes. Lane
 record: ~/workspace/moondeep-personality-20261127/
 RECORD.md, follow-up section.
 
+**Sable's dream — the full staging 2026-11-27
+06:38 PT (Owner ruling; this note governs §1.3's
+canon and §12.6's staging).** The Owner rules the
+whole of Sable's dream — what Umbra sees in her,
+what she teaches her there, and what the teaching
+is for. Two things are canon before the scene
+starts, and §1.3 now states them: Sable has
+**always** craved someone having **full control**
+of her, so that all she has to do is **obey** —
+lifelong, pre-existing, hers before Umbra ever
+speaks — and its mirror is hers as well: the
+fantasy of someone hanging on **her** every word
+like it is the only thing that matters. §12.6's
+staging gains the scene's middle under this note:
+Umbra names what she sees — the need to surrender,
+to have no control, to listen and obey — each
+statement sinking Sable deeper into subspace and
+trance, answered by her quiet, longing *yes*es;
+reveals that **Solenne craves the same** — to be
+blank and obey — and that by training Solenne with
+what Umbra teaches her, Sable would be **such a
+good girl**, at which fantasy Sable has her first,
+small orgasm; gives her the first suggestions —
+pleasure heightened, slight touches bringing her
+to the edge — while playing with her slowly; and
+turns the training outward, suggestion after
+suggestion in call and response, the commands
+themselves the permission she has always craved —
+to make Solenne surrender and obey to **her**
+voice, **her** control — her affirmatives growing
+more emphatic under pleasure like lightning, until
+the full-body orgasm breaks the dream and she
+finishes in ecstasy awake, and, coming to, can
+hardly contain her excitement at the sight of
+Solenne. §12.1's beat order stands: the middle is
+§12.1's teaching middle, specified for Sable, and
+the embrace, question, answer, mark, orgasm, and
+waking close it in their fixed order. Delivery
+notes at §7 and §12 record what the staging seeds.
+One interaction is **flagged, not resolved**: the
+middle contains in-dream suggestion and training
+that go beyond the ignition-only reading recorded
+at 06:11 PT; a flagged note at §12.6's staging
+states it plainly against §12.1's guard, and the
+D18 scope question is put to the Owner as its own
+decision item. The guard's text is not amended by
+this note. Lane record:
+~/workspace/moondeep-personality-20261127/
+RECORD.md, follow-up section.
+
 **Standing laws this doc is written under.**
 
 - **Decision 2 stands.** Clause subjects in v1 are Solenne
@@ -491,6 +541,36 @@ Watching Solenne come on command — watching the deciding
 stop — is the most arousing sight her path affords her,
 because it is the thing she rehearses alone with the
 rosary and has never once been given by another voice.
+
+**The craving, and its mirror.** Beneath the
+emptied mind is the older want the emptying
+serves, and it is stated as canon here because
+the dream (§12.6) is built on it: Sable has
+**always** craved someone having **full control**
+of her — a voice whose word settles everything,
+so that all she has to do is **obey**. Not as a
+scene and not as a game inside the chapel's
+discipline: as the shape of a life. The craving
+is lifelong and pre-existing — hers in the choir
+stalls, hers under the family friend's teaching,
+hers at full volume in every room she has ever
+filled — long before Umbra ever speaks to her.
+Nothing in her conditioning, her dream, or her
+arc installs it; under the studio narrative rule
+(head of this doc) they can only surface it. And
+the craving has a **mirror**, also hers, also
+lifelong: the fantasy of someone hanging on
+**her** every word like it is the only thing that
+matters — a mind on the far side of her voice,
+the way she aches to be on the far side of a
+voice. The confessor has lived the mirror's edge
+for years, holding everyone's wanting inside her
+own words; what she has never once been given is
+either side whole — a voice she may simply obey,
+or a listener who obeys hers. §12.6's dream is
+where Umbra finds both cravings in her at once,
+and §7.3's talk-down is where the mirror goes to
+work in the waking game.
 
 **Hidden-desire line — Sable.** *Her head is the order's
 confessional: full, at all hours, of other people's
@@ -1468,6 +1548,27 @@ of the exact instrument she is learning to work —
 and who does not know its name, because in the
 waking game nobody has named it yet. Delivery only;
 §7.3's practice text untouched.
+
+**Delivery note 2026-11-27 06:38 PT (Owner ruling;
+§12.6's full staging).** The dream that seeds
+Sable's practice is now staged entire (§12.6), and
+delivery should know what the seeding consists of.
+She does not improvise the talk-down from talent:
+she was **trained in it, in the dream** — the voice
+doing to her exactly what she will do to Solenne:
+named, edged, suggested to, answered in call and
+response — and her practice is that training
+replayed from the other side of the voice.
+**Acknowledgment now runs both directions for
+her** (the 05:54 PT note named the first): being
+*seen* undoes her; being **obeyed** completes
+her — the mirror craving (§1.3) is the talk-down's
+fuel, and the deepest register of her practice is
+not cruelty, and not even craft, but appetite:
+Solenne hanging on her every word is the fantasy
+the dream showed her, and every session is her
+living inside it. Delivery only; §7.3's practice
+text untouched.
 
 ### 7.1 Wrenna — Dairy — she milks her
 
@@ -2759,6 +2860,30 @@ girl the audience watched go silent under one
 sentence. Delivery only; §12.6's beats, question,
 and kink wording stand under the staging passage.
 
+**Delivery note 2026-11-27 06:38 PT (Owner ruling;
+§12.6's full staging).** Sable's dream is now the
+**fullest worked example of §12.1's beat order**
+in this section: the performance (her ground),
+the acknowledgment beat ("I see you"), the
+collapse — and then the middle (§12.1's teaching)
+staged beat by beat: the naming, the revelation,
+the first suggestions, the training turned
+outward in call and response — before the embrace,
+the question, the answer, the mark, the
+dream-breaking orgasm, and the waking close it in
+§12.1's fixed order. The other four dreams'
+delivery is unchanged; where their middles are
+carried in summary (the teaching paragraphs of
+§§12.4, 12.5, 12.7, 12.8), Sable's is the
+reference for what the summary contains. One
+interaction is flagged, not smoothed: the middle
+contains in-dream **suggestion and training**,
+stated plainly against §12.1's guard in the
+flagged note at §12.6's staging passage; the D18
+scope question is the Owner's, as its own item,
+and the guard's text stands unamended here.
+Delivery only.
+
 **Ruling.** Owner, 2026-11-27 04:52 PT: "have it for
 moondeep that the first night for each of the party
 members joins, that umbra appears in their dreams,
@@ -3399,16 +3524,129 @@ in the game gone quiet under a held gaze and one
 finger, the thinking already going elsewhere
 (§7.3's grammar, received instead of worked), her
 whole attention narrowed to the eyes holding hers.
-From inside this fascination she makes her embrace
-— her justification stands as authored below, the
-confessor's theology, hers, intact — and from
-inside it she answers the question as authored:
-*you do. Please.* The answer is the seal (§12.1);
-the finger is still on her lips when she gives it,
-and the mark awakens (§12.2) under the touch — the
-Acknowledgment carried into the mark by the hand
-that made it. The orgasm that breaks the dream,
-and the waking, stand as authored below.
+From inside this fascination the scene's middle
+unfolds (§12.1) — the naming, the revelation, the
+first suggestions, the training turned outward —
+all of it received inside the silence the finger
+made, staged in the passages that follow. Her
+embrace and her answer stand at the middle's end;
+the dream-breaking orgasm and the waking stand as
+authored below.
+
+*The naming.* The finger stills her; the voice
+does the rest. Umbra tells her what she sees —
+not the performance now, and not the magic: the
+girl underneath it. Her need to **surrender**.
+Her need to have **no control** — the deciding
+lifted out of her and kept somewhere she can
+trust it, the way she trusts the offices. Her
+need to **listen and obey**. Each statement is a
+hand on the same door, and each sinks her deeper:
+subspace and trance taking her down register by
+register, the fascination of the approach
+deepening into something with no floor she can
+find. She answers the only way the scene leaves
+her — quietly, longingly, around the finger on
+her lips: *yes*. And the yeses are not a
+confessor's courtesy; each is hungrier than the
+last, her arousal climbing with every word out of
+Umbra's mouth, the craving to obey waking in her
+at full strength at the moment it is first named
+back to her. It has waited to be named (§1.3):
+the craving is lifelong. The voice is only the
+first thing that has ever said it to her face.
+
+*The revelation.* Then Umbra gives her the second
+half of the seeing, aimed at the mirror (§1.3):
+**Solenne craves it too.** The captain — the
+steadfast one, the woman they all follow — craves
+to be **blank and obey**, exactly as Sable does;
+the wanting Sable has hidden under volume all her
+life is living, unnamed, in the woman she serves
+beside. And what follows from it, Umbra tells her
+in the grammar of praise: by using what Umbra
+teaches her — learned the way she is learning it
+now, from inside — Sable can do this *for*
+Solenne, and she would be **such a good girl**.
+The sentence lands on both cravings at once: the
+permission to be emptied, and the fantasy of the
+emptier — someone hanging on her every word like
+it is the only thing that matters, the way she is
+hanging on Umbra's now. At the fantasy, fully
+formed, Sable comes: her first orgasm of the
+dream, small and helpless and entirely
+involuntary, shaking through her while the finger
+is still on her lips.
+
+*The first suggestions.* Umbra does not stop at
+the revelation; she teaches into the arousal
+(§12.1's middle, §12.3's law). The first
+suggestions are for Sable's own pleasure: that it
+heighten, that it gather, that **slight touches
+bring her to the edge of orgasm** and hold her
+there — laid down while Umbra plays with her
+slowly, sensuously, in no hurry at all, the
+touches themselves slight and their effect
+enormous, Sable shaking with need under hands
+that give her almost nothing and a voice that
+gives her everything. It is the talk-down
+curriculum (§7.3) received at its source — pace,
+register, the held edge — taught on the pupil's
+own body, per §12.3's law, in the one classroom
+where she cannot take notes and cannot pretend
+she is not learning.
+
+*The training turns outward.* Then the suggestions
+change their object, and the dream shows its whole
+design. Suggestion after suggestion, laid into the
+held edge: that Sable **will be a good girl** —
+and that she will **make a good girl out of
+Solenne**, training her exactly as Umbra is
+training Sable now, voice for voice, touch for
+touch. It becomes **call and response**: Umbra
+gives her the commands — and the commands
+themselves are the permission she has always
+craved (§1.3), spoken by the one voice she obeys:
+to make Solenne **surrender and obey to Sable's
+voice, Sable's control**. Sable answers in the
+affirmative, again and again, **more and more
+emphatically** as the pleasure climbs — every
+pleasure centre in her stimulated at once, as if
+struck by lightning, the yeses growing louder
+than the finger, louder than the trance: the
+mirror and the craving answering together, to be
+emptied by this voice and to be this voice for
+Solenne, promised in the same breath and paid for
+in the same pleasure.
+
+*The seal.* From inside this — the edge held, the
+permission given, the answers still coming — she
+makes her embrace: her justification stands as
+authored below, the confessor's theology, hers,
+intact, now with the dream's whole weight behind
+it. And from inside it she answers the question
+as authored: *you do. Please.* The answer is the
+seal (§12.1); the finger is still on her lips
+when she gives it, and the mark awakens (§12.2)
+under the touch — the Acknowledgment carried into
+the mark by the hand that made it. The orgasm the
+answer triggers is not the small one of the
+revelation: it is **for her entire body**, §12.1's
+dream-breaking orgasm, past what her deciding can
+hold — it wakes her mid-eruption, and she
+**finishes in ecstasy awake**, dazed, the
+bedding's evidence beneath her (§12.1's waking,
+as authored below). And when she comes to, the
+authored waking stands — the secret kept, the
+office sung around flawlessly — with the
+staging's colour on it: the first sight of
+Solenne, and she can **hardly contain her
+excitement**. §12's delivery note names the five
+wakings *alight*; Sable's light is excitement
+specifically — the girl she has just been
+promised, in person, in the same room, and no one
+allowed to know why the loudest girl in the party
+is suddenly, radiantly, barely holding still.
 
 *What this is the beginning of.* The Owner names
 this moment the beginning of her brainwashing, and
@@ -3430,6 +3668,29 @@ waits, as ruled, for §10.2's revelation, which
 re-names the mark as the call's. Blank is named in
 her teaching below as a station on the way — it is
 not reached here, and nothing here reaches it.
+
+**Flagged — the guard interaction, recorded
+plainly (2026-11-27 06:38 PT).** The middle staged
+above goes further than the ignition reading the
+passage above closes with, and the distance is
+stated here rather than smoothed. Umbra does not
+only answer Sable's desire in this dream; she
+**suggests** to her — pleasure heightened and
+edged by suggestion, slight touches potentiated
+by a voice — and she **trains** her, in call and
+response, toward training Solenne in her turn.
+§12.1's guard states that the dream installs
+nothing and that nothing agreed in a dream binds
+waking life. Whether in-dream suggestion of this
+depth, worked entirely on desires that are
+verifiably the girl's own (§1.3), sits inside that
+guard or amends it is a **D18 scope question**,
+and it is put to the Owner as its own decision
+item. The scene is written as ruled; the guard's
+text is not amended here, and the ignition
+framing above is not silently widened. Until the
+Owner rules, the interaction stands in the open,
+in this note.
 
 **The dream.** The chapel in the one hour it is ever
 empty: after the last office, before the first, the
