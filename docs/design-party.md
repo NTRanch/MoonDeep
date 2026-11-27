@@ -4475,3 +4475,70 @@ and are re-ground with the calibration anchor under
 one convention — ratification does not calibrate it,
 and no frame passes or fails on roundness until it
 is set.
+
+## 15. Amendment 2026-11-27 10:51 PT — the canvas set is the party's standing art basis (Owner ruling)
+
+**RULED 2026-11-27 10:51 PT (Owner ruling).** On the
+three-way Petra pack (canvas | Torogao-gloss trial |
+matte probe) the Owner ruled at 10:47 PT: "let's go
+canvas thats actually great" — and at 10:51 PT,
+"regardless lets go full steam ahead with canvas."
+The conditioning-pass canvas set is the party's
+standing art basis. The Torogao-gloss trial set and
+the matte probe are closed as rejected directions;
+neither is a style basis for any girl, and neither
+is revived by this amendment.
+
+The standing canvas per member (conditioning pass,
+`conditioning-pass/` in the party style-sheet
+record; sha256 of record):
+
+- **Wrenna** — `wrenna-cond-2.png`,
+  sha256 41c3b9426a9ec8c751b71cb0ceb438f468a16cec80437e55aba1ca7717c02ce4
+- **Petra** — `petra-cond-2.png`,
+  sha256 e8cc252cd64e4c81df319856e74d7f24d1e384f4112c9ad495961b16e25b00ff
+  (admitted explicitly by the Owner, 10:47 PT)
+- **Sable** — `sable-cond-2.png`,
+  sha256 d467bc368b6910139d5296ca269cf4f5c5f86b0eb6d3c9f75f86c0396b206eae
+- **Tamsin** — `tamsin-cond-3.png`,
+  sha256 116eb819a6eb51ce41727cc8e53ad547ce835082360154660e8394979af1ebf6,
+  with `tamsin-cond-1.png` (sha256
+  a5f9af8e1ea42b33b174b9956fa2d951a1657a8828b52e8cbc3b164d000ed913)
+  standing beside it. `tamsin-cond-2.png` is the
+  labelled FAIL exemplar of the conditioning pass —
+  it is never a basis for anything. Tamsin's
+  build-partial flag from the conditioning pass
+  stays named and open: her canvas cures finish,
+  not the oak-solid build of §1.4, and this ruling
+  does not smooth that over.
+- **Vesper** — `vesper-cond-2.png`,
+  sha256 197e9cfa0687a68a788337fcdc65af682a189d57336195051e6786a09f17b9d7
+
+Solenne's and Umbra's standing frames are unchanged
+by this amendment — their admitted anchors govern
+(Solenne's aus2 anchor; Umbra's adopted seat
+keeper).
+
+Two boundaries, explicit:
+
+- The two fresh regeneration sets commissioned
+  2026-11-27 (MoonDeep-register and Torogao-pipeline
+  wai generations of all seven girls) remain
+  **candidate-class comparisons only**. This ruling
+  does not admit them, and no frame from either set
+  is a basis until the Owner's eye admits it
+  individually.
+- The party rigs' outfit re-pass under §1 is
+  **kicked by this ruling** (its "after style
+  admissions" gate is now cleared): outfits are
+  re-checked per girl against these standing
+  canvases, sequenced around the LIP-cure lane's
+  in-progress rigs, with A10.1/A10.2 green per rig
+  and every outfit change a named diff judged at
+  size — candidate-class until the Owner's eye.
+  The audit and diffs live in the outfit re-pass
+  record (`moondeep-outfit-repass-20261127/`).
+
+§14's eye standard is unaffected; the roundness
+calibration (strikes A→D→C) remains a separate,
+provisional matter inside it.
