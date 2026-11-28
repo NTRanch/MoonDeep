@@ -617,6 +617,17 @@ impl Contest {
         &self.combatants
     }
 
+    /// The performed frame for a fielded girl's contest
+    /// stance — her admitted idle_breath, performed by the
+    /// production playback library at time `t`. A girl who
+    /// is not fielded has no stage frame.
+    pub fn stage_frame(&self, girl: Girl, t: f32) -> Option<crate::playback::FrameState> {
+        if !self.combatants.iter().any(|c| c.girl == girl) {
+            return None;
+        }
+        crate::playback::library().perform(&girl.name().to_lowercase(), "idle_breath", t)
+    }
+
     /// The primes standing on the contest, as (prime, girl).
     pub fn live_primes(&self) -> Vec<(Prime, Girl)> {
         self.live_primes.iter().map(|p| (p.prime, p.girl)).collect()
@@ -924,6 +935,19 @@ mod tests {
             effect: 12,
         };
         assert_eq!(c.play(&selfish), Err(ContestError::SelfDetonation));
+    }
+
+    #[test]
+    fn stage_frames_exist_only_for_fielded_girls() {
+        let c = Contest::new(&[Girl::Solenne, Girl::Wrenna], false, 12, 7);
+        assert!(c.stage_frame(Girl::Solenne, 0.0).is_some());
+        assert!(c.stage_frame(Girl::Wrenna, 0.5).is_some());
+        // Not fielded: no stage frame, however good her clip.
+        assert!(c.stage_frame(Girl::Petra, 0.0).is_none());
+        // Fielded motion advances with time.
+        let a = c.stage_frame(Girl::Solenne, 0.0).expect("a");
+        let b = c.stage_frame(Girl::Solenne, 1.0).expect("b");
+        assert_ne!(a.hash(), b.hash());
     }
 
     #[test]

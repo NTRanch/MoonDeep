@@ -19,8 +19,9 @@ use std::fmt;
 
 use serde::{Deserialize, Serialize};
 
-use crate::contest::{ChainTier, Family, Rng};
+use crate::contest::{ChainTier, Family, Girl, Rng};
 use crate::logic::Chapter;
+use crate::playback::{ClipLibrary, FrameState};
 
 /// What a node on the Descent map is (PLAN §3's vocabulary,
 /// mapped from the reference's node set onto systems MoonDeep
@@ -652,6 +653,37 @@ impl Descent {
         Ok(())
     }
 
+    /// Witness an admitted clip in play at the current node
+    /// (Decision 8, through the production playback
+    /// library): the (girl, clip) pair must be in the
+    /// admitted set — anything else refuses before anything
+    /// is witnessed.
+    pub fn witness_clip(&mut self, girl: Girl, clip: &str) -> Result<(), DescentError> {
+        let girl_key = girl.name().to_lowercase();
+        if crate::playback::library().clip(&girl_key, clip).is_none() {
+            return Err(DescentError::RunState(format!(
+                "clip {clip} is not in the admitted library for {}",
+                girl.name()
+            )));
+        }
+        self.witness(&ClipLibrary::content_id(&girl_key, clip))
+    }
+
+    /// The performed frame for a clip's gallery entry — only
+    /// once the entry has been witnessed in play (Decision
+    /// 8: see-it-to-unlock). Unwitnessed content has no
+    /// gallery frame.
+    pub fn gallery_frame(&self, girl: Girl, clip: &str, t: f32) -> Option<FrameState> {
+        let girl_key = girl.name().to_lowercase();
+        if !self
+            .gallery
+            .is_unlocked(&ClipLibrary::content_id(&girl_key, clip))
+        {
+            return None;
+        }
+        crate::playback::library().perform(&girl_key, clip, t)
+    }
+
     /// Record a chain citation from a contest at the current
     /// node (PLAN §5).
     pub fn record_chain(
@@ -721,6 +753,28 @@ mod tests {
             let b = DescentMap::generate(Chapter::Charter, seed).expect("b");
             assert_eq!(a.canonical(), b.canonical(), "seed {seed}");
         }
+    }
+
+    #[test]
+    fn gallery_opens_only_for_witnessed_admitted_clips() {
+        let mut d = Descent::open(Chapter::Charter, 42).expect("opens");
+        // Nothing witnessed yet: no gallery frame.
+        assert!(d.gallery_frame(Girl::Solenne, "idle_breath", 0.0).is_none());
+        let next = (0..d.map().nodes.len() as u16)
+            .find(|&id| d.node_status(id) == Some(NodeStatus::Available))
+            .expect("a route forward exists");
+        d.enter(next).expect("enters");
+        // An unadmitted (girl, clip) refuses and opens nothing.
+        assert!(d.witness_clip(Girl::Petra, "idle_breath").is_err());
+        assert!(d.gallery_frame(Girl::Petra, "idle_breath", 0.0).is_none());
+        assert!(!d.gallery().is_unlocked("clip:petra/idle_breath"));
+        // The admitted clip witnesses; its gallery entry opens.
+        d.witness_clip(Girl::Solenne, "idle_breath")
+            .expect("witnesses");
+        assert!(d.gallery().is_unlocked("clip:solenne/idle_breath"));
+        assert!(d.gallery_frame(Girl::Solenne, "idle_breath", 0.0).is_some());
+        // A different, unwitnessed admitted clip stays shut.
+        assert!(d.gallery_frame(Girl::Solenne, "blink_look", 0.0).is_none());
     }
 
     #[test]
