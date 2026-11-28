@@ -1032,7 +1032,16 @@ mod tests {
 // refused by name (by hash) before any other check can pass
 // it. Canon pin (sha256 of the eight freeze hashes,
 // Solenne-then-Wrenna in RECORD order):
-// 71a58c984ae615cbe828dcc146c1504581c90f5cb77cfb64b908ce1b6c171079
+// a1eb772a3c59c8f6a7afae8421ce57abead79b2e631089f4890140f26e86fc26
+//
+// Amendment (2026-11-28): greeting_wave v3 (freeze
+// c70eda0e...) was admitted by Owner ruling (2026-11-28
+// 14:17 PT), superseding v2 (freeze 431041b3...) in the
+// admitted set; the pin above is the current set's pin.
+// The tranche-1 pin was
+// 71a58c984ae615cbe828dcc146c1504581c90f5cb77cfb64b908ce1b6c171079.
+// v2's file is retained in the library, unembedded (see
+// the greeting_wave entry in ADMITTED_CLIPS).
 // ================================================================
 
 /// Minimal SHA-256 (FIPS 180-4), in-crate so the build stays
@@ -1126,8 +1135,11 @@ pub mod sha256 {
 /// hashes concatenated in tranche-RECORD order (Solenne's
 /// four, then Wrenna's four). Recorded before this lane wrote
 /// any code; the `canon_pin_matches_the_admitted_set` test
-/// re-derives it from [`ADMITTED_CLIPS`].
-pub const CANON_PIN: &str = "71a58c984ae615cbe828dcc146c1504581c90f5cb77cfb64b908ce1b6c171079";
+/// re-derives it from [`ADMITTED_CLIPS`]. Re-derived
+/// 2026-11-28 for the greeting_wave v3 admission (the
+/// tranche-1 pin was
+/// 71a58c984ae615cbe828dcc146c1504581c90f5cb77cfb64b908ce1b6c171079).
+pub const CANON_PIN: &str = "a1eb772a3c59c8f6a7afae8421ce57abead79b2e631089f4890140f26e86fc26";
 
 /// The rig every admitted clip names (the LIP-cured template's
 /// clip-side identity hash, embedded in all eight files).
@@ -1200,11 +1212,19 @@ pub const ADMITTED_CLIPS: [AdmittedClip; 8] = [
         freeze_sha256: "afdc6541d1184315fc4bed3680f04c4ff12d453d198da6e8aaebae69f0401833",
         file_sha256: "44f5070fdd0cf6d628c80bc83b99b79a81278955643f2a51a82230719df91612",
     },
+    // greeting_wave v3, admitted 2026-11-28 (Owner ruling
+    // 14:17 PT). Supersedes v2 (admitted 2026-11-27): freeze
+    // 431041b3c0878f06208c586e9f47f409151ef5399463e6267615c8b8fca18477,
+    // file sha256
+    // da525416e1b975e6fc05f3d238ca1eed4ac01ed5e898e18993aeffeda60010a3,
+    // retained in the library at
+    // assets/clips/moondeep_wrenna_greeting_wave.source.json,
+    // no longer embedded.
     AdmittedClip {
         girl: "wrenna",
         clip: "greeting_wave",
-        freeze_sha256: "431041b3c0878f06208c586e9f47f409151ef5399463e6267615c8b8fca18477",
-        file_sha256: "da525416e1b975e6fc05f3d238ca1eed4ac01ed5e898e18993aeffeda60010a3",
+        freeze_sha256: "c70eda0ebb4bd917fd84473f73da8fc7e87804e826bb91de8807d494a8c58ab9",
+        file_sha256: "b74e41fb284726e447ffdf3cc5284b77e86813df2de1989f35141a34a621e45c",
     },
 ];
 
@@ -2319,7 +2339,7 @@ const CLIP_BYTES: [(&str, &str, &[u8]); 8] = [
     (
         "wrenna",
         "greeting_wave",
-        include_bytes!("../assets/clips/moondeep_wrenna_greeting_wave.source.json"),
+        include_bytes!("../assets/clips/moondeep_wrenna_greeting_wave.json"),
     ),
 ];
 
