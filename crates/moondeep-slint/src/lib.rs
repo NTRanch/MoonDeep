@@ -37,8 +37,12 @@
 #![deny(unsafe_code)]
 
 pub mod audio;
+pub mod contest;
+pub mod descent;
 pub mod logic;
+pub mod playback;
 pub mod settings;
+pub mod soak;
 
 use std::path::PathBuf;
 use std::sync::{Arc, Mutex};
