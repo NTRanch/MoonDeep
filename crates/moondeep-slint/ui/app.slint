@@ -893,8 +893,19 @@ export component AppWindow inherits Window {
                     // The proposer's locked working-cast portrait
                     // (ardor registry lock, Owner 2026-11-27 21:19 PT).
                     // The World has no portrait — its card carries no face.
+                    // Face-weighted crop (Owner ruling 2026-11-28 05:48 PT:
+                    // the banner shows her face): each source-clip is a
+                    // 620x248 window of the 832x1216 locked frame centred
+                    // on the measured face centre — Umbra (434, 168),
+                    // Solenne (422, 139) — so cover-fit into the 148px
+                    // strip frames head-and-shoulders, not a mid-body
+                    // slice. The locked portrait files stay byte-untouched.
                     if root.proposal-who == "umbra": Image {
                         source: @image-url("assets/portrait-umbra.png");
+                        source-clip-x: 124;
+                        source-clip-y: 44;
+                        source-clip-width: 620;
+                        source-clip-height: 248;
                         width: 100%;
                         height: 148px;
                         image-fit: cover;
@@ -902,6 +913,10 @@ export component AppWindow inherits Window {
 
                     if root.proposal-who == "solenne": Image {
                         source: @image-url("assets/portrait-solenne.png");
+                        source-clip-x: 112;
+                        source-clip-y: 15;
+                        source-clip-width: 620;
+                        source-clip-height: 248;
                         width: 100%;
                         height: 148px;
                         image-fit: cover;
