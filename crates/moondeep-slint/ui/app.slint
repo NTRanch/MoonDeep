@@ -175,6 +175,7 @@ export component AppWindow inherits Window {
     in property <string> proposal-label: "";
     in property <string> proposal-text: "";
     in property <string> proposal-from: "A PROPOSAL FROM UMBRA";
+    in property <string> proposal-who: "umbra"; // umbra · solenne · world — picks the card portrait
     in property <string> proposal-detail: "";
     in property <int> proposal-cost: 1;
     in property <[LedgerRow]> ledger;
@@ -889,8 +890,18 @@ export component AppWindow inherits Window {
                     padding: 20px;
                     spacing: 10px;
 
-                    Image {
-                        source: @image-url("assets/umbra-card.png");
+                    // The proposer's locked working-cast portrait
+                    // (ardor registry lock, Owner 2026-11-27 21:19 PT).
+                    // The World has no portrait — its card carries no face.
+                    if root.proposal-who == "umbra": Image {
+                        source: @image-url("assets/portrait-umbra.png");
+                        width: 100%;
+                        height: 148px;
+                        image-fit: cover;
+                    }
+
+                    if root.proposal-who == "solenne": Image {
+                        source: @image-url("assets/portrait-solenne.png");
                         width: 100%;
                         height: 148px;
                         image-fit: cover;
