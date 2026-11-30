@@ -15,6 +15,11 @@
 //! slot in the app data directory; options persist the same
 //! way.
 //!
+//! The consent / age gate ([`gate`]) precedes all of it: on a
+//! fresh install or profile it is the first screen, before the
+//! ident, and no game state exists behind it. An attested
+//! player passes straight through on later launches.
+//!
 //! Audio: the cue contract is wired end to end (see
 //! [`audio`]) — core events drain to a sink at the player's
 //! levels after every verb. Since festival phase 1 (gap
@@ -40,6 +45,7 @@
 #![deny(unsafe_code)]
 
 pub mod audio;
+pub mod gate;
 pub mod logic;
 pub mod playback;
 pub mod settings;
@@ -62,6 +68,9 @@ const SCREEN_TITLE: i32 = 1;
 const SCREEN_SLOTS: i32 = 2;
 const SCREEN_OPTIONS: i32 = 3;
 const SCREEN_SCENE: i32 = 4;
+/// The consent / age gate: shown before the ident whenever no
+/// valid attestation is on record (see [`gate`]).
+const SCREEN_GATE: i32 = 5;
 
 /// Slots mode: the panel is loading a night (Continue).
 const SLOTS_LOAD: i32 = 0;
@@ -353,6 +362,10 @@ fn bind_sink() -> Box<dyn Sink + Send> {
 /// save slots and the options file.
 pub fn run(data_dir: PathBuf) -> Result<(), slint::PlatformError> {
     let _ = std::fs::create_dir_all(&data_dir);
+    // The gate decision is made before anything else exists:
+    // no valid attestation on record, the gate is the first
+    // screen — restored saves included (architecture doc).
+    let gate_needed = gate::gate_required(&data_dir);
     let settings = Settings::load(&data_dir.join("settings.json"));
     let shell = Arc::new(Shell {
         game: Mutex::new(Game::new()),
@@ -370,7 +383,15 @@ pub fn run(data_dir: PathBuf) -> Result<(), slint::PlatformError> {
     let started = Instant::now();
 
     let ui = AppWindow::new()?;
-    ui.set_screen(SCREEN_IDENT);
+    ui.set_gate_heading(gate::GATE_HEADING.into());
+    ui.set_gate_body(gate::gate_body().into());
+    ui.set_gate_confirm_label(gate::GATE_CONFIRM_LABEL.into());
+    ui.set_gate_decline_label(gate::GATE_DECLINE_LABEL.into());
+    ui.set_screen(if gate_needed {
+        SCREEN_GATE
+    } else {
+        SCREEN_IDENT
+    });
     if let Ok(s) = shell.settings.lock() {
         ui.set_master_vol(s.master as f32);
         ui.set_bgm_vol(s.bgm as f32);
@@ -463,6 +484,28 @@ pub fn run(data_dir: PathBuf) -> Result<(), slint::PlatformError> {
     }
 
     // ---- screen flow ----
+
+    // The gate's two exits: attest (persist, proceed to the
+    // ident) or decline (leave cleanly — no content was ever
+    // reached, and nothing is written).
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_gate_confirm(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            gate::confirm(&shell.data_dir);
+            ui.set_screen(SCREEN_IDENT);
+        });
+    }
+
+    {
+        let weak = ui.as_weak();
+        ui.on_gate_decline(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            let _ = ui.hide();
+            let _ = slint::quit_event_loop();
+        });
+    }
 
     {
         let weak = ui.as_weak();
