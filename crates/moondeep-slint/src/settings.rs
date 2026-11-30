@@ -35,6 +35,12 @@ pub struct Settings {
     /// The adult register: Umbra's proposals (the contracts
     /// mechanic itself) only appear while this is on.
     pub adult: bool,
+    /// Reduced motion (S8): the shell's animated surfaces snap
+    /// instead of gliding. `#[serde(default)]` keeps settings
+    /// files written before this field existed loading as off,
+    /// per this module's forgiving-load rule.
+    #[serde(default)]
+    pub reduced_motion: bool,
 }
 
 impl Default for Settings {
@@ -46,6 +52,7 @@ impl Default for Settings {
             text_speed: SPEED_NORMAL,
             autosave: true,
             adult: true,
+            reduced_motion: false,
         }
     }
 }
@@ -100,6 +107,17 @@ mod tests {
         let back: Settings = serde_json::from_str(&text).unwrap();
         assert_eq!(back, s);
         assert_eq!(back.chars_per_tick(), 1);
+    }
+
+    #[test]
+    fn settings_written_before_reduced_motion_load_as_off() {
+        // A settings.json from before the S8 fix has no
+        // reduced_motion key; it must load, with the field off.
+        let text =
+            r#"{"master":80,"bgm":70,"voice":80,"text_speed":1,"autosave":true,"adult":true}"#;
+        let s: Settings = serde_json::from_str(text).unwrap();
+        assert!(!s.reduced_motion);
+        assert_eq!(s.master, 80);
     }
 
     #[test]
