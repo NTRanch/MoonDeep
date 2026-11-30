@@ -407,6 +407,9 @@ pub fn run(data_dir: PathBuf) -> Result<(), slint::PlatformError> {
         ui.set_text_speed(s.text_speed);
         ui.set_opt_autosave(s.autosave);
         ui.set_opt_adult(s.adult);
+        ui.set_opt_reduced_motion(s.reduced_motion);
+        ui.global::<MotionSettings>()
+            .set_reduced_motion(s.reduced_motion);
     }
     refresh(&ui, &shell);
     scan_slots(&ui, &shell);
@@ -640,8 +643,11 @@ pub fn run(data_dir: PathBuf) -> Result<(), slint::PlatformError> {
                 s.text_speed = ui.get_text_speed();
                 s.autosave = ui.get_opt_autosave();
                 s.adult = ui.get_opt_adult();
+                s.reduced_motion = ui.get_opt_reduced_motion();
                 s.save(&shell.settings_path());
             }
+            ui.global::<MotionSettings>()
+                .set_reduced_motion(ui.get_opt_reduced_motion());
             if !ui.get_opt_adult() {
                 ui.set_card_open(false);
             }

@@ -39,6 +39,16 @@ export struct SlotRow {
     exists: bool,
 }
 
+// Reduced motion — the S8 contract (STANDARDS-SLINT.md): an
+// app-level global the animated surfaces read in their animate
+// parameters. Movement snaps (0ms); nothing else changes. Rust
+// owns the value: settings.rs `reduced_motion`, applied at
+// startup and re-applied when the options panel closes; the
+// panel edits it through AppWindow.opt-reduced-motion.
+export global MotionSettings {
+    in property <bool> reduced-motion: false;
+}
+
 component Btn inherits Rectangle {
     in property <string> text;
     in property <bool> enabled: true;
@@ -131,7 +141,7 @@ component Tgl inherits Rectangle {
         x: root.on ? parent.width - self.width - 3px : 3px;
         y: 3px;
         background: #f7ecd2;
-        animate x { duration: 120ms; easing: ease-out; }
+        animate x { duration: MotionSettings.reduced-motion ? 0ms : 120ms; easing: ease-out; }
     }
 
     TouchArea {
@@ -199,13 +209,14 @@ export component AppWindow inherits Window {
     in-out property <int> text-speed: 1; // 0 slow · 1 normal · 2 fast
     in-out property <bool> opt-autosave: true;
     in-out property <bool> opt-adult: true;
+    in-out property <bool> opt-reduced-motion: false;
 
     // --- shell-local view state ---
     in-out property <bool> card-open: false;
     in-out property <bool> show-ledger: false;
     in-out property <bool> show-tracks: false;
     in-out property <float> parallax: (scene-touch.mouse-x / root.width) * 2.0 - 1.0;
-    animate parallax { duration: 250ms; easing: ease-out; }
+    animate parallax { duration: MotionSettings.reduced-motion ? 0ms : 250ms; easing: ease-out; }
 
     callback tapped();
     callback hold-changed(bool);
@@ -663,6 +674,27 @@ export component AppWindow inherits Window {
 
                     Text {
                         text: "Umbra's proposals themselves.";
+                        font-size: 11px;
+                        color: #6a5a44;
+                        vertical-alignment: center;
+                    }
+                }
+
+                HorizontalLayout {
+                    spacing: 10px;
+
+                    Text {
+                        text: "Reduced motion";
+                        width: 118px;
+                        font-size: 14px;
+                        color: #2b2118;
+                        vertical-alignment: center;
+                    }
+
+                    Tgl { on <=> root.opt-reduced-motion; }
+
+                    Text {
+                        text: "Movement snaps instead of gliding.";
                         font-size: 11px;
                         color: #6a5a44;
                         vertical-alignment: center;
