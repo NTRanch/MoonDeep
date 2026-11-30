@@ -8,12 +8,14 @@
 //! The contract: the core state machine emits `Event`s; the
 //! shell drains them after every verb and maps each to a
 //! `Cue` at a named cue point, routed through a `Sink` with
-//! the player's levels. Tonight the only sink is
+//! the player's levels. Two sinks implement the contract:
 //! [`SilentSink`], which records what it was asked to play
 //! (a bounded log the options screen can show) and plays
-//! nothing — the estate's audio-silence rule made structural:
-//! no playback happens on any machine unless a real backend
-//! is bound, and binding one is a later, deliberate act.
+//! nothing — the explicit headless/test sink — and the real
+//! playback sink in [`crate::audio_playback`], bound by default
+//! since festival phase 1 (gap G1) now that the samples
+//! have landed. The shell binds one or the other; the core
+//! neither knows nor cares which.
 //!
 //! A cue point names its sample here, with the estate's
 //! identical-sample rule: one sample per cue point, hashed in
@@ -191,9 +193,10 @@ impl Levels {
     }
 }
 
-/// Where cues go. A real backend (torogao's audio path, when
-/// it exists) implements this; the shell neither knows nor
-/// cares which sink is bound.
+/// Where cues go. Implemented by [`SilentSink`] (records,
+/// plays nothing) and by the playback sink in
+/// [`crate::audio_playback`] (plays on device); the shell neither
+/// knows nor cares which sink is bound.
 pub trait Sink {
     /// Offer one cue at the given levels.
     fn emit(&mut self, cue: Cue, levels: Levels);

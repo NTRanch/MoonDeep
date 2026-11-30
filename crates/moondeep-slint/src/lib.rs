@@ -15,12 +15,20 @@
 //! slot in the app data directory; options persist the same
 //! way.
 //!
+//! The consent / age gate ([`gate`]) precedes all of it: on a
+//! fresh install or profile it is the first screen, before the
+//! ident, and no game state exists behind it. An attested
+//! player passes straight through on later launches.
+//!
 //! Audio: the cue contract is wired end to end (see
 //! [`audio`]) — core events drain to a sink at the player's
-//! levels after every verb. The sink bound tonight is silent
-//! by design: no MoonDeep audio assets exist yet, and no
-//! playback happens on any machine until a real backend is
-//! deliberately bound.
+//! levels after every verb. Since festival phase 1 (gap
+//! G1) the bound sink is the real playback backend (see
+//! [`audio_playback`]): the 29 landed samples play on device.
+//! `MOONDEEP_SILENT` in the environment binds the silent
+//! sink instead — the explicit headless/test posture —
+//! and a device that cannot be opened degrades to the
+//! same silence rather than failing the game.
 //!
 //! Art: the admitted anchors of record — Solenne's bust
 //! (round-4 aus2, admitted 2026-11-27) and Umbra's adopted
@@ -37,8 +45,10 @@
 #![deny(unsafe_code)]
 
 pub mod audio;
+pub mod audio_playback;
 pub mod contest;
 pub mod descent;
+pub mod gate;
 pub mod logic;
 pub mod playback;
 pub mod settings;
@@ -49,6 +59,7 @@ use std::sync::{Arc, Mutex};
 use std::time::{Duration, Instant};
 
 use audio::{Cue, Levels, SilentSink, Sink};
+use audio_playback::PlaybackSink;
 use logic::{Game, Member, MemberStatus, Speaker, Track};
 use settings::Settings;
 use slint::{ModelRc, Timer, TimerMode, VecModel};
@@ -61,6 +72,9 @@ const SCREEN_TITLE: i32 = 1;
 const SCREEN_SLOTS: i32 = 2;
 const SCREEN_OPTIONS: i32 = 3;
 const SCREEN_SCENE: i32 = 4;
+/// The consent / age gate: shown before the ident whenever no
+/// valid attestation is on record (see [`gate`]).
+const SCREEN_GATE: i32 = 5;
 
 /// Slots mode: the panel is loading a night (Continue).
 const SLOTS_LOAD: i32 = 0;
@@ -88,7 +102,7 @@ struct Touch {
 struct Shell {
     game: Mutex<Game>,
     settings: Mutex<Settings>,
-    sink: Mutex<SilentSink>,
+    sink: Mutex<Box<dyn Sink + Send>>,
     data_dir: PathBuf,
     slots_mode: Mutex<i32>,
     slots_from: Mutex<i32>,
@@ -204,6 +218,14 @@ fn refresh(ui: &AppWindow, shell: &Shell) {
                     logic::Proposer::Umbra => "A PROPOSAL FROM UMBRA",
                     logic::Proposer::Solenne => "A PROPOSAL FROM SOLENNE",
                     logic::Proposer::World => "A PROPOSAL FROM THE WORLD",
+                }
+                .into(),
+            );
+            ui.set_proposal_who(
+                match clause.proposer {
+                    logic::Proposer::Umbra => "umbra",
+                    logic::Proposer::Solenne => "solenne",
+                    logic::Proposer::World => "world",
                 }
                 .into(),
             );
@@ -457,15 +479,34 @@ fn set_line(ui: &AppWindow, shell: &Shell, speaker: Speaker, text: &str) {
     ui.set_line(text.chars().take(shown).collect::<String>().into());
 }
 
+/// Bind the session's sink. Default: the real playback
+/// backend over the default output device (which degrades
+/// to counted silence when no device can be opened).
+/// `MOONDEEP_SILENT` binds [`SilentSink`] instead — the
+/// explicit silent posture for headless runs and tests,
+/// where the cue log is the evidence and no sound may be
+/// made at all.
+fn bind_sink() -> Box<dyn Sink + Send> {
+    if std::env::var_os("MOONDEEP_SILENT").is_some() {
+        Box::new(SilentSink::new())
+    } else {
+        Box::new(PlaybackSink::open())
+    }
+}
+
 /// Run the shell until the window closes. `data_dir` roots the
 /// save slots and the options file.
 pub fn run(data_dir: PathBuf) -> Result<(), slint::PlatformError> {
     let _ = std::fs::create_dir_all(&data_dir);
+    // The gate decision is made before anything else exists:
+    // no valid attestation on record, the gate is the first
+    // screen — restored saves included (architecture doc).
+    let gate_needed = gate::gate_required(&data_dir);
     let settings = Settings::load(&data_dir.join("settings.json"));
     let shell = Arc::new(Shell {
         game: Mutex::new(Game::new()),
         settings: Mutex::new(settings),
-        sink: Mutex::new(SilentSink::new()),
+        sink: Mutex::new(bind_sink()),
         data_dir,
         slots_mode: Mutex::new(SLOTS_LOAD),
         slots_from: Mutex::new(SCREEN_TITLE),
@@ -478,7 +519,15 @@ pub fn run(data_dir: PathBuf) -> Result<(), slint::PlatformError> {
     let started = Instant::now();
 
     let ui = AppWindow::new()?;
-    ui.set_screen(SCREEN_IDENT);
+    ui.set_gate_heading(gate::GATE_HEADING.into());
+    ui.set_gate_body(gate::gate_body().into());
+    ui.set_gate_confirm_label(gate::GATE_CONFIRM_LABEL.into());
+    ui.set_gate_decline_label(gate::GATE_DECLINE_LABEL.into());
+    ui.set_screen(if gate_needed {
+        SCREEN_GATE
+    } else {
+        SCREEN_IDENT
+    });
     if let Ok(s) = shell.settings.lock() {
         ui.set_master_vol(s.master as f32);
         ui.set_bgm_vol(s.bgm as f32);
@@ -571,6 +620,28 @@ pub fn run(data_dir: PathBuf) -> Result<(), slint::PlatformError> {
     }
 
     // ---- screen flow ----
+
+    // The gate's two exits: attest (persist, proceed to the
+    // ident) or decline (leave cleanly — no content was ever
+    // reached, and nothing is written).
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_gate_confirm(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            gate::confirm(&shell.data_dir);
+            ui.set_screen(SCREEN_IDENT);
+        });
+    }
+
+    {
+        let weak = ui.as_weak();
+        ui.on_gate_decline(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            let _ = ui.hide();
+            let _ = slint::quit_event_loop();
+        });
+    }
 
     {
         let weak = ui.as_weak();

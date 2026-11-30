@@ -46,7 +46,10 @@ done
 
 echo "== cargo ndk: release libs (arm64-v8a, x86_64) =="
 cd "$CRATE"
-cargo ndk -t arm64-v8a -t x86_64 build --release --lib
+# -P 36: cargo-ndk's default platform is 21, but the rodio/cpal
+# AAudio playback backend links -laaudio, whose stub library only
+# exists at API 26+. The platform must match ANDROID_PLATFORM.
+cargo ndk -t arm64-v8a -t x86_64 -P 36 build --release --lib
 
 ARM_SO="$CRATE/target/aarch64-linux-android/release/libmoondeep_slint.so"
 X64_SO="$CRATE/target/x86_64-linux-android/release/libmoondeep_slint.so"

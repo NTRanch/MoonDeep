@@ -13,6 +13,15 @@ crate-type = ["cdylib", "rlib"]
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 slint = { version = "=1.19.1", features = ["backend-android-activity-06"] }
+# Festival phase-1 G1: the real playback backend. rodio is the
+# player (cpal underneath: ALSA/PipeWire desktop Linux, WASAPI
+# Windows, CoreAudio macOS, AAudio Android — one dependency set
+# for both slice targets); playback feature only, no recording.
+# hound decodes the bank's WAVs exactly (the sink decodes once
+# and hands rodio the PCM, so routing evidence and playback
+# are the same samples). See src/playback.rs.
+rodio = { version = "0.22", default-features = false, features = ["playback"] }
+hound = "3.5"
 
 [build-dependencies]
 slint-build = "=1.19.1"
