@@ -53,6 +53,7 @@ pub mod logic;
 pub mod playback;
 pub mod settings;
 pub mod soak;
+pub mod stage;
 
 use std::path::PathBuf;
 use std::sync::{Arc, Mutex};
@@ -75,6 +76,9 @@ const SCREEN_SCENE: i32 = 4;
 /// The consent / age gate: shown before the ident whenever no
 /// valid attestation is on record (see [`gate`]).
 const SCREEN_GATE: i32 = 5;
+/// The contest stage (battle-presentation tranche 1): the
+/// staged turn performed on the presentation layer.
+const SCREEN_CONTEST: i32 = 6;
 
 /// Slots mode: the panel is loading a night (Continue).
 const SLOTS_LOAD: i32 = 0;
@@ -110,6 +114,74 @@ struct Shell {
     reveal: Mutex<usize>,
     ident_ticks: Mutex<u32>,
     subspace_day: Mutex<u32>,
+    stage: Mutex<Option<StageSession>>,
+}
+
+/// One contest-stage session (screen 6): the staged turn's
+/// run and scripts, built once from the harness, performed
+/// one script at a time by the stage player on the shell's
+/// animation clock (battle-presentation spec §10 T1-3/T1-4).
+struct StageSession {
+    run: stage::harness::TurnRun,
+    scripts: Vec<stage::PresentationScript>,
+    player: stage::StagePlayer,
+    next: usize,
+    clock0: u32,
+}
+
+impl StageSession {
+    fn new(reduced_motion: bool) -> StageSession {
+        let ctx = stage::StageCtx::from_library(
+            &[contest::Girl::Solenne, contest::Girl::Wrenna],
+            reduced_motion,
+        );
+        let (run, scripts) = stage::harness::run_staged(&ctx, stage::harness::STAGED_TURN_SEED);
+        let player = stage::StagePlayer::new(ctx, 0);
+        StageSession {
+            run,
+            scripts,
+            player,
+            next: 0,
+            clock0: 0,
+        }
+    }
+
+    /// The "play next" label for the pending action.
+    fn next_label(&self) -> String {
+        match self.run.actions.get(self.next) {
+            Some(a) => match a.kind {
+                stage::ActionKind::Pressure => "Play next: Umbra's move".to_string(),
+                _ => format!(
+                    "Play next: {}",
+                    a.technique.unwrap_or("—")
+                ),
+            },
+            None => "The staged turn is complete".to_string(),
+        }
+    }
+}
+
+/// The Effect layer's glyphs for one figure, as the stage
+/// screen's text label: standing primes by name, then the
+/// active glyph.
+fn glyph_label(frame: &stage::StageFrame, girl: contest::Girl) -> String {
+    let mut parts: Vec<String> = Vec::new();
+    for (prime, g) in &frame.standing_primes {
+        if *g == girl {
+            parts.push(format!("◆ {}", prime.name()));
+        }
+    }
+    for (subject, glyph, count) in &frame.glyphs {
+        let mine = match subject {
+            stage::Subject::Actor | stage::Subject::Target => true,
+            stage::Subject::PrimeGirl(f) => f.girl() == girl,
+            _ => false,
+        };
+        if mine && !matches!(glyph, stage::Glyph::Prime(_)) {
+            parts.push(format!("✦ ×{count}"));
+        }
+    }
+    parts.join("  ")
 }
 
 impl Shell {
@@ -514,6 +586,7 @@ pub fn run(data_dir: PathBuf) -> Result<(), slint::PlatformError> {
         reveal: Mutex::new(0),
         ident_ticks: Mutex::new(0),
         subspace_day: Mutex::new(0),
+        stage: Mutex::new(None),
     });
     let touch = Arc::new(Mutex::new(Touch::default()));
     let started = Instant::now();
@@ -617,6 +690,72 @@ pub fn run(data_dir: PathBuf) -> Result<(), slint::PlatformError> {
                         .unwrap_or(3);
                     *reveal = (*reveal + step).min(total);
                     ui.set_line(full.chars().take(*reveal).collect::<String>().into());
+                }
+            }
+            // The contest stage (screen 6): the same clock
+            // performs the current script, one frame per tick.
+            if ui.get_screen() == SCREEN_CONTEST {
+                if let Ok(mut slot) = shell.stage.lock() {
+                    if let Some(session) = slot.as_mut() {
+                        if session.player.performing() {
+                            session.player.advance();
+                        }
+                        if let Some(frame) = session.player.current() {
+                            // Master-px roots → screen px at
+                            // the stage's figure scale.
+                            let k = 0.22f32;
+                            for (girl, state) in &frame.figures {
+                                let body_rot = state
+                                    .layer(playback::LayerKind::Body)
+                                    .map(|t| t.rotation_deg)
+                                    .unwrap_or(0.0);
+                                match girl {
+                                    contest::Girl::Solenne => {
+                                        ui.set_stage_sol_dx(state.root[0] * k);
+                                        ui.set_stage_sol_dy(state.root[1] * k);
+                                        ui.set_stage_sol_rot(body_rot);
+                                        ui.set_stage_sol_glyph(
+                                            glyph_label(&frame, *girl).into(),
+                                        );
+                                    }
+                                    contest::Girl::Wrenna => {
+                                        ui.set_stage_wren_dx(state.root[0] * k);
+                                        ui.set_stage_wren_dy(state.root[1] * k);
+                                        ui.set_stage_wren_rot(body_rot);
+                                        ui.set_stage_wren_glyph(
+                                            glyph_label(&frame, *girl).into(),
+                                        );
+                                    }
+                                    _ => {}
+                                }
+                            }
+                            ui.set_stage_umbra_rot(frame.umbra_rot);
+                            let umbra_glyph = frame
+                                .glyphs
+                                .iter()
+                                .find(|(s, _, _)| {
+                                    matches!(s, stage::Subject::Umbra | stage::Subject::Stage)
+                                })
+                                .map(|(_, g, _)| match g {
+                                    stage::Glyph::Telegraph => "◆ telegraphed",
+                                    stage::Glyph::Fixation => "◆ fixation",
+                                    _ => "◆",
+                                })
+                                .unwrap_or("");
+                            ui.set_stage_umbra_glyph(umbra_glyph.into());
+                            if let Some(citation) = &frame.citation {
+                                ui.set_stage_citation(citation.clone().into());
+                            }
+                            ui.set_stage_phase(
+                                frame
+                                    .phase
+                                    .map(|p| p.name())
+                                    .unwrap_or("—")
+                                    .into(),
+                            );
+                            ui.set_stage_busy(session.player.input_locked());
+                        }
+                    }
                 }
             }
         });
@@ -790,6 +929,85 @@ pub fn run(data_dir: PathBuf) -> Result<(), slint::PlatformError> {
         ui.on_title_return(move || {
             let Some(ui) = weak.upgrade() else { return };
             scan_slots(&ui, &shell);
+            ui.set_screen(SCREEN_TITLE);
+        });
+    }
+
+    // ---- the contest stage (screen 6) ----
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_stage_open(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            let reduced = shell
+                .settings
+                .lock()
+                .map(|s| s.reduced_motion)
+                .unwrap_or(false);
+            let session = StageSession::new(reduced);
+            ui.set_stage_next_label(session.next_label().into());
+            ui.set_stage_status(
+                "The staged turn: Vow of the Guard · Tend · Oath's Answer · Umbra's move.".into(),
+            );
+            ui.set_stage_citation("".into());
+            if let Ok(mut slot) = shell.stage.lock() {
+                *slot = Some(session);
+            }
+            ui.set_screen(SCREEN_CONTEST);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_stage_next(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            if let Ok(mut slot) = shell.stage.lock() {
+                if let Some(session) = slot.as_mut() {
+                    // Input lock (§3.4b): a performing script
+                    // accepts only the skip control.
+                    if session.player.input_locked() {
+                        return;
+                    }
+                    if let (Some(action), Some(script)) = (
+                        session.run.actions.get(session.next).cloned(),
+                        session.scripts.get(session.next).cloned(),
+                    ) {
+                        session.player = stage::StagePlayer::new(
+                            session.player.ctx().clone(),
+                            session.clock0,
+                        );
+                        session.clock0 += script.total_frames();
+                        session.player.start(action, script);
+                        session.next += 1;
+                        ui.set_stage_next_label(session.next_label().into());
+                        ui.set_stage_busy(true);
+                    }
+                }
+            }
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        ui.on_stage_skip(move || {
+            if let Ok(mut slot) = shell.stage.lock() {
+                if let Some(session) = slot.as_mut() {
+                    session.player.skip();
+                }
+            }
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_stage_back(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            if let Ok(mut slot) = shell.stage.lock() {
+                *slot = None;
+            }
             ui.set_screen(SCREEN_TITLE);
         });
     }
