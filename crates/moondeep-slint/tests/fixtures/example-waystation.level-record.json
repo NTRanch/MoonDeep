@@ -1,0 +1,71 @@
+{
+ "bloch": {
+  "content_label": "sfw",
+  "origin_lane": "niflheim"
+ },
+ "environment": {
+  "lock_sha256": "1f0e340e0ab1cd423b3412ace6e21d13bc59421cf34dd9257a11f7c59b9bdaae",
+  "package": {
+   "env_id": "niflheim-waystation",
+   "manifest_sha256": "65976b581898884fbef60024df34d85d391b4e8e30604a7fa317061047d03a1f"
+  },
+  "profile": "plate"
+ },
+ "format": "level-record/1",
+ "id": "niflheim:waystation-interior",
+ "placements": [
+  {
+   "anchor": {
+    "band": "stage",
+    "space": "stage-frame",
+    "x": 0.62,
+    "y": 1.0
+   },
+   "basis": "AUTHORED \u2014 the exemplar composite stages the keeper's portrait over the living world view (D-1676/D-1677 UI law: portrait + menu over a living world); the package delivers the portrait as portrait.png, hash-pinned in its own manifest",
+   "expect_freeze": "4ca3f9295a614c3beb7c785196ccb89598bb37096a61bd98dde412cabb7caa4a",
+   "facing": "left",
+   "id": "niflheim:waystation-keeper",
+   "kind": "character",
+   "placement_id": "p1",
+   "registry": "package",
+   "scale": 1.0
+  },
+  {
+   "anchor": {
+    "band": "stage",
+    "space": "stage-frame",
+    "x": 0.38,
+    "y": 1.0
+   },
+   "basis": "AUTHORED \u2014 entry position facing the keeper across the room; the slot itself is declared in title.player_slots and resolves against that declaration",
+   "facing": "right",
+   "id": "niflheim:protagonist",
+   "kind": "player-slot",
+   "placement_id": "p2",
+   "registry": "title",
+   "scale": 1.0
+  }
+ ],
+ "provenance": {
+  "admission_evidence": "Route E gates 10/10 PASS (environments-route-20261129/RECORD.md); exemplar is CONSTRUCTION class and does not yet meet the D-1676/D-1677 art bar \u2014 recorded, not hidden",
+  "governing_references": [
+   {
+    "manifest_sha256": "65976b581898884fbef60024df34d85d391b4e8e30604a7fa317061047d03a1f",
+    "path": "workspace/environments-route-20261129/exemplars/niflheim/",
+    "what": "environment package (plate profile), exemplar form"
+   }
+  ],
+  "written_by": "level-record-design-20261201 lane, by hand, as the format's worked example"
+ },
+ "title": {
+  "player_slots": [
+   {
+    "naming": "player-named at game start (Owner ruling, Niflheim feature rule); no character spec exists for the slot by design",
+    "slot_id": "niflheim:protagonist"
+   }
+  ],
+  "scene_label": "Waystation \u2014 interior, rain",
+  "title_id": "niflheim"
+ },
+ "version": 1
+}

@@ -1131,7 +1131,7 @@ pub mod sha256 {
     }
 }
 
-/// The canon pin: sha256 of the eight admitted clips' freeze
+/// The canon pin: sha256 of the admitted clips' freeze
 /// hashes concatenated in tranche-RECORD order (Solenne's
 /// four, then Wrenna's four). Recorded before this lane wrote
 /// any code; the `canon_pin_matches_the_admitted_set` test
@@ -1139,7 +1139,16 @@ pub mod sha256 {
 /// 2026-11-28 for the greeting_wave v3 admission (the
 /// tranche-1 pin was
 /// 71a58c984ae615cbe828dcc146c1504581c90f5cb77cfb64b908ce1b6c171079).
-pub const CANON_PIN: &str = "a1eb772a3c59c8f6a7afae8421ce57abead79b2e631089f4890140f26e86fc26";
+/// Amendment (2026-12-01, interaction tranche 1, Owner
+/// builds-on-spec order): four INT-III clips admitted
+/// (solenne/int_iii_base, solenne/int_iii_scene,
+/// wrenna/int_iii_ride, wrenna/int_iii_scene), appended to
+/// the set in that order; the pin above is the twelve-clip
+/// set's pin. The twelve-clip pin supersedes the
+/// eight-clip pin
+/// a1eb772a3c59c8f6a7afae8421ce57abead79b2e631089f4890140f26e86fc26
+/// (interaction tranche 1 amendment, below).
+pub const CANON_PIN: &str = "1074e6db39f14fb855b3d48a453b101766d64f41667b67bc53f6fe0c013d3657";
 
 /// The rig every admitted clip names (the LIP-cured template's
 /// clip-side identity hash, embedded in all eight files).
@@ -1166,10 +1175,10 @@ pub struct AdmittedClip {
     pub file_sha256: &'static str,
 }
 
-/// The admitted set — only these eight clips may enter the
-/// library. Everything else (other girls' tranche-1 clips
-/// included) is refused as unadmitted.
-pub const ADMITTED_CLIPS: [AdmittedClip; 8] = [
+/// The admitted set — only these twelve clips may enter
+/// the library. Everything else (other girls' tranche-1
+/// clips included) is refused as unadmitted.
+pub const ADMITTED_CLIPS: [AdmittedClip; 12] = [
     AdmittedClip {
         girl: "solenne",
         clip: "idle_breath",
@@ -1225,6 +1234,36 @@ pub const ADMITTED_CLIPS: [AdmittedClip; 8] = [
         clip: "greeting_wave",
         freeze_sha256: "c70eda0ebb4bd917fd84473f73da8fc7e87804e826bb91de8807d494a8c58ab9",
         file_sha256: "b74e41fb284726e447ffdf3cc5284b77e86813df2de1989f35141a34a621e45c",
+    },
+    // INT-III interaction tranche 1 (2026-12-01): the Rider
+    // loop + governed scene per performer, authored under
+    // moondeep-interaction-standard/1 S1-2 and admitted via
+    // this same freeze-hash path (Owner builds-on-spec
+    // order, 2026-12-01 09:38 PT). Template INT-III freeze
+    // 7232794ad7f806c67e66688d9530c070ea6278bcd105b232ff87d2392b802e91.
+    AdmittedClip {
+        girl: "solenne",
+        clip: "int_iii_base",
+        freeze_sha256: "feb0f7c57e1d84d2b35242e8480b22d9caf15b17894f5221b80f23ac177830df",
+        file_sha256: "889ed34a5876acd7d9116d86bb7d7d3a5daf388637c2d7204c8a2f826cdc0104",
+    },
+    AdmittedClip {
+        girl: "solenne",
+        clip: "int_iii_scene",
+        freeze_sha256: "0e2c8c7f1464c49036d3d11af53b3760f5133acb5fc1c423c2a42573f88d2635",
+        file_sha256: "fe11d8df3ffa0d66e28215503c45a7d9df00ffbdd51944ecd78dd9532f53c4c6",
+    },
+    AdmittedClip {
+        girl: "wrenna",
+        clip: "int_iii_ride",
+        freeze_sha256: "c6717165de34052f06c329e31c7358b3fd532b9656d348472557057acedb3670",
+        file_sha256: "832eb1dfd0eb7bcd21e954bf20b39bc6a753e0360c7c450d8c79177b8bb81bc8",
+    },
+    AdmittedClip {
+        girl: "wrenna",
+        clip: "int_iii_scene",
+        freeze_sha256: "208ab263cf7ed6689128406429d866e7e3f69bbecdb6ad6172b40ce82ff8d8d2",
+        file_sha256: "385d8f84c3034b31affbd80238b62b38920bccc9b811b581722910fff6f0666f",
     },
 ];
 
@@ -2290,7 +2329,7 @@ impl Performer {
     }
 }
 
-/// The shipped clip library: the eight admitted clips and
+/// The shipped clip library: the twelve admitted clips and
 /// the two girls' plate geometries, embedded in the build.
 /// Loading is admission-checked by [`load_clip`] — a build
 /// whose embedded bytes fail admission does not start (the
@@ -2300,7 +2339,7 @@ pub struct ClipLibrary {
     performers: std::collections::BTreeMap<String, Performer>,
 }
 
-const CLIP_BYTES: [(&str, &str, &[u8]); 8] = [
+const CLIP_BYTES: [(&str, &str, &[u8]); 12] = [
     (
         "solenne",
         "idle_breath",
@@ -2340,6 +2379,26 @@ const CLIP_BYTES: [(&str, &str, &[u8]); 8] = [
         "wrenna",
         "greeting_wave",
         include_bytes!("../assets/clips/moondeep_wrenna_greeting_wave.json"),
+    ),
+    (
+        "solenne",
+        "int_iii_base",
+        include_bytes!("../assets/clips/moondeep_solenne_int_iii_base.json"),
+    ),
+    (
+        "solenne",
+        "int_iii_scene",
+        include_bytes!("../assets/clips/moondeep_solenne_int_iii_scene.json"),
+    ),
+    (
+        "wrenna",
+        "int_iii_ride",
+        include_bytes!("../assets/clips/moondeep_wrenna_int_iii_ride.json"),
+    ),
+    (
+        "wrenna",
+        "int_iii_scene",
+        include_bytes!("../assets/clips/moondeep_wrenna_int_iii_scene.json"),
     ),
 ];
 
@@ -2451,7 +2510,7 @@ mod production_tests {
     #[test]
     fn library_loads_the_admitted_set() {
         let lib = ClipLibrary::load().expect("the admitted set loads");
-        assert_eq!(lib.clips().len(), 8);
+        assert_eq!(lib.clips().len(), 12);
         for admitted in ADMITTED_CLIPS {
             let clip = lib
                 .clip(admitted.girl, admitted.clip)
