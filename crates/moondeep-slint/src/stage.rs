@@ -22,9 +22,10 @@
 //! Impact is carried by the Effect layer (glyphs local to a
 //! figure), figure-local transforms, and hitstop — never by a
 //! full-frame flash (OE-1b). Phase floors in [`Params`] are
-//! law for any retune, including the pending Kotama grammar
-//! fills (spec §6.1 slots K-BG-01…09, PENDING-INPUT: the
-//! estate-derived values of §6.2 are in force).
+//! law for any retune, including the Kotama grammar fills
+//! (spec §6.1 slots K-BG-01…09 — filled by the 2026-12-01
+//! fold-in addendum; the values below are the fold-in's
+//! values of record).
 
 use std::fmt;
 
@@ -75,18 +76,30 @@ pub struct Params {
     pub resolution_settle_bonus: u32,
 }
 
-/// The §6.2 values of record.
+/// The values of record: §6.2's estate-derived table as
+/// retuned by the Kotama grammar fold-in (spec addendum,
+/// 2026-12-01; `GRAMMAR-FOLDIN-RECORD.md`). Kotama's phase
+/// medians, measured at its 30 fps sample rate, convert to
+/// this module's 24 fps clock at x0.8: anticipation 30f ->
+/// 24f, recovery 38f -> 30f, enemy Hit reaction 54f -> 43f,
+/// boss Hit split 40/40/23f -> 82f (the fixation-class
+/// Reaction). The compressed pass keeps the in-force 1:2
+/// ratio to P-ANT (3f of 6f -> 12f of 24f). Constants the
+/// grammar carries no datum for (P-CON under its 1-4f cap,
+/// P-HIT, P-PUNCH, P-SET, Travel) keep their §6.2 values;
+/// every divergence is recorded in the addendum, not hidden
+/// here.
 pub const PARAMS: Params = Params {
-    anticipation: 6,
-    anticipation_compressed: 3,
+    anticipation: 24,
+    anticipation_compressed: 12,
     travel: 4,
     contact: 2,
     hitstop: 3,
     hitstop_per_tier: 2,
     hitstop_fixation: 5,
-    reaction: 6,
-    reaction_fixation: 9,
-    recovery: 8,
+    reaction: 43,
+    reaction_fixation: 82,
+    recovery: 30,
     settle: 12,
     punch_px: 24.0,
     resolution_settle_bonus: 12,
