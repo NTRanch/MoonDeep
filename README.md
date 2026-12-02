@@ -1,6 +1,8 @@
 # MoonDeep
 
-![MoonDeep — pendulum and swan feathers](assets/moondeep-header.png)
+<p align="center">
+  <img src="assets/moondeep-header.png" alt="MoonDeep — pendulum and swan feathers" width="100%">
+</p>
 
 A painterly fantasy adventure RPG from Nice Thoughts Ranch.
 
@@ -23,14 +25,20 @@ teach, or an enemy's to imprint — and, for the hardest road, the
 **Untouched Path**: a vow that pays nothing for a whole campaign
 and everything at the end.
 
-## Status
+<div align="center">
+
+<details>
+<summary><strong>Status</strong></summary>
 
 Design complete and approved; build commissioned 2026-10-26.
 Nothing is playable yet — the roadmap's slices are core-first and
 gate-kept, and the build is honestly reported as "the build at
 gate Gn" until it passes the studio play gate (G6).
 
-## Documents of record
+</details>
+
+<details>
+<summary><strong>Documents of record</strong></summary>
 
 - [docs/roadmap.md](docs/roadmap.md) — the build plan: the
   `moondeep-core` / `moondeep-app` architecture, slices S0–S9,
@@ -46,7 +54,10 @@ gate Gn" until it passes the studio play gate (G6).
 - `skills/moondeep/` — the project skill for working in this
   repository.
 
-## Tech
+</details>
+
+<details>
+<summary><strong>Tech</strong></summary>
 
 Rust + Bevy. A pure-Rust core (`moondeep-core`) holds every rule —
 Battle-Lust, Depth, tracks, craving, the vow — deterministic and
@@ -59,7 +70,14 @@ teaching game, Hands-On: the **Moonlight Track** (M1–M8, designed
 in the roadmap §6) twins each MoonDeep slice with a level whose
 host pair is Odette and Odile themselves.
 
-## License
+</details>
+
+<details>
+<summary><strong>License</strong></summary>
 
 BSD 2-Clause — see [LICENSE](LICENSE). Copyright (c) 2026,
 Nice Thoughts Ranch.
+
+</details>
+
+</div>
