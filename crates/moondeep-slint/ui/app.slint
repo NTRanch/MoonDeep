@@ -207,6 +207,9 @@ export component AppWindow inherits Window {
     in property <string> stage-phase: "";
     in property <bool> stage-busy: false;
     in property <string> stage-next-label: "Play next";
+    // A2-1: Umbra's telegraph queue (next 2 moves, face-up),
+    // set by the shell only at verb boundaries.
+    in property <string> stage-telegraph-queue: "";
 
     // G-L1 level staging (screen 4): set by the Rust loader from
     // the resolved level-record. When level-active is false the
@@ -1862,6 +1865,25 @@ export component AppWindow inherits Window {
                     vertical-alignment: center;
                     wrap: word-wrap;
                 }
+            }
+        }
+
+        // The telegraph queue (A2-1): both of Umbra's next
+        // moves, face-up, as static text under the top bar.
+        Rectangle {
+            x: 0px;
+            y: 56px;
+            width: 100%;
+            height: 30px;
+            background: #0d0a18b3;
+
+            Text {
+                text: root.stage-telegraph-queue;
+                font-size: 12px;
+                color: #e8c87a;
+                horizontal-alignment: center;
+                vertical-alignment: center;
+                wrap: word-wrap;
             }
         }
 

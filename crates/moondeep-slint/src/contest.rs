@@ -14,6 +14,7 @@
 //! campaign's 0–100 need scale, held locally; a fixation that
 //! fires here ends the contest, not the campaign (PLAN §6.3).
 
+use std::collections::VecDeque;
 use std::fmt;
 
 use serde::{Deserialize, Serialize};
@@ -328,6 +329,92 @@ pub const CHAIN_DISCOUNT: u32 = 1;
 /// scale; contest-local, never written back.
 pub const NEED_CAP: i32 = 100;
 
+/// An encounter's authored objective (A2-1, adapting
+/// Aura2's authored per-encounter objectives): the win rule
+/// is encounter data, not a global constant.
+#[derive(Clone, Copy, PartialEq, Eq, Debug, Serialize, Deserialize)]
+pub enum Objective {
+    /// Win by resolving `n` plays (today's behaviour: every
+    /// resolved play advances progress by one).
+    Quota(u32),
+    /// Win by reaching the turn count with Need < 100:
+    /// after `turns` completed turns, if no fixation has
+    /// taken a girl, the contest is Won. (Need at cap still
+    /// loses, checked before this win in `end_turn`.)
+    Survive(u32),
+    /// Win by resolving `quota` plays by the end of turn
+    /// `turns`; if the turn count runs out first, the
+    /// contest is Lost (the clock pattern).
+    QuotaByTurn(u32, u32),
+}
+
+impl Objective {
+    /// The play quota, where this objective has one.
+    pub fn quota(self) -> Option<u32> {
+        match self {
+            Objective::Quota(q) | Objective::QuotaByTurn(q, _) => Some(q),
+            Objective::Survive(_) => None,
+        }
+    }
+}
+
+/// The contest state Umbra's draw source reads (A2-1 phase
+/// hook, minimal): the seam later phase transitions key
+/// on. The slice encounters' draw formula does not branch
+/// on it — behaviour under the hook is provably unchanged
+/// (unit test `phase_hook_context_does_not_change_slice_draws`).
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+pub struct UmbraContext {
+    /// The loudest fielded girl's Need.
+    pub max_need: i32,
+    /// The current turn (from 1).
+    pub turn: u32,
+    /// Primes standing on the contest.
+    pub standing_primes: usize,
+}
+
+/// One authored slice encounter (A2-1): encounter data the
+/// Descent fields a contest from.
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+pub struct EncounterDef {
+    /// The encounter's name, as the Ledger cites it.
+    pub name: &'static str,
+    /// The fielded girls, in contest order.
+    pub fielded: &'static [Girl],
+    /// The Sounding well-gift (a fourth Breath).
+    pub gift_breath: bool,
+    /// The authored objective.
+    pub objective: Objective,
+    /// The contest seed.
+    pub seed: u64,
+}
+
+/// The two slice encounters, with authored objectives in
+/// playable contrast (A2-1): one Quota, one Survive.
+pub const SLICE_ENCOUNTERS: [EncounterDef; 2] = [
+    EncounterDef {
+        name: "The First Clause",
+        fielded: &[Girl::Solenne, Girl::Wrenna],
+        gift_breath: false,
+        objective: Objective::Quota(6),
+        seed: 20261201,
+    },
+    EncounterDef {
+        name: "The Long Table",
+        fielded: &[Girl::Solenne, Girl::Wrenna],
+        gift_breath: true,
+        objective: Objective::Survive(4),
+        seed: 20261202,
+    },
+];
+
+/// How many of Umbra's moves stand telegraphed face-up
+/// (A2-1: the telegraph is a queue of the next 2 moves,
+/// drawn at contest start and refilled at `end_turn`;
+/// a queued move is immutable once drawn — the banked
+/// telegraph law, unchanged).
+pub const TELEGRAPH_QUEUE_LEN: usize = 2;
+
 /// Chain tier multipliers (PLAN §5 names ×1.5 for tier I and
 /// ×2 for tier II; tier III's is scaffold tuning, to be set by
 /// the balance sims).
@@ -524,11 +611,11 @@ pub struct Contest {
     breath: u32,
     breath_max: u32,
     turn: u32,
-    telegraphed: OpposingMove,
+    telegraph_queue: VecDeque<OpposingMove>,
     rng: Rng,
     live_primes: Vec<LivePrime>,
     objective_progress: u32,
-    objective_quota: u32,
+    objective: Objective,
     state: ContestState,
 }
 
@@ -538,8 +625,36 @@ impl Contest {
     /// The first telegraph is drawn at opening, so Umbra's
     /// first move is known before the first card is played.
     pub fn new(fielded: &[Girl], gift_breath: bool, objective_quota: u32, seed: u64) -> Contest {
+        Self::new_with_objective(
+            fielded,
+            gift_breath,
+            Objective::Quota(objective_quota),
+            seed,
+        )
+    }
+
+    /// Open a contest under an authored objective (A2-1).
+    /// The telegraph queue is drawn at opening — the next
+    /// [`TELEGRAPH_QUEUE_LEN`] moves are known before the
+    /// first card is played.
+    pub fn new_with_objective(
+        fielded: &[Girl],
+        gift_breath: bool,
+        objective: Objective,
+        seed: u64,
+    ) -> Contest {
         let mut rng = Rng::new(seed ^ 0xC0FF_EE00_1234_5678);
-        let telegraphed = Self::draw_move(&mut rng, fielded.len());
+        // The opening draw's phase-hook context: no Need,
+        // no primes, turn 1 — the state at contest start.
+        let opening = UmbraContext {
+            max_need: 0,
+            turn: 1,
+            standing_primes: 0,
+        };
+        let mut telegraph_queue = VecDeque::with_capacity(TELEGRAPH_QUEUE_LEN);
+        for _ in 0..TELEGRAPH_QUEUE_LEN {
+            telegraph_queue.push_back(Self::draw_move(&mut rng, fielded.len(), &opening));
+        }
         Contest {
             combatants: fielded
                 .iter()
@@ -556,16 +671,33 @@ impl Contest {
                 BREATH_PER_TURN
             },
             turn: 1,
-            telegraphed,
+            telegraph_queue,
             rng,
             live_primes: Vec::new(),
             objective_progress: 0,
-            objective_quota,
+            objective,
             state: ContestState::Ongoing,
         }
     }
 
-    fn draw_move(rng: &mut Rng, combatant_count: usize) -> OpposingMove {
+    /// Open the contest an authored encounter defines.
+    pub fn from_encounter(encounter: &EncounterDef) -> Contest {
+        Self::new_with_objective(
+            encounter.fielded,
+            encounter.gift_breath,
+            encounter.objective,
+            encounter.seed,
+        )
+    }
+
+    fn draw_move(rng: &mut Rng, combatant_count: usize, ctx: &UmbraContext) -> OpposingMove {
+        // Phase hook (A2-1): the draw source receives the
+        // contest state. The slice encounters' formula does
+        // not branch on it — same stream consumption and
+        // same moves for every context (proven in tests).
+        debug_assert!(ctx.turn >= 1);
+        let _ = ctx.max_need;
+        let _ = ctx.standing_primes;
         let name = MOVE_NAMES[rng.below(MOVE_NAMES.len() as u64) as usize].to_string();
         let target = if combatant_count == 0 {
             0
@@ -586,10 +718,33 @@ impl Contest {
         }
     }
 
+    /// The phase-hook context of the contest right now.
+    fn umbra_context(&self) -> UmbraContext {
+        UmbraContext {
+            max_need: self.combatants.iter().map(|c| c.need).max().unwrap_or(0),
+            turn: self.turn,
+            standing_primes: self.live_primes.len(),
+        }
+    }
+
+    /// Draw the next telegraph through the phase hook.
+    fn draw_telegraph(&mut self) -> OpposingMove {
+        let ctx = self.umbra_context();
+        Self::draw_move(&mut self.rng, self.combatants.len(), &ctx)
+    }
+
     /// The move Umbra will execute at this turn's end —
     /// announced a full turn ahead, fixed since it was drawn.
     pub fn telegraph(&self) -> &OpposingMove {
-        &self.telegraphed
+        &self.telegraph_queue[0]
+    }
+
+    /// Umbra's telegraphed queue, front first (A2-1): the
+    /// next [`TELEGRAPH_QUEUE_LEN`] moves, face-up. Queued
+    /// moves are immutable once drawn — no API mutates them;
+    /// the queue only advances at `end_turn`.
+    pub fn telegraph_queue(&self) -> Vec<OpposingMove> {
+        self.telegraph_queue.iter().cloned().collect()
     }
 
     /// Breath in hand.
@@ -607,9 +762,20 @@ impl Contest {
         self.state
     }
 
-    /// Objective progress against the node's quota.
+    /// Objective progress against its target: plays
+    /// resolved against the quota for Quota objectives;
+    /// turns survived (completed turns) against the turn
+    /// count for Survive.
     pub fn objective(&self) -> (u32, u32) {
-        (self.objective_progress, self.objective_quota)
+        match self.objective {
+            Objective::Quota(q) | Objective::QuotaByTurn(q, _) => (self.objective_progress, q),
+            Objective::Survive(t) => (self.turn.saturating_sub(1), t),
+        }
+    }
+
+    /// The authored objective this contest runs under.
+    pub fn objective_kind(&self) -> Objective {
+        self.objective
     }
 
     /// The fielded girls and their need.
@@ -761,8 +927,10 @@ impl Contest {
         }
 
         self.objective_progress += 1;
-        if self.objective_progress >= self.objective_quota {
-            self.state = ContestState::Won;
+        if let Some(quota) = self.objective.quota() {
+            if self.objective_progress >= quota {
+                self.state = ContestState::Won;
+            }
         }
         Ok(event)
     }
@@ -787,7 +955,10 @@ impl Contest {
         if self.state != ContestState::Ongoing {
             return Err(ContestError::AlreadyDecided);
         }
-        let executed = self.telegraphed.clone();
+        let executed = self
+            .telegraph_queue
+            .pop_front()
+            .expect("the telegraph queue is always TELEGRAPH_QUEUE_LEN deep");
         if let Some(target) = self.combatants.get_mut(executed.target) {
             target.need = (target.need + executed.pressure).min(NEED_CAP);
         }
@@ -801,7 +972,26 @@ impl Contest {
         self.live_primes.retain(|p| now <= p.played_turn);
         self.turn += 1;
         self.breath = self.breath_max;
-        self.telegraphed = Self::draw_move(&mut self.rng, self.combatants.len());
+        // Refill the queue (A2-1): the drawn move stands
+        // behind the already-queued one, immutable.
+        let drawn = self.draw_telegraph();
+        self.telegraph_queue.push_back(drawn);
+        // End-of-turn objective checks (A2-1), after the
+        // Need-cap loss above: Survive wins by reaching its
+        // turn count still standing; QuotaByTurn's clock
+        // runs out. (A quota already met won inside `play`.)
+        if self.state == ContestState::Ongoing {
+            let completed = self.turn - 1;
+            match self.objective {
+                Objective::Survive(turns) if completed >= turns => {
+                    self.state = ContestState::Won;
+                }
+                Objective::QuotaByTurn(_, turns) if completed >= turns => {
+                    self.state = ContestState::Lost;
+                }
+                _ => {}
+            }
+        }
         Ok(executed)
     }
 }
@@ -1020,5 +1210,163 @@ mod tests {
         assert_eq!(a.telegraph(), b.telegraph());
         let other = Contest::new(&pair(), false, 6, 100);
         assert_ne!(a.telegraph(), other.telegraph());
+    }
+
+    // ---------- A2-1: telegraph queue, objectives, phase hook ----------
+
+    #[test]
+    fn telegraph_queue_is_two_deep_and_front_is_the_telegraph() {
+        let mut c = Contest::new(&pair(), false, 100, 42);
+        for _ in 0..4 {
+            let queue = c.telegraph_queue();
+            assert_eq!(queue.len(), TELEGRAPH_QUEUE_LEN);
+            assert_eq!(&queue[0], c.telegraph());
+            // Plays do not touch the queue (it advances
+            // only at end_turn; queued moves are immutable).
+            let before = c.telegraph_queue();
+            let _ = c.play(&technique("Held Line"));
+            assert_eq!(c.telegraph_queue(), before);
+            if c.state() != ContestState::Ongoing {
+                break;
+            }
+            c.end_turn().expect("turn ends");
+        }
+    }
+
+    #[test]
+    fn telegraph_queue_shifts_at_end_turn() {
+        // The queue law: what executes is the front; the
+        // second queued move becomes the front, untouched;
+        // a fresh move is drawn behind it.
+        for seed in 0..24u64 {
+            let mut c = Contest::new(&pair(), false, 100, seed);
+            for _ in 0..5 {
+                let queue = c.telegraph_queue();
+                let executed = c.end_turn().expect("turn ends");
+                assert_eq!(executed, queue[0], "seed {seed}");
+                assert_eq!(c.telegraph(), &queue[1], "seed {seed}");
+                assert_eq!(c.telegraph_queue().len(), TELEGRAPH_QUEUE_LEN);
+                if c.state() != ContestState::Ongoing {
+                    break;
+                }
+            }
+        }
+    }
+
+    #[test]
+    fn phase_hook_context_does_not_change_slice_draws() {
+        // Positive control for the phase hook: identical
+        // streams under wildly different contexts — the
+        // hook is a seam, not a behaviour change.
+        let calm = UmbraContext { max_need: 0, turn: 1, standing_primes: 0 };
+        let dire = UmbraContext { max_need: 99, turn: 12, standing_primes: 3 };
+        for seed in 0..16u64 {
+            let mut a = Rng::new(seed);
+            let mut b = Rng::new(seed);
+            for _ in 0..6 {
+                assert_eq!(
+                    Contest::draw_move(&mut a, 2, &calm),
+                    Contest::draw_move(&mut b, 2, &dire),
+                    "seed {seed}"
+                );
+            }
+        }
+    }
+
+    #[test]
+    fn slice_encounters_carry_the_authored_contrast() {
+        assert_eq!(SLICE_ENCOUNTERS[0].objective, Objective::Quota(6));
+        assert_eq!(SLICE_ENCOUNTERS[1].objective, Objective::Survive(4));
+        for enc in SLICE_ENCOUNTERS {
+            let c = Contest::from_encounter(&enc);
+            assert_eq!(c.objective_kind(), enc.objective);
+            assert_eq!(c.telegraph_queue().len(), TELEGRAPH_QUEUE_LEN);
+        }
+    }
+
+    #[test]
+    fn survive_objective_wins_by_reaching_the_turn_count() {
+        let mut c = Contest::new_with_objective(&pair(), false, Objective::Survive(2), 42);
+        c.end_turn().expect("turn 1 survived");
+        assert_eq!(c.state(), ContestState::Ongoing);
+        assert_eq!(c.objective(), (1, 2));
+        c.end_turn().expect("turn 2 survived");
+        assert_eq!(c.state(), ContestState::Won);
+        assert_eq!(c.objective(), (2, 2));
+    }
+
+    #[test]
+    fn survive_objective_still_loses_at_the_need_cap() {
+        // The cap is checked before the Survive win: a long
+        // Survive under pure telegraphed pressure is lost,
+        // never won by endurance it did not have.
+        let mut c = Contest::new_with_objective(&pair(), false, Objective::Survive(40), 3);
+        for _ in 0..40 {
+            if c.state() != ContestState::Ongoing {
+                break;
+            }
+            c.end_turn().expect("turn ends");
+        }
+        assert_eq!(c.state(), ContestState::Lost);
+    }
+
+    #[test]
+    fn quota_by_turn_wins_in_time_and_times_out() {
+        let mut in_time = Contest::new_with_objective(&pair(), true, Objective::QuotaByTurn(2, 3), 42);
+        in_time.play(&technique("Held Line")).expect("one");
+        in_time.play(&technique("Cool Compress")).expect("two");
+        assert_eq!(in_time.state(), ContestState::Won);
+
+        let mut clocked = Contest::new_with_objective(&pair(), false, Objective::QuotaByTurn(9, 2), 42);
+        clocked.end_turn().expect("turn 1");
+        assert_eq!(clocked.state(), ContestState::Ongoing);
+        clocked.end_turn().expect("turn 2");
+        assert_eq!(clocked.state(), ContestState::Lost, "the clock ran out");
+    }
+
+    #[test]
+    fn twin_run_determinism_on_both_slice_encounters() {
+        // A2-1 determinism gate (D-1397 shape): same seed +
+        // same verbs => identical resolved stream — the
+        // full verb-by-verb record (events, executed moves,
+        // queue after each verb, needs, state) hashed.
+        fn drive(enc: &EncounterDef) -> u64 {
+            let mut c = Contest::from_encounter(enc);
+            let mut transcript = String::new();
+            let script = ["Vow of the Guard", "Tend", "Oath's Answer"];
+            for name in script {
+                if c.state() != ContestState::Ongoing {
+                    break;
+                }
+                let t = SLICE_TECHNIQUES.iter().find(|t| t.name == name).unwrap();
+                if let Ok(ev) = c.play(t) {
+                    transcript += &format!("{ev:?}|{:?}|{:?};", c.telegraph_queue(), c.state());
+                }
+            }
+            for _ in 0..6 {
+                if c.state() != ContestState::Ongoing {
+                    break;
+                }
+                match c.end_turn() {
+                    Ok(mv) => transcript +=
+                        &format!("{mv:?}|{:?}|{:?};", c.telegraph_queue(), c.combatants()),
+                    Err(e) => transcript += &format!("{e};"),
+                }
+            }
+            let mut h: u64 = 0xcbf2_9ce4_8422_2325;
+            for b in transcript.bytes() {
+                h ^= b as u64;
+                h = h.wrapping_mul(0x0000_0100_0000_01b3);
+            }
+            h
+        }
+        for enc in SLICE_ENCOUNTERS {
+            assert_eq!(drive(&enc), drive(&enc), "encounter {}", enc.name);
+            // Control: a different seed must diverge (the
+            // harness can tell difference from sameness).
+            let mut alt = enc;
+            alt.seed += 1;
+            assert_ne!(drive(&enc), drive(&alt), "encounter {} control", enc.name);
+        }
     }
 }

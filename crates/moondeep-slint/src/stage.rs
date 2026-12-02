@@ -313,6 +313,10 @@ pub struct ResolvedAction {
     /// script existed (the contest opening): the announcement
     /// then leads the first script instead of riding its end.
     pub telegraph_lead: bool,
+    /// Umbra's full telegraph queue after the verb (A2-1):
+    /// the next 2 moves, face-up, front first. Presentation
+    /// reads it, never writes it (one-way causality, §3.4).
+    pub telegraph_queue: Vec<OpposingMove>,
 }
 
 /// The stage context a script is built against (spec §3.3
@@ -1535,6 +1539,7 @@ pub mod harness {
             primes_after: contest.live_primes(),
             telegraph,
             telegraph_lead,
+            telegraph_queue: contest.telegraph_queue(),
         }
     }
 
@@ -1559,6 +1564,7 @@ pub mod harness {
             primes_after: contest.live_primes(),
             telegraph: Some(contest.telegraph().clone()),
             telegraph_lead: false,
+            telegraph_queue: contest.telegraph_queue(),
         }
     }
 
@@ -1583,6 +1589,7 @@ pub mod harness {
             primes_after: contest.live_primes(),
             telegraph: None,
             telegraph_lead: false,
+            telegraph_queue: contest.telegraph_queue(),
         }
     }
 
@@ -1734,6 +1741,38 @@ mod tests {
             *run.hashes.last().unwrap(),
             "control: an extra verb moves the state hash"
         );
+    }
+
+    // ---------- A2-1: the telegraph queue rides the stream ----------
+
+    #[test]
+    fn a21_every_action_carries_the_two_deep_queue() {
+        let c = ctx();
+        let (run, _scripts) = run_staged(&c, STAGED_TURN_SEED);
+        assert_eq!(run.actions.len(), 4);
+        for a in &run.actions {
+            assert_eq!(
+                a.telegraph_queue.len(),
+                crate::contest::TELEGRAPH_QUEUE_LEN,
+                "action {} carries the queue",
+                a.seq
+            );
+            // The single telegraph the T1 staging consumes
+            // is the queue's front — the two views agree.
+            if let Some(t) = &a.telegraph {
+                assert_eq!(t, &a.telegraph_queue[0]);
+            }
+        }
+        // The queue advances only at end_turn: the three
+        // plays share the opening queue; the Pressure
+        // action's queue is shifted (its front was the
+        // opening queue's second move).
+        let opening = run.actions[0].telegraph_queue.clone();
+        assert_eq!(run.actions[1].telegraph_queue, opening);
+        assert_eq!(run.actions[2].telegraph_queue, opening);
+        let after = &run.actions[3].telegraph_queue;
+        assert_eq!(after[0], opening[1]);
+        assert_ne!(after, &opening);
     }
 
     // ---------- G3: grammar completeness + planted refusals ----------
@@ -1998,6 +2037,7 @@ mod tests {
             primes_after: Vec::new(),
             telegraph: None,
             telegraph_lead: false,
+            telegraph_queue: Vec::new(),
         };
         assert_eq!(script_for(&action, &c), Err(StageError::FusionNotBuilt));
     }

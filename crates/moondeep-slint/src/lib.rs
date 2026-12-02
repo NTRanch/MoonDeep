@@ -147,6 +147,35 @@ impl StageSession {
         }
     }
 
+    /// The telegraph-queue line for screen 6 (A2-1): both
+    /// queued moves, face-up. Presentation reads the queue
+    /// from the resolved action; it never writes it. The
+    /// label is set only at verb boundaries (stage open /
+    /// play next) — never on the animation clock — so the
+    /// queue UI is a discrete text change, not a flash
+    /// surface (OE-1b).
+    fn queue_label_for(&self, queue: &[contest::OpposingMove]) -> String {
+        let names: Vec<&str> = self
+            .run
+            .contest
+            .combatants()
+            .iter()
+            .map(|c| c.girl.name())
+            .collect();
+        let fmt = |m: &contest::OpposingMove| {
+            let target = names.get(m.target).copied().unwrap_or("—");
+            if m.fixation_class {
+                format!("{} → {} (+{} Need, fixation)", m.name, target, m.pressure)
+            } else {
+                format!("{} → {} (+{} Need)", m.name, target, m.pressure)
+            }
+        };
+        match queue {
+            [next, then, ..] => format!("Umbra next: {} · then: {}", fmt(next), fmt(then)),
+            _ => String::new(),
+        }
+    }
+
     /// The "play next" label for the pending action.
     fn next_label(&self) -> String {
         match self.run.actions.get(self.next) {
@@ -973,6 +1002,11 @@ pub fn run(data_dir: PathBuf) -> Result<(), slint::PlatformError> {
                 .unwrap_or(false);
             let session = StageSession::new(reduced);
             ui.set_stage_next_label(session.next_label().into());
+            if let Some(first) = session.run.actions.first() {
+                ui.set_stage_telegraph_queue(
+                    session.queue_label_for(&first.telegraph_queue).into(),
+                );
+            }
             ui.set_stage_status(
                 "The staged turn: Vow of the Guard · Tend · Oath's Answer · Umbra's move.".into(),
             );
@@ -1005,6 +1039,9 @@ pub fn run(data_dir: PathBuf) -> Result<(), slint::PlatformError> {
                             session.clock0,
                         );
                         session.clock0 += script.total_frames();
+                        ui.set_stage_telegraph_queue(
+                            session.queue_label_for(&action.telegraph_queue).into(),
+                        );
                         session.player.start(action, script);
                         session.next += 1;
                         ui.set_stage_next_label(session.next_label().into());
