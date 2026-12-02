@@ -7,3 +7,7 @@ book/dist/
 # Editor / OS scratch
 *.swp
 .DS_Store
+
+# Nix flake build outputs
+result
+.direnv/
