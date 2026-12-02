@@ -68,15 +68,18 @@ pub const CAPACITY_START: u32 = 85;
 pub const PRESS_BASIC: CardDef = { let mut c = card("press_basic","Vow Strike",Category::Press,"Common",1,3,Target::Enemy); c.resolve = 12; c.track_card = true; c };
 pub const PRESS_KINK: CardDef = { let mut c = card("press_kink","Fallen Vow Strike",Category::Press,"Rare",1,3,Target::Enemy); c.resolve = 20; c.gain_charges = 1; c.track_card = true; c };
 pub const WARD_BASIC: CardDef = { let mut c = card("ward_basic","Held Breath",Category::Tend,"Common",1,3,Target::SelfSide); c.ward = 10; c.track_card = true; c };
-pub const CHARGE_PRESS: CardDef = { let mut c = card("concessions_edge","Concession's Edge",Category::Press,"Uncommon",2,15,Target::Enemy); c.resolve = 18; c.gain_charges = 1; c.track_card = true; c };
+pub const CHARGE_PRESS: CardDef = { let mut c = card("concessions_edge","Concession's Edge",Category::Press,"Uncommon",2,15,Target::Enemy); c.resolve = 18; c.spend_charges = 1; c.track_card = true; c };
 pub const AMPLIFY: CardDef = { let mut c = card("deepen_the_vow","Deepen the Vow",Category::Amplify,"Uncommon",0,7,Target::SelfSide); c.exhaust = true; c.momentum_gain = 2; c.flourish_gain = 4; c };
 pub const VARIANT: CardDef = { let mut c = card("veiled_answer","Veiled Answer",Category::Press,"Rare",1,13,Target::Enemy); c.resolve = 14; c.variant = true; c };
-pub const RAW_PRESS: CardDef = { let mut c = card("unveiled_thrust","Unveiled Thrust",Category::Press,"Uncommon",2,5,Target::Enemy); c.resolve = 16; c.raw = true; c };
+pub const RAW_PRESS: CardDef = { let mut c = card("unveiled_thrust","Unveiled Thrust",Category::Press,"Uncommon",2,5,Target::Enemy); c.resolve = 16; c.raw = true; c.gain_charges = 1; c };
 pub const REWARD_E1: CardDef = { let mut c = card("second_confession","Second Confession",Category::Press,"Rare",1,16,Target::Enemy); c.resolve = 14; c.gain_charges = 1; c.track_card = true; c };
+/// E2's fixed authored reward (review F-7: an authored card,
+/// NOT the Boon card — Boon availability is threshold-only).
+pub const REWARD_E2: CardDef = { let mut c = card("held_fast","Held Fast",Category::Tend,"Rare",1,16,Target::SelfSide); c.ward = 12; c.draw = 1; c.track_card = true; c };
 pub const BOON_CARD: CardDef = { let mut c = card("collar_of_the_vow","Collar of the Vow",Category::Tend,"Epic",1,16,Target::SelfSide); c.ward = 14; c.draw = 1; c.track_card = true; c };
 pub const CURSE_CARD: CardDef = { let mut c = card("whispered_doubt","Whispered Doubt",Category::Curse,"Curse",1,0,Target::SelfSide); c }; // playing it costs Breath and vents nothing; its Need toll is applied by Umbra's injection pressure — see Battle::play (curse toll +6 Need, status-origin)
 
-pub const CARD_POOL: &[CardDef] = &[PRESS_BASIC, PRESS_KINK, WARD_BASIC, CHARGE_PRESS, AMPLIFY, VARIANT, RAW_PRESS, REWARD_E1, BOON_CARD, CURSE_CARD];
+pub const CARD_POOL: &[CardDef] = &[PRESS_BASIC, PRESS_KINK, WARD_BASIC, CHARGE_PRESS, AMPLIFY, VARIANT, RAW_PRESS, REWARD_E1, REWARD_E2, BOON_CARD, CURSE_CARD];
 
 pub fn card_by_id(id: &str) -> Option<CardDef> { CARD_POOL.iter().copied().find(|c| c.id == id) }
 
@@ -192,25 +195,32 @@ pub struct EncounterDef {
     pub kit_p1: &'static [UmbraMove],
     pub kit_p2: &'static [UmbraMove],
     pub reward_card: Option<&'static str>,
+    /// Costly-win room (review F-1): the encounter's final
+    /// telegraphed pressure, announced from turn 1, lands WITH
+    /// the winning Resolution — on a win the party's residual
+    /// Need is raised to at least this floor (never to 100, so
+    /// it can never itself fixate). 0 = not a costly-win room.
+    pub final_pressure: i32,
 }
 
 pub const E1: EncounterDef = EncounterDef { id: "E1", resolve: 60, objective: Objective::Resolve,
     phase_break_resolve: Some(30),
     kit_p1: &[umbra("Clause of Longing", 8), umbra("Clause of Weight", 12)],
     kit_p2: &[umbra("Clause of Hunger", 10), umbra("Clause of the Garter Line", 14)],
-    reward_card: Some("second_confession") };
+    reward_card: Some("second_confession"), final_pressure: 75 };
 pub const E2: EncounterDef = EncounterDef { id: "E2", resolve: 999, objective: Objective::Endure(4),
     phase_break_resolve: None,
-    kit_p1: &[{ let mut m = umbra("Clause of Whispers", 9); m.inject_curse = true; m },
+    kit_p1: &[{ let mut m = umbra("Clause of Whispers", 9); m.inject_curse = true; m.status_origin = true; m },
              { let mut m = umbra("Clause of Binding", 10); m.enchant = true; m },
-             umbra("Clause of Pressure", 12)],
+             umbra("Clause of Pressure", 12),
+             { let mut m = umbra("Raw Clause of Unveiling", 10); m.raw = true; m }],
     kit_p2: &[umbra("Clause of Pressure", 12)],
-    reward_card: Some("collar_of_the_vow") };
+    reward_card: Some("held_fast"), final_pressure: 75 };
 pub const E3: EncounterDef = EncounterDef { id: "E3", resolve: 90, objective: Objective::Resolve,
     phase_break_resolve: Some(45),
     kit_p1: &[umbra("Clause of Surrender", 12), { let mut m = umbra("Raw Clause of the Fall", 10); m.raw = true; m }],
     kit_p2: &[umbra("Clause of Triumph", 14), { let mut m = umbra("Raw Clause of Confession", 12); m.raw = true; m }],
-    reward_card: None };
+    reward_card: None, final_pressure: 0 };
 pub const ENCOUNTERS: [EncounterDef; 3] = [E1, E2, E3];
 
 // ------------------------------------------------------------------
@@ -263,6 +273,14 @@ pub struct AltAction {
     pub need_delta: i32,
     pub defended: bool,       // effect vented/answered in full (Defended chain)
     pub citation: String,
+    /// §6.1 cue-table events this action carries (G-ALT6 census).
+    pub cue_events: Vec<&'static str>,
+    /// Need / Resolve as they stand after this action resolved
+    /// (the pack feed and the audit trail read these).
+    pub need_after: i32,
+    pub resolve_after: i32,
+    /// Umbra's charge tax took a charge at her turn start (F-10).
+    pub charge_taxed: bool,
 }
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
@@ -294,7 +312,10 @@ pub struct Battle {
     pub enchantments: Vec<(&'static str, Status)>, // card id -> enchantment, this battle
     bane_taxed_this_turn: bool,
     enchant_fired: bool,
-    curse_injected: bool,
+    /// §6.1 cues raised by turn structure (draw, refill, wipe…)
+    /// since the last resolved action; drained into the next one.
+    pending_cues: Vec<&'static str>,
+    pub curse_injected: bool,
     pub actions: Vec<AltAction>,
     seq: u32,
     /// Solenne's authored resistance to status-origin Need gain (%).
@@ -306,7 +327,7 @@ impl Battle {
         let mut b = Battle { def, rng: SplitMix64(seed), draw_pile: deck.to_vec(), hand: vec![], discard: vec![], exhaust: vec![],
             breath: 3, turn: 0, resolve: def.resolve, need: 0, ward: 0, charges: 0, flourish: 0, momentum: 0,
             state: BattleState::Ongoing, phase: 1, kit_idx: 0, statuses: carry_statuses.to_vec(), umbra_statuses: vec![],
-            enchantments: vec![], bane_taxed_this_turn: false, enchant_fired: false, curse_injected: false,
+            enchantments: vec![], bane_taxed_this_turn: false, enchant_fired: false, pending_cues: vec![], curse_injected: false,
             actions: vec![], seq: 0, resistance_pct: 20 };
         b.shuffle_draw_pile();
         b.start_turn();
@@ -333,23 +354,39 @@ impl Battle {
     fn start_turn(&mut self) {
         self.turn += 1;
         self.breath = 3; // Breath 3, fully refilled (A9)
+        self.pending_cues.push("breath_refill");
+        if self.ward > 0 { self.pending_cues.push("ward_wipe"); }
         self.ward = 0;   // Ward wiped at owner's turn start (A22)
         if self.statuses.contains(&Status::Ward) { self.statuses.retain(|s| *s != Status::Ward); }
+        if self.momentum > 0 { self.pending_cues.push("momentum_decay"); }
         self.momentum = self.momentum.saturating_sub(2); // decays -2 (A26)
         self.bane_taxed_this_turn = false;
         // Draw 5 fresh: non-retained hand discarded first (A8).
         let old = std::mem::take(&mut self.hand);
+        if !old.is_empty() { self.pending_cues.push("discard_hand"); }
         self.discard.extend(old);
         for _ in 0..5 {
             if self.hand.len() >= 10 { break; }
             if self.draw_pile.is_empty() { // deck-out: reshuffle, no penalty (A13)
                 self.draw_pile = std::mem::take(&mut self.discard);
                 self.shuffle_draw_pile();
+                self.pending_cues.push("reshuffle");
                 if self.draw_pile.is_empty() { break; }
             }
             let c = self.draw_pile.pop().unwrap();
             self.hand.push(c);
         }
+        self.pending_cues.push("draw_fresh");
+    }
+
+    /// Equip the campaign's passive boons for this battle
+    /// (review F-8: equipped through the keepsake budget at the
+    /// hub; unequipped passives are inert). The slice's passive —
+    /// Beads of the Long Vow — deepens Solenne's authored
+    /// resistance to status-origin Need gain while equipped.
+    pub fn with_passives(mut self, equipped: &[String]) -> Battle {
+        if equipped.iter().any(|p| p == PASSIVE_BOON_ID) { self.resistance_pct = 35; }
+        self
     }
 
     /// Effective Breath cost of a hand card, incl. the Bane I tax.
@@ -396,98 +433,174 @@ impl Battle {
 
         let need_before = self.need;
         let mut resolve_delta = 0;
-        let mut defended = false;
+        let defended = false;
+        let mut cues: Vec<&'static str> = std::mem::take(&mut self.pending_cues);
+        let flourish_was_ready = self.flourish >= 10;
+        if def.spend_charges > 0 || spend_extra_charge { cues.push("charge_spend"); }
         match def.category {
             Category::Press => {
                 let flourish_ready = self.flourish >= 10;
                 let exposed = self.umbra_statuses.iter().copied().find(|s| matches!(s, Status::Exposed | Status::ExposedBoosted));
                 let softened = self.statuses.contains(&Status::Softened);
                 let dmg = press_pipeline(def.resolve, softened, self.momentum, exposed, flourish_ready);
-                if flourish_ready { self.flourish -= 10; }
+                if flourish_ready { self.flourish -= 10; cues.push("flourish_proc"); }
                 resolve_delta = -dmg;
                 self.resolve -= dmg;
                 self.flourish += 2;
             }
             Category::Tend => {
                 self.ward += def.ward;
+                if def.ward > 0 { cues.push("ward_gain"); }
                 if def.ward > 0 && !self.statuses.contains(&Status::Ward) { self.statuses.push(Status::Ward); }
                 self.need = (self.need - def.need_relief).max(0);
             }
             Category::Amplify => {
                 self.momentum = (self.momentum + def.momentum_gain).min(10);
+                if def.momentum_gain > 0 { cues.push("momentum_gain"); }
                 if def.momentum_gain > 0 && !self.statuses.contains(&Status::Momentum) { self.statuses.push(Status::Momentum); }
                 self.flourish += def.flourish_gain;
             }
             Category::Curse => {
                 // The curse's toll: status-origin Need, reduced by resistance.
                 let toll = 6 - (6 * self.resistance_pct) / 100;
-                self.apply_need(toll, false, true);
+                if toll < 6 { cues.push("resistance_proc"); }
+                let absorbed = self.apply_need(toll, false, true);
+                if absorbed > 0 { cues.push("ward_absorb"); }
+                cues.push("curse_erasure"); // paid once, erased from the battle (§6.1)
             }
         }
-        if raw_form && def.variant { self.charges = (self.charges + 1).min(CHARGE_CAP); } // Raw form leans in
-        if def.raw { self.apply_need(4, true, false); } // Raw plays raise own Need through Ward
+        if def.variant {
+            cues.push("variant_fork");
+            if raw_form {
+                self.charges = (self.charges + 1).min(CHARGE_CAP); // Raw form leans in
+                cues.push("charge_gain");
+            } else if !self.umbra_statuses.contains(&Status::Softened) {
+                // The Wardable form's answer dulls Umbra (§6.1:
+                // Softened stands on HER figure, pendulum reduced).
+                self.umbra_statuses.push(Status::Softened);
+                cues.push("softened_register");
+            }
+        }
+        if def.raw {
+            let ward_before_raw = self.ward;
+            self.apply_need(4, true, false); // Raw plays raise own Need through Ward
+            if ward_before_raw > 0 { cues.push("raw_through_ward"); }
+            if !self.umbra_statuses.contains(&Status::Exposed) {
+                self.umbra_statuses.push(Status::Exposed); // a Raw play leaves her Exposed
+                cues.push("exposed_register");
+            }
+        }
+        if def.gain_charges > 0 { cues.push("charge_gain"); }
         self.charges = (self.charges + def.gain_charges).min(CHARGE_CAP);
-        if def.exhaust { self.exhaust.push(id); } else { self.discard.push(id); }
-        if self.resolve <= 0 && self.def.objective == Objective::Resolve { self.state = BattleState::Won; }
+        if !flourish_was_ready && self.flourish >= 10 { cues.push("flourish_ready"); }
+        if def.exhaust || def.category == Category::Curse {
+            if def.exhaust { cues.push("exhaust"); }
+            self.exhaust.push(id);
+        } else { self.discard.push(id); }
+        // Terminal precedence (SPEC §5, review F-5): the costly-win
+        // room's final telegraphed pressure lands WITH the winning
+        // Resolution; then fixation is checked BEFORE the win.
+        let depleted = self.resolve <= 0 && self.def.objective == Objective::Resolve;
+        let mut final_pressure_landed = false;
+        if depleted && self.def.final_pressure > self.need && self.need < 100 {
+            self.need = self.def.final_pressure.min(99);
+            final_pressure_landed = true;
+        }
         if self.need >= 100 { self.state = BattleState::LostFixation; self.need = 100; }
+        else if depleted { self.state = BattleState::Won; }
         self.seq += 1;
         let a = AltAction { seq: self.seq, turn: self.turn, card: Some(def.id), umbra_move: None,
             resolve_delta, need_delta: self.need - need_before, defended,
-            citation: format!("{} — Resolve {:+}, Need {:+}", def.name, resolve_delta, self.need - need_before) };
-        defended = false; let _ = defended;
+            citation: format!("{} — Resolve {:+}, Need {:+}{}", def.name, resolve_delta, self.need - need_before,
+                if final_pressure_landed { " · final telegraphed pressure lands with the Resolution" } else { "" }),
+            cue_events: cues, charge_taxed: false,
+            need_after: self.need, resolve_after: self.resolve };
         self.actions.push(a.clone());
         Ok(a)
     }
 
     /// Apply Need gain: Ward absorbs 1:1 unless Raw; status-origin
     /// gain is reduced by resistance (applied by caller for curse).
-    fn apply_need(&mut self, amount: i32, raw: bool, _status_origin: bool) {
+    /// Returns the amount Ward absorbed.
+    fn apply_need(&mut self, amount: i32, raw: bool, _status_origin: bool) -> i32 {
         let mut amt = amount;
+        let mut absorbed_total = 0;
         if !raw && self.ward > 0 {
             let absorbed = self.ward.min(amt);
-            self.ward -= absorbed; amt -= absorbed;
+            self.ward -= absorbed; amt -= absorbed; absorbed_total = absorbed;
             if self.ward == 0 { self.statuses.retain(|s| *s != Status::Ward); }
         }
         self.need = (self.need + amt).min(100);
+        absorbed_total
     }
 
     /// End the turn: Umbra executes her face-up intent, front-to-back.
     pub fn end_turn(&mut self) -> Result<AltAction, PlayError> {
         if self.state != BattleState::Ongoing { return Err(PlayError::BattleOver); }
+        let mut cues: Vec<&'static str> = std::mem::take(&mut self.pending_cues);
+        // The slice's charge tax (SPEC §8 S4, review F-10): if
+        // Solenne ends her turn holding >= 4 charges, Umbra takes
+        // 1 at her turn start (§6.1 charge-tax cue).
+        let mut charge_taxed = false;
+        if self.charges >= 4 { self.charges -= 1; charge_taxed = true; cues.push("charge_tax"); }
         let mv = self.intent();
         self.kit_idx += 1;
         let need_before = self.need;
         let ward_before = self.ward;
-        self.apply_need(mv.need, mv.raw, mv.status_origin);
-        let defended = !mv.raw && ward_before >= mv.need && mv.need > 0;
+        // Umbra's own pressure through the pipeline's first step:
+        // while she carries Softened her Need pressure is x0.7
+        // (ceil) — her pendulum visibly dulled (§6.1).
+        let mut amount = mv.need;
+        if self.umbra_statuses.contains(&Status::Softened) { amount = ceil_div(amount as i64 * 7, 10); }
+        if mv.status_origin && self.resistance_pct > 0 {
+            amount -= (amount * self.resistance_pct) / 100;
+            cues.push("resistance_proc");
+        }
+        let absorbed = self.apply_need(amount, mv.raw, mv.status_origin);
+        if absorbed > 0 { cues.push("ward_absorb"); }
+        if mv.raw && ward_before > 0 { cues.push("raw_through_ward"); }
+        let defended = !mv.raw && ward_before >= amount && amount > 0;
         if mv.inject_curse && !self.curse_injected {
             self.curse_injected = true;
+            cues.push("curse_injection");
             self.discard.push(CURSE_CARD.id); // injected burden; cycles back via reshuffle (A13/A29i)
         }
         if mv.enchant && !self.enchant_fired {
             self.enchant_fired = true;
             if let Some(first) = self.hand.first().copied() { // enchants a hand card once (A29ii)
                 self.enchantments.push((first, Status::EnchantChargeGate));
+                cues.push("enchant_marker");
             }
         }
+        // Terminal precedence (§5/F-5): fixation is checked before
+        // any win condition, Endure included.
         if self.need >= 100 { self.state = BattleState::LostFixation; self.need = 100; }
         // Phase break (two-phase boss, K-B §1.2): deterministic.
         if self.phase == 1 {
             if let Some(break_at) = self.def.phase_break_resolve {
-                if self.resolve <= break_at { self.phase = 2; self.kit_idx = 0; } // re-telegraphed table
+                if self.resolve <= break_at { self.phase = 2; self.kit_idx = 0; cues.push("phase_break"); } // re-telegraphed table
             }
+        }
+        if matches!(self.def.objective, Objective::Endure(_)) && self.state == BattleState::Ongoing { cues.push("endure_pip"); }
+        // Endure completes by ENDING the final required turn with
+        // every fielded girl below Need 100 (§5/F-5; the fixation
+        // check above already ran). The room's final telegraphed
+        // pressure lands WITH that winning Resolution (F-1).
+        let endure_complete = self.state == BattleState::Ongoing
+            && matches!(self.def.objective, Objective::Endure(n) if self.turn >= n);
+        if endure_complete && self.def.final_pressure > self.need {
+            self.need = self.def.final_pressure.min(99);
         }
         self.seq += 1;
         let a = AltAction { seq: self.seq, turn: self.turn, card: None, umbra_move: Some(mv.name),
             resolve_delta: 0, need_delta: self.need - need_before, defended,
-            citation: format!("Umbra: {} — Need {:+}", mv.name, self.need - need_before) };
+            citation: format!("Umbra: {} — Need {:+}{}", mv.name, self.need - need_before,
+                if charge_taxed { " · Concession tax: Umbra takes 1 charge (>=4 held)" } else { "" }),
+            cue_events: cues, charge_taxed,
+            need_after: self.need, resolve_after: self.resolve };
         self.actions.push(a.clone());
-        if self.state == BattleState::Ongoing {
-            if let Objective::Endure(n) = self.def.objective {
-                if self.turn >= n { self.state = BattleState::Won; return Ok(a); }
-            }
-            self.start_turn();
-        }
+        if endure_complete { self.state = BattleState::Won; return Ok(a); }
+        if self.state == BattleState::Ongoing { self.start_turn(); }
         Ok(a)
     }
 
@@ -515,17 +628,16 @@ pub const TRANSFORM_AT: i32 = 8;
 
 /// SPEC §3.3 conversion (spec-authored design data): fixation +6;
 /// won with residual Need +1 + floor(residual/25) (1-4); clean vent
-/// (won, residual < 10) 0. Endure encounters additionally write +2
-/// when a Curse was injected and endured (authored chain data for
-/// the slice, SPEC §S4's guaranteed ladder).
-pub fn marks_for_resolution(state: BattleState, residual_need: i32, curse_endured: bool) -> i32 {
-    let mut m = match state {
+/// (won, residual < 10) 0. The slice's ladder is carried by the
+/// costly-win rooms' final telegraphed pressure (§8 S4/F-1:
+/// residual >= 75 on any E1/E2 win -> +4/+4), NOT by any bonus
+/// write — there is no other term in this function.
+pub fn marks_for_resolution(state: BattleState, residual_need: i32) -> i32 {
+    match state {
         BattleState::LostFixation => 6,
         BattleState::Won => if residual_need < 10 { 0 } else { 1 + residual_need / 25 },
         BattleState::Ongoing => 0,
-    };
-    if curse_endured && state == BattleState::Won { m += 2; }
-    m
+    }
 }
 
 /// Resolution classes for H-scene routing (SPEC §7).
@@ -554,9 +666,65 @@ pub fn outcome_route(class: ResolutionClass) -> Option<(&'static str, &'static s
 }
 
 // ------------------------------------------------------------------
+// The §6.1 cue table (review F-11/F-12/F-13): every in-battle
+// entry, by cue id. Each id must (a) have a named motion/register
+// mapping in stage::cue_mapping and (b) be observed in performed
+// play — G-ALT6 censuses the whole table, not a sample.
+// ------------------------------------------------------------------
+
+pub const CUE_TABLE_IN_BATTLE: &[&str] = &[
+    "flourish_ready", "flourish_proc", "softened_register", "momentum_gain",
+    "momentum_decay", "exposed_register", "ward_gain", "ward_absorb",
+    "ward_wipe", "resistance_proc", "draw_fresh", "discard_hand",
+    "breath_refill", "reshuffle", "curse_injection", "curse_erasure",
+    "exhaust", "variant_fork", "charge_gain", "charge_spend", "charge_tax",
+    "enchant_marker", "phase_break", "endure_pip", "raw_through_ward",
+    "mark_write", "threshold_shift",
+];
+/// Hub-side §6.1 entries (censused in G-ALT5, not in-battle).
+pub const CUE_TABLE_HUB: &[&str] = &["boon_availability", "transformation_event"];
+
+/// The §6.1 cues a Resolution carries: the affected girl's track
+/// register travels by the write's size during the Resolution
+/// script's Settle; a threshold crossing adds its named shift;
+/// the transformation is a performed hub beat, not a listing.
+pub fn resolution_cues(state: BattleState, write: i32, crossed: &[&str]) -> Vec<&'static str> {
+    let mut out = vec![];
+    if state != BattleState::Ongoing && write != 0 { out.push("mark_write"); }
+    if !crossed.is_empty() { out.push("threshold_shift"); }
+    if crossed.contains(&"BoonI") { out.push("boon_availability"); }
+    if crossed.contains(&"Transformation") { out.push("transformation_event"); }
+    out
+}
+
+/// G-ALT6's census over the whole in-battle table: every entry
+/// mapped (stage::cue_mapping) and observed. A failure names the
+/// cue — legibility is enforced, not hoped for.
+pub fn cue_census(observed: &std::collections::BTreeSet<&str>) -> Result<(), String> {
+    for id in CUE_TABLE_IN_BATTLE {
+        if stage::cue_mapping(id).is_none() {
+            return Err(format!("cue {id} has no §6.1 mapping — census fails by name"));
+        }
+        if !observed.contains(id) {
+            return Err(format!("cue {id} never observed in performed play — census fails by name"));
+        }
+    }
+    Ok(())
+}
+
+// ------------------------------------------------------------------
 // Alt campaign persistence (SPEC §S7): beside the Descent state in
 // the existing save discipline; corrupt state re-prompts, never crashes.
 // ------------------------------------------------------------------
+
+/// Passive boons and the keepsake budget (SPEC §4 A4, review
+/// F-8): a passive occupies keepsake budget while equipped;
+/// equipping is a hub choice; unequipped passives are inert.
+pub const KEEPSAKE_BUDGET: u32 = 2;
+pub const PASSIVE_BOON_ID: &str = "beads_of_the_long_vow";
+pub fn passive_cost(id: &str) -> Option<u32> {
+    match id { PASSIVE_BOON_ID => Some(1), _ => None }
+}
 
 #[derive(Clone, PartialEq, Debug, Serialize, Deserialize)]
 pub struct AltCampaign {
@@ -569,6 +737,16 @@ pub struct AltCampaign {
     pub transformed: bool,
     pub outcome_unlocked: bool,
     pub capacity: u32,
+    /// Boon I has fired (latched event, F-3/F-6: never un-fires).
+    pub boon_fired: bool,
+    /// At least one costly-win write has landed on the track
+    /// (review F-2: Transformation/unlock require it).
+    pub win_write: bool,
+    /// Passive boons granted (Boon I grants the slice's passive).
+    pub passives_owned: Vec<String>,
+    /// Passives currently equipped through the keepsake budget.
+    pub passives_equipped: Vec<String>,
+    pub keepsake_budget: u32,
 }
 
 impl AltCampaign {
@@ -576,7 +754,32 @@ impl AltCampaign {
         AltCampaign { deck: starter_deck().iter().map(|s| s.to_string()).collect(),
             collection: starter_collection().iter().map(|(s, n)| (s.to_string(), *n)).collect(),
             marks: 0, chain_pos: 0, boon_available: false, bane_imposed: false,
-            transformed: false, outcome_unlocked: false, capacity: CAPACITY_START }
+            transformed: false, outcome_unlocked: false, capacity: CAPACITY_START,
+            boon_fired: false, win_write: false, passives_owned: vec![],
+            passives_equipped: vec![], keepsake_budget: KEEPSAKE_BUDGET }
+    }
+    fn grant_card(&mut self, id: &str) {
+        if let Some(e) = self.collection.iter_mut().find(|(c, _)| c == id) { e.1 += 1; }
+        else { self.collection.push((id.to_string(), 1)); }
+    }
+    /// Hub choice (F-8): equip an owned passive within the
+    /// keepsake budget. Refused by name outside it.
+    pub fn equip_passive(&mut self, id: &str) -> Result<(), String> {
+        let cost = passive_cost(id).ok_or_else(|| format!("UnknownPassive({id})"))?;
+        if !self.passives_owned.iter().any(|p| p == id) { return Err(format!("PassiveNotOwned({id})")); }
+        if self.passives_equipped.iter().any(|p| p == id) { return Ok(()); }
+        let used: u32 = self.passives_equipped.iter().filter_map(|p| passive_cost(p)).sum();
+        if used + cost > self.keepsake_budget { return Err(format!("KeepsakeBudgetExceeded(used={used}, cost={cost}, budget={})", self.keepsake_budget)); }
+        self.passives_equipped.push(id.to_string());
+        Ok(())
+    }
+    pub fn unequip_passive(&mut self, id: &str) {
+        self.passives_equipped.retain(|p| p != id);
+    }
+    /// Relief (F-6): lowers the mark COUNT only. Latched events
+    /// (Boon I, Bane I, Transformation, unlock) never un-fire.
+    pub fn relieve_marks(&mut self, n: i32) {
+        self.marks = (self.marks - n).max(0);
     }
     pub fn deck_ids(&self) -> Vec<&'static str> {
         self.deck.iter().map(|s| card_by_id(s).map(|c| c.id).unwrap_or("press_basic")).collect()
@@ -585,28 +788,56 @@ impl AltCampaign {
         self.collection.iter().filter_map(|(s, n)| card_by_id(s).map(|c| (c.id, *n))).collect()
     }
     /// Apply a battle's Resolution: the ONLY place marks move.
-    /// Returns the thresholds crossed, in ladder order.
-    pub fn apply_resolution(&mut self, state: BattleState, residual_need: i32, curse_endured: bool, reward: Option<&'static str>) -> Vec<&'static str> {
-        let before = self.marks;
-        self.marks += marks_for_resolution(state, residual_need, curse_endured);
+    /// Returns the thresholds crossed, in ladder order. Amended
+    /// semantics (2026-12-01 review): F-2 win-write gate, F-3
+    /// Bane I latched to Boon I, F-4 participation writes are
+    /// vacuous on the slice's solo fielding (no other girl is
+    /// fielded; the write targets the fielded set by construction),
+    /// F-6 latch permanence, F-7 Boon threshold-only, F-9
+    /// one-copy transformation at unchanged price, by grant.
+    pub fn apply_resolution(&mut self, state: BattleState, residual_need: i32, reward: Option<&'static str>) -> Vec<&'static str> {
+        let boon_before = self.boon_fired;
+        let write = marks_for_resolution(state, residual_need);
+        if state == BattleState::Won && write > 0 { self.win_write = true; }
+        self.marks += write;
         if let Some(r) = reward {
-            // fixed authored reward (A35): card enters the collection.
-            if let Some(e) = self.collection.iter_mut().find(|(id, _)| id == r) { e.1 += 1; }
-            else { self.collection.push((r.to_string(), 1)); }
-            if r == BOON_CARD.id { self.boon_available = true; }
+            // Fixed authored reward (A35): an authored card, never
+            // the Boon card (F-7) — Boon availability is below.
+            self.grant_card(r);
         }
         let mut crossed = vec![];
-        if before < BOON_AT && self.marks >= BOON_AT { crossed.push("BoonI"); }
-        if before < BANE_AT && self.marks >= BANE_AT { self.bane_imposed = true; crossed.push("BaneI"); }
-        if before < TRANSFORM_AT && self.marks >= TRANSFORM_AT && !self.transformed {
-            self.transformed = true;
-            // Transformation (A25 replacement): Press basic -> kink form, by card id.
-            for d in self.deck.iter_mut() { if d == PRESS_BASIC.id { *d = PRESS_KINK.id.to_string(); } }
-            if let Some(e) = self.collection.iter_mut().find(|(id, _)| id == PRESS_BASIC.id) {
-                let n = e.1; e.1 = 0;
-                if let Some(k) = self.collection.iter_mut().find(|(id, _)| id == PRESS_KINK.id) { k.1 += n; }
-                else { self.collection.push((PRESS_KINK.id.to_string(), n)); }
+        if !self.boon_fired && self.marks >= BOON_AT {
+            // Boon I fires at the threshold — and only there. The
+            // Boon card and the slice's passive enter by grant.
+            self.boon_fired = true;
+            self.boon_available = true;
+            self.grant_card(BOON_CARD.id);
+            if !self.passives_owned.iter().any(|p| p == PASSIVE_BOON_ID) {
+                self.passives_owned.push(PASSIVE_BOON_ID.to_string());
             }
+            crossed.push("BoonI");
+        }
+        if !self.bane_imposed && self.boon_fired && (boon_before || self.marks >= BANE_AT) {
+            // Bane I is LATCHED to Boon I (F-3): imposed at the
+            // Resolution of the next encounter the girl fields
+            // after Boon I fires, whatever her count then is;
+            // reaching 5 marks is an alternate immediate trigger.
+            self.bane_imposed = true;
+            crossed.push("BaneI");
+        }
+        if !self.transformed && self.marks >= TRANSFORM_AT && self.win_write {
+            // Transformation (F-9, arithmetic closed): EXACTLY ONE
+            // copy — the first in deck order — is replaced by its
+            // kink form; the kink form's price equals the
+            // original's (3 = 3), so Sigma price, deck size and
+            // band are unchanged; ownership is by this grant.
+            // F-2: unreachable on fixation marks alone — a
+            // win-write on the track is required (win_write).
+            self.transformed = true;
+            if let Some(pos) = self.deck.iter().position(|d| d == PRESS_BASIC.id) {
+                self.deck[pos] = PRESS_KINK.id.to_string();
+            }
+            self.grant_card(PRESS_KINK.id);
             self.outcome_unlocked = true;
             crossed.push("Transformation");
         }
@@ -653,11 +884,22 @@ pub fn stage_action(action: &AltAction, carried: &[Status], _ctx: &stage::StageC
         citation: false, hold: false, trance: 0.0, mark: None };
     let kind = if action.umbra_move.is_some() { ActionKind::Pressure } else { ActionKind::Act };
     let subject = if action.umbra_move.is_some() { Subject::Umbra } else { Subject::Actor };
+    // §6.1 cue events ride as ONE aggregated glyph swell in the
+    // Reaction (count = the number of distinct events; a single
+    // swell, never a polarity cycle — OE-1b discipline).
+    let glyph_cue = |cues: &mut Vec<StageCue>| {
+        if !action.cue_events.is_empty() {
+            let mut g = cue(Phase::Reaction, 12, subject);
+            g.effect = Some(EffectCue { glyph: Glyph::Telegraph, count: action.cue_events.len() as u32, persist: false });
+            cues.push(g);
+        }
+    };
     let mut cues = vec![cue(Phase::Anticipation, 24, subject)];
     if action.defended {
         cues.push(cue(Phase::Contact, stage::DEFENDED_START, Subject::Target));
         cues.push(cue(Phase::Reaction, stage::DEFENDED_LOOP, Subject::Target));
         cues.push(cue(Phase::Reaction, stage::DEFENDED_HIT, Subject::Actor));
+        glyph_cue(&mut cues);
         cues.push(cue(Phase::Recovery, stage::DEFENDED_RECOVERY, subject));
     } else {
         cues.push(cue(Phase::Travel, 4, subject));
@@ -668,6 +910,7 @@ pub fn stage_action(action: &AltAction, carried: &[Status], _ctx: &stage::StageC
         hitstop.hold = true;
         cues.push(hitstop);
         cues.push(cue(Phase::Reaction, 43, Subject::Target));
+        glyph_cue(&mut cues);
         cues.push(cue(Phase::Recovery, 30, subject));
     }
     let mut settle = cue(Phase::Settle, 12, Subject::Stage);

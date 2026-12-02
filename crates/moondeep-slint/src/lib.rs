@@ -81,6 +81,8 @@ const SCREEN_GATE: i32 = 5;
 /// The contest stage (battle-presentation tranche 1): the
 /// staged turn performed on the presentation layer.
 const SCREEN_CONTEST: i32 = 6;
+/// The Repertoire battle + hub deck screen (alt structure SPEC S1/S3).
+const SCREEN_REPERTOIRE: i32 = 7;
 
 /// Slots mode: the panel is loading a night (Continue).
 const SLOTS_LOAD: i32 = 0;
@@ -117,6 +119,27 @@ struct Shell {
     ident_ticks: Mutex<u32>,
     subspace_day: Mutex<u32>,
     stage: Mutex<Option<StageSession>>,
+    rep: Mutex<Option<RepSession>>,
+}
+
+/// One Repertoire session (screen 7): the alt campaign plus the
+/// live battle, if one is running (alt structure SPEC S7).
+struct RepSession {
+    camp: repertoire::AltCampaign,
+    battle: Option<repertoire::Battle>,
+    resolved: bool,
+}
+
+impl RepSession {
+    fn start_battle(&mut self) {
+        let idx = self.camp.chain_pos.min(2);
+        let def = repertoire::ENCOUNTERS[idx];
+        let deck = self.camp.deck_ids();
+        let seed = 0x8E90u64.wrapping_add(idx as u64 * 0x1000 + self.camp.marks as u64);
+        self.battle = Some(repertoire::Battle::new(def, &deck, seed, &self.camp.carry_statuses())
+            .with_passives(&self.camp.passives_equipped));
+        self.resolved = false;
+    }
 }
 
 /// One contest-stage session (screen 6): the staged turn's
@@ -589,6 +612,7 @@ pub fn run(data_dir: PathBuf) -> Result<(), slint::PlatformError> {
         ident_ticks: Mutex::new(0),
         subspace_day: Mutex::new(0),
         stage: Mutex::new(None),
+        rep: Mutex::new(None),
     });
     let touch = Arc::new(Mutex::new(Touch::default()));
     let started = Instant::now();
@@ -1036,6 +1060,237 @@ pub fn run(data_dir: PathBuf) -> Result<(), slint::PlatformError> {
                 *slot = None;
             }
             ui.set_screen(SCREEN_TITLE);
+        });
+    }
+
+
+    // ---- the Repertoire (screen 7, alt structure SPEC §8) ----
+
+    fn rep_refresh(ui: &AppWindow, shell: &Shell) {
+        let Ok(slot) = shell.rep.lock() else { return };
+        let Some(sess) = slot.as_ref() else { return };
+        let camp = &sess.camp;
+        if ui.get_rep_view() == 1 {
+            // Hub deck screen: deck, collection, live legality.
+            let deck_refs = camp.deck_ids();
+            let total = repertoire::validate_deck(&deck_refs, &camp.collection_refs(), camp.capacity);
+            let mut lines = vec![
+                format!("Deck ({} cards) — Capacity total {} / {}", deck_refs.len(),
+                    deck_refs.iter().map(|id| repertoire::card_by_id(id).map(|c| c.price).unwrap_or(0)).sum::<u32>(), camp.capacity),
+                match &total { Ok(_) => "Legality: LEGAL".to_string(), Err(e) => format!("Legality: REFUSED — {}", e.name()) },
+                format!("Marks {} · Boon {} · Bane {} · Transformed {} · Outcome unlocked {}",
+                    camp.marks, camp.boon_available, camp.bane_imposed, camp.transformed, camp.outcome_unlocked),
+                format!("Passives owned [{}] · equipped [{}] · keepsake budget {} (F-8: equipped passives bite in battle; unequipped are inert)",
+                    camp.passives_owned.join(", "), camp.passives_equipped.join(", "), camp.keepsake_budget),
+                "— In deck —".to_string(),
+            ];
+            for id in &camp.deck { lines.push(format!("  {id}")); }
+            lines.push("— Collection (owned) —".to_string());
+            for (id, n) in &camp.collection { lines.push(format!("  {id} x{n}")); }
+            ui.set_rep_lines(ModelRc::new(VecModel::from(
+                lines.iter().map(|l| l.as_str().into()).collect::<Vec<slint::SharedString>>())));
+            ui.set_rep_status("Repertoire — the hub. The deck is authored here; encounters are where it is read.".into());
+            return;
+        }
+        let Some(b) = sess.battle.as_ref() else { return };
+        let intent = b.intent();
+        let registers: Vec<String> = b.statuses.iter()
+            .filter_map(|s| s.register().map(|r| format!("{} [{}]", s.id(), r))).collect();
+        ui.set_rep_status(format!(
+            "{} · Turn {} · Resolve {} · Need {} · Breath {} · {} charges {} / {} · Flourish {} · Momentum {}\nUmbra intent (face-up): {} — Need +{}{} · Phase {}\nFinal pressure (telegraphed from turn 1): {}\nSolenne carries: {}",
+            b.def.id, b.turn, b.resolve.max(0), b.need, b.breath,
+            repertoire::CHARGE_FAMILY, b.charges, repertoire::CHARGE_CAP, b.flourish, b.momentum,
+            intent.name, intent.need, if intent.raw { " RAW (skips Ward)" } else { "" }, b.phase,
+            if b.def.final_pressure > 0 { format!("on the winning Resolution, Need rises to at least {}", b.def.final_pressure) } else { "none".to_string() },
+            if registers.is_empty() { "no status".to_string() } else { registers.join(", ") }).into());
+        let hand: Vec<slint::SharedString> = b.hand.iter().enumerate().map(|(i, id)| {
+            let d = repertoire::card_by_id(id).unwrap();
+            format!("{} · {} Breath\n{:?}", d.name, b.effective_cost(i), d.category).into()
+        }).collect();
+        ui.set_rep_hand(ModelRc::new(VecModel::from(hand)));
+    }
+
+    fn rep_after_verb(ui: &AppWindow, shell: &Arc<Shell>) {
+        // Terminal battles write marks at Resolution only (SPEC 3.3),
+        // persist, and route the outcome by Resolution class (S5).
+        let mut outcome: Option<String> = None;
+        if let Ok(mut slot) = shell.rep.lock() {
+            if let Some(sess) = slot.as_mut() {
+                let terminal = sess.battle.as_ref().map(|b| b.state).unwrap_or(repertoire::BattleState::Ongoing);
+                if terminal != repertoire::BattleState::Ongoing && !sess.resolved {
+                    sess.resolved = true;
+                    let need = sess.battle.as_ref().map(|b| b.need).unwrap_or(0);
+                    let reward = sess.battle.as_ref().and_then(|b| b.def.reward_card);
+                    let crossed = sess.camp.apply_resolution(terminal, need, reward);
+                    let class = repertoire::resolution_class(terminal, need);
+                    if let Some((base, scene, loss)) = repertoire::outcome_route(class) {
+                        outcome = Some(format!(
+                            "Resolution {:?} — outcome routed: {base} + {scene}{} · thresholds crossed: {}",
+                            class, if loss { " · LOSS REGISTER (§7.2c)" } else { "" },
+                            if crossed.is_empty() { "none".to_string() } else { crossed.join(", ") }));
+                    }
+                    let _ = sess.camp.save(&shell.data_dir.join("alt_campaign.json"));
+                }
+            }
+        }
+        if let Some(line) = outcome {
+            ui.set_rep_citation(line.into());
+            if let Ok(mut sink) = shell.sink.lock() {
+                repertoire::fire_cue(&mut **sink, Cue::Sign);
+            }
+        }
+        rep_refresh(ui, shell);
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_rep_open(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            // Corrupt alt state re-prompts with a fresh campaign (S7).
+            let camp = repertoire::AltCampaign::load(&shell.data_dir.join("alt_campaign.json"))
+                .unwrap_or_else(repertoire::AltCampaign::fresh);
+            let mut sess = RepSession { camp, battle: None, resolved: false };
+            sess.start_battle();
+            if let Ok(mut slot) = shell.rep.lock() { *slot = Some(sess); }
+            ui.set_rep_view(0);
+            ui.set_rep_citation("".into());
+            rep_refresh(&ui, &shell);
+            ui.set_screen(SCREEN_REPERTOIRE);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_rep_play(move |index| {
+            let Some(ui) = weak.upgrade() else { return };
+            let mut citation: Option<String> = None;
+            if let Ok(mut slot) = shell.rep.lock() {
+                if let Some(sess) = slot.as_mut() {
+                    if let Some(b) = sess.battle.as_mut() {
+                        match b.play(index as usize, false) {
+                            Ok(a) => citation = Some(a.citation),
+                            Err(e) => citation = Some(format!("Refused: {}", e.name())),
+                        }
+                    }
+                }
+            }
+            if let Ok(mut sink) = shell.sink.lock() {
+                repertoire::fire_cue(&mut **sink, Cue::Sign);
+            }
+            if let Some(c) = citation { ui.set_rep_citation(c.into()); }
+            rep_after_verb(&ui, &shell);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_rep_end(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            let mut citation: Option<String> = None;
+            if let Ok(mut slot) = shell.rep.lock() {
+                if let Some(sess) = slot.as_mut() {
+                    if let Some(b) = sess.battle.as_mut() {
+                        match b.end_turn() {
+                            Ok(a) => citation = Some(a.citation),
+                            Err(e) => citation = Some(format!("Refused: {}", e.name())),
+                        }
+                    }
+                }
+            }
+            if let Ok(mut sink) = shell.sink.lock() {
+                repertoire::fire_cue(&mut **sink, Cue::DayTurn);
+            }
+            if let Some(c) = citation { ui.set_rep_citation(c.into()); }
+            rep_after_verb(&ui, &shell);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_rep_set_view(move |view| {
+            let Some(ui) = weak.upgrade() else { return };
+            ui.set_rep_view(view);
+            rep_refresh(&ui, &shell);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_rep_equip(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            // Hub choice (F-8): toggle the slice passive's equip
+            // through the keepsake budget; refusal is by name.
+            let mut note: Option<String> = None;
+            if let Ok(mut slot) = shell.rep.lock() {
+                if let Some(sess) = slot.as_mut() {
+                    let id = repertoire::PASSIVE_BOON_ID;
+                    if sess.camp.passives_equipped.iter().any(|p| p == id) {
+                        sess.camp.unequip_passive(id);
+                        note = Some(format!("Passive {id} unequipped — inert until re-equipped."));
+                    } else {
+                        match sess.camp.equip_passive(id) {
+                            Ok(()) => note = Some(format!("Passive {id} equipped (keepsake) — it bites in the next battle.")),
+                            Err(e) => note = Some(format!("Equip refused: {e}")),
+                        }
+                    }
+                    let _ = sess.camp.save(&shell.data_dir.join("alt_campaign.json"));
+                }
+            }
+            if let Some(n) = note { ui.set_rep_citation(n.into()); }
+            rep_refresh(&ui, &shell);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_rep_add(move |_| {
+            let Some(ui) = weak.upgrade() else { return };
+            if let Ok(mut slot) = shell.rep.lock() {
+                if let Some(sess) = slot.as_mut() {
+                    // Add the first owned card not already at owned count in deck.
+                    let spare = sess.camp.collection.iter().find(|(id, n)| {
+                        sess.camp.deck.iter().filter(|d| *d == id).count() < *n as usize
+                    }).map(|(id, _)| id.clone());
+                    if let Some(id) = spare { sess.camp.deck.push(id); }
+                    let _ = sess.camp.save(&shell.data_dir.join("alt_campaign.json"));
+                }
+            }
+            rep_refresh(&ui, &shell);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_rep_remove(move |_| {
+            let Some(ui) = weak.upgrade() else { return };
+            if let Ok(mut slot) = shell.rep.lock() {
+                if let Some(sess) = slot.as_mut() {
+                    sess.camp.deck.pop();
+                    let _ = sess.camp.save(&shell.data_dir.join("alt_campaign.json"));
+                }
+            }
+            rep_refresh(&ui, &shell);
+        });
+    }
+
+    {
+        let shell = Arc::clone(&shell);
+        let weak = ui.as_weak();
+        ui.on_rep_next(move || {
+            let Some(ui) = weak.upgrade() else { return };
+            if let Ok(mut slot) = shell.rep.lock() {
+                if let Some(sess) = slot.as_mut() { sess.start_battle(); }
+            }
+            ui.set_rep_view(0);
+            ui.set_rep_citation("".into());
+            rep_refresh(&ui, &shell);
         });
     }
 

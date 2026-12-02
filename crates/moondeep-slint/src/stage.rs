@@ -2092,6 +2092,48 @@ pub fn status_overlays(status_ids: &[&str]) -> Result<Vec<StatusOverlay>, StageE
     Ok(out)
 }
 
+/// The §6.1 cue-mapping registry (alt structure SPEC §6.1,
+/// review F-11/F-12/F-13): every cue id the Repertoire engine can
+/// emit names the motion/register mapping by which the event is
+/// read. An id absent here is unmapped — G-ALT6's census fails
+/// it by name. All mappings reuse the existing vocabulary
+/// (Effect-layer glyphs, register channels, the Defended chain,
+/// phase staging); no new constants, no new clips.
+pub fn cue_mapping(cue_id: &str) -> Option<&'static str> {
+    match cue_id {
+        "flourish_ready" => Some("acting girl's Effect glyph swells once and holds"),
+        "flourish_proc" => Some("Contact carries the tier-glyph treatment; held glyph clears in Recovery"),
+        "softened_register" => Some("Umbra's register dulled; pendulum amplitude visibly reduced"),
+        "momentum_gain" => Some("stack count shown as glyph count on the acting figure"),
+        "momentum_decay" => Some("excess glyphs fade during her Anticipation"),
+        "exposed_register" => Some("Umbra's register channel brightens one step (two for boosted)"),
+        "ward_gain" => Some("glyph ring on the warded girl, count = Ward in 5-point bands"),
+        "ward_absorb" => Some("ring glyphs consumed at Contact as Ward absorbs"),
+        "ward_wipe" => Some("the ring clears in her Anticipation at turn start — never silently"),
+        "resistance_proc" => Some("Defended-chain micro-beat (Blocked-Start/Hit compressed) on the girl"),
+        "draw_fresh" => Some("five card glyphs arrive at the hand position"),
+        "discard_hand" => Some("hand glyphs leave downward to the discard position"),
+        "breath_refill" => Some("the Breath glyphs re-light in order"),
+        "reshuffle" => Some("discard glyphs visibly return to the deck position before the draw"),
+        "curse_injection" => Some("an Umbra-side glyph travels to the party's discard and lands as a card glyph"),
+        "curse_erasure" => Some("the card's glyph dissolves in place — visibly removed, never confusable with injection"),
+        "exhaust" => Some("the played card's glyph exits upward off the stage"),
+        "variant_fork" => Some("the card's two forms show as a forked glyph; the chosen branch lights, the other clears"),
+        "charge_gain" => Some("family glyph count rises on the girl"),
+        "charge_spend" => Some("family glyphs clear at the play that spends them"),
+        "charge_tax" => Some("one family glyph on the taxed girl is visibly taken by Umbra's figure at her turn start"),
+        "enchant_marker" => Some("a lock glyph rides the affected card's figure-side marker while the enchantment stands"),
+        "phase_break" => Some("Umbra's phase-break staging: re-telegraphed move table on her figure"),
+        "endure_pip" => Some("one turn pip lights on the stage edge per survived turn"),
+        "raw_through_ward" => Some("the Raw pressure passes the Ward ring untouched — the ring does not consume"),
+        "mark_write" => Some("during the Resolution Settle, the girl's track register travels by the write's size"),
+        "threshold_shift" => Some("a named register shift at the crossing (boon kindles / bane takes hold) before the citation"),
+        "boon_availability" => Some("the boon card enters the collection view with its family glyph lit (hub)"),
+        "transformation_event" => Some("hub beat: the basic's card glyph is replaced by the kink form's glyph on her figure, in her track register"),
+        _ => None,
+    }
+}
+
 /// Validate an alt-structure script: all six phases present in
 /// order and the Settle citation at or above the 12f floor.
 pub fn validate_alt_script(script: &PresentationScript) -> Result<(), StageError> {

@@ -172,7 +172,7 @@ export component AppWindow inherits Window {
     background: #0b0e1d;
 
     // --- screen flow (owned by the shell) ---
-    in property <int> screen: 0; // 0 ident · 1 title · 2 slots · 3 options · 4 scene · 5 gate · 6 contest stage
+    in property <int> screen: 0; // 0 ident · 1 title · 2 slots · 3 options · 4 scene · 5 gate · 6 contest stage · 7 repertoire
 
     // --- the consent / age gate (copy owned by gate.rs) ---
     in property <string> gate-heading: "";
@@ -206,6 +206,11 @@ export component AppWindow inherits Window {
     in property <string> stage-status: "";
     in property <string> stage-phase: "";
     in property <bool> stage-busy: false;
+    in property <string> rep-status: "";
+    in property <string> rep-citation: "";
+    in property <[string]> rep-lines;
+    in property <[string]> rep-hand;
+    in property <int> rep-view: 0;
     in property <string> stage-next-label: "Play next";
 
     // G-L1 level staging (screen 4): set by the Rust loader from
@@ -304,6 +309,14 @@ export component AppWindow inherits Window {
     callback stage-open();
     callback stage-next();
     callback stage-skip();
+    callback rep-open();
+    callback rep-play(int);
+    callback rep-end();
+    callback rep-set-view(int);
+    callback rep-equip();
+    callback rep-add(int);
+    callback rep-remove(int);
+    callback rep-next();
     callback stage-back();
 
     // ============================================================
@@ -521,6 +534,15 @@ export component AppWindow inherits Window {
                     height: 48px;
                     clicked => {
                         root.open-options();
+                    }
+                }
+
+                Btn {
+                    text: "REPERTOIRE";
+                    height: 48px;
+                    bg: #5a2d3a;
+                    clicked => {
+                        root.rep-open();
                     }
                 }
 
@@ -1914,6 +1936,167 @@ export component AppWindow inherits Window {
                 bg: #2a2140;
                 clicked => {
                     root.stage-back();
+                }
+            }
+        }
+    }
+
+    // ============================================================
+    // SCREEN 7 — Repertoire (alt structure, SPEC §8/§9): the deck
+    // battle. Hand playable by click; Umbra's intent face-up;
+    // Resolve / Need / Concession charges / status registers on
+    // Solenne's figure all visible. rep-view 0 = battle, 1 = the
+    // hub deck screen (view + rebuild within Capacity, legality
+    // shown live and enforced by repertoire::validate_deck).
+    // ============================================================
+    if root.screen == 7: Rectangle {
+        width: 100%;
+        height: 100%;
+
+        Image {
+            source: @image-url("assets/bg.jpg");
+            image-fit: cover;
+            width: 100%;
+            height: 100%;
+        }
+
+        if root.rep-view == 0: Image {
+            source: @image-url("assets/figure-umbra.png");
+            image-fit: contain;
+            width: min(root.width * 1.1, root.height * 0.72 * 832.0 / 1216.0);
+            height: self.width * 1216.0 / 832.0;
+            x: root.width * 0.87 - self.width * 0.5;
+            y: root.height - self.height;
+            opacity: 0.9;
+        }
+
+        if root.rep-view == 0: Image {
+            source: @image-url("assets/figure-solenne.png");
+            image-fit: contain;
+            width: min(root.width * 0.98, root.height * 0.58 * 832.0 / 1216.0);
+            height: self.width * 1216.0 / 832.0;
+            x: root.width * 0.26 - self.width * 0.5;
+            y: root.height - self.height + (root.breath - 0.5) * 4px;
+        }
+
+        VerticalLayout {
+            width: 100%;
+            height: 100%;
+            padding: 18px;
+            spacing: 8px;
+
+            Text {
+                text: root.rep-status;
+                font-size: 15px;
+                font-family: "serif";
+                color: #f3e5c8;
+                wrap: word-wrap;
+            }
+
+            Text {
+                text: root.rep-citation;
+                font-size: 13px;
+                font-italic: true;
+                color: #cfc0a0;
+                wrap: word-wrap;
+            }
+
+            if root.rep-view == 1: VerticalLayout {
+                spacing: 4px;
+                for line in root.rep-lines: Text {
+                    text: line;
+                    font-size: 13px;
+                    color: #e8dcc0;
+                }
+            }
+
+            Rectangle { }
+
+            if root.rep-view == 0: HorizontalLayout {
+                spacing: 8px;
+                for label[index] in root.rep-hand: Btn {
+                    text: label;
+                    height: 64px;
+                    bg: #4a2d5a;
+                    clicked => {
+                        root.rep-play(index);
+                    }
+                }
+            }
+
+            HorizontalLayout {
+                spacing: 8px;
+
+                if root.rep-view == 0: Btn {
+                    text: "End turn";
+                    height: 44px;
+                    bg: #57451f;
+                    clicked => {
+                        root.rep-end();
+                    }
+                }
+
+                if root.rep-view == 0: Btn {
+                    text: "Deck / hub";
+                    height: 44px;
+                    bg: #2a2140;
+                    clicked => {
+                        root.rep-set-view(1);
+                    }
+                }
+
+                if root.rep-view == 1: Btn {
+                    text: "Add first owned spare";
+                    height: 44px;
+                    bg: #4a2d5a;
+                    clicked => {
+                        root.rep-add(0);
+                    }
+                }
+
+                if root.rep-view == 1: Btn {
+                    text: "Toggle passive (keepsake)";
+                    height: 44px;
+                    bg: #4a2d5a;
+                    clicked => {
+                        root.rep-equip();
+                    }
+                }
+
+                if root.rep-view == 1: Btn {
+                    text: "Remove last deck card";
+                    height: 44px;
+                    bg: #57451f;
+                    clicked => {
+                        root.rep-remove(0);
+                    }
+                }
+
+                if root.rep-view == 1: Btn {
+                    text: "To battle";
+                    height: 44px;
+                    bg: #2a2140;
+                    clicked => {
+                        root.rep-set-view(0);
+                    }
+                }
+
+                Btn {
+                    text: "Next encounter";
+                    height: 44px;
+                    bg: #2a2140;
+                    clicked => {
+                        root.rep-next();
+                    }
+                }
+
+                Btn {
+                    text: "Title";
+                    height: 44px;
+                    bg: #2a2140;
+                    clicked => {
+                        root.title-return();
+                    }
                 }
             }
         }
