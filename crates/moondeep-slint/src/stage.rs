@@ -488,6 +488,11 @@ pub enum StageError {
     },
     /// A Detonate pass is out of play order.
     PrimerOutOfOrder,
+    /// An alt status with no register mapping (G-ALT6).
+    UnregisteredStatus {
+        /// The unregistered status id.
+        status: String,
+    },
     /// A cue cites a clip outside the admitted set.
     NonAdmittedClip {
         /// Whose.
@@ -535,6 +540,10 @@ impl fmt::Display for StageError {
                 f,
                 "the script cites {}/{clip}, which is not in the admitted set",
                 girl.name()
+            ),
+            StageError::UnregisteredStatus { status } => write!(
+                f,
+                "status {status} has no register on the figure (G-ALT6 legibility law)"
             ),
             StageError::ZeroFrameCue(p) => write!(
                 f,
@@ -2019,4 +2028,93 @@ mod tests {
             assert_eq!(x.subject, y.subject);
         }
     }
+}
+
+// ------------------------------------------------------------------
+// Repertoire (alt structure) additions — SPEC §6/§9: additive only.
+// No settled constant above is retuned by anything below.
+// ------------------------------------------------------------------
+
+/// Defended-chain parameters (Kotama determinations §2.3/§6.2,
+/// converted x0.8 from boss-1101 Blocked 29/28/24/43f @30):
+/// Blocked-Start 23f, Blocked-Loop 22f per answered beat,
+/// Blocked-Hit 19f, Blocked-End recovery 34f.
+pub const DEFENDED_START: u32 = 23;
+pub const DEFENDED_LOOP: u32 = 22;
+pub const DEFENDED_HIT: u32 = 19;
+pub const DEFENDED_RECOVERY: u32 = 34;
+/// Status-register transitions run at 12f (K-IA-03 default).
+pub const STATUS_REGISTER_TRANSITION: u32 = 12;
+
+/// The status-register overlay table (SPEC §3.1/§3.3): every
+/// carried alt status owns a named register on its girl's figure.
+/// An id absent here is unregistered — legibility is enforced,
+/// not hoped for (G-ALT6).
+pub fn status_register(status_id: &str) -> Option<&'static str> {
+    match status_id {
+        "softened" => Some("register_softened"),
+        "exposed" => Some("register_exposed"),
+        "exposed_boosted" => Some("register_exposed_boosted"),
+        "momentum" => Some("register_momentum"),
+        "ward" => Some("register_ward"),
+        "compulsion_bane" => Some("register_compulsion"),
+        "enchant_locked" => Some("register_enchant_locked"),
+        "enchant_charge_gate" => Some("register_enchant_charge_gate"),
+        _ => None,
+    }
+}
+
+/// One status's overlay on a girl's figure.
+#[derive(Clone, PartialEq, Eq, Debug)]
+pub struct StatusOverlay {
+    /// The status id the overlay carries.
+    pub status_id: String,
+    /// Its register channel on the figure.
+    pub register: &'static str,
+    /// Register transition, frames (12f).
+    pub transition_frames: u32,
+}
+
+/// Build the overlays for the statuses a girl currently carries.
+/// An unregistered status refuses by name.
+pub fn status_overlays(status_ids: &[&str]) -> Result<Vec<StatusOverlay>, StageError> {
+    let mut out = Vec::new();
+    for id in status_ids {
+        match status_register(id) {
+            Some(register) => out.push(StatusOverlay {
+                status_id: id.to_string(),
+                register,
+                transition_frames: STATUS_REGISTER_TRANSITION,
+            }),
+            None => return Err(StageError::UnregisteredStatus { status: id.to_string() }),
+        }
+    }
+    Ok(out)
+}
+
+/// Validate an alt-structure script: all six phases present in
+/// order and the Settle citation at or above the 12f floor.
+pub fn validate_alt_script(script: &PresentationScript) -> Result<(), StageError> {
+    if script.cues.is_empty() { return Err(StageError::EmptyScript); }
+    let mut seen: Vec<Phase> = Vec::new();
+    for c in &script.cues {
+        if seen.last() != Some(&c.phase) { seen.push(c.phase); }
+    }
+    // Defended scripts replace Travel/Contact with the Blocked
+    // sequence (Contact-class cues); the six-phase order is checked
+    // on the phases present, which must be a subsequence of ALL.
+    let mut idx = 0;
+    for p in &seen {
+        match Phase::ALL[idx..].iter().position(|x| x == p) {
+            Some(off) => idx += off + 1,
+            None => return Err(StageError::MissingPhase(*p)),
+        }
+    }
+    if !seen.contains(&Phase::Anticipation) || !seen.contains(&Phase::Settle) {
+        return Err(StageError::MissingPhase(Phase::Settle));
+    }
+    let settle: u32 = script.cues.iter().filter(|c| c.phase == Phase::Settle).map(|c| c.frames).sum();
+    if settle < PARAMS.settle { return Err(StageError::SettleTooShort { frames: settle, floor: PARAMS.settle }); }
+    if !script.cues.iter().any(|c| c.citation) { return Err(StageError::NoSettleCitation); }
+    Ok(())
 }

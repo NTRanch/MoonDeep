@@ -53,6 +53,7 @@ pub mod level;
 pub mod logic;
 pub mod playback;
 pub mod settings;
+pub mod repertoire;
 pub mod soak;
 pub mod stage;
 
