@@ -1,6 +1,6 @@
 ---
 name: "moondeep"
-description: "Project conventions for MoonDeep (Nice Thoughts Ranch): the core-first architecture (moondeep-core decides, moondeep-app only draws), gate discipline G0–G6 with slice test floors, the design documents of record and which one owns what, determinism and twin-run evidence, the texture ladder, the audio silence rule and torori contracts, and studio attribution. Use when implementing a slice, tuning a design number, adding a track, or editing any file in this repository."
+description: "Project conventions for MoonDeep (Nice Thoughts Ranch): the single-crate architecture (one `moondeep-slint` crate: the lib modules decide, the Slint UI only draws), gate discipline G0–G6 with slice test floors, the design documents of record and which one owns what, determinism and twin-run evidence, the texture ladder, the audio silence rule and torori contracts, and studio attribution. Use when implementing a slice, tuning a design number, adding a track, or editing any file in this repository."
 ---
 
 # MoonDeep — project conventions
@@ -39,16 +39,20 @@ abstinence hard mode. The build doubles as the Moonlight Track
 
 ## The architecture law
 
-- `moondeep-core` is the game: pure Rust, **zero engine
-  references**, deterministic, headless-testable. Every rule —
-  Battle-Lust, Depth, tracks, craving, the vow — lives here.
-- `moondeep-app` is the shell: it renders core state, forwards
-  input, presents the rig, and plays audio. **The shell never
-  decides a game outcome.** If a number changed, core changed
-  it. Dialogue reordering, disobedience substitution, ending
-  evaluation — all core decisions the shell only renders.
-- No engine types cross the boundary. Core speaks in its own
-  types; the shell translates.
+- One crate, `moondeep-slint` — there is no `moondeep-core` /
+  `moondeep-app` split. The lib modules (`src/`: audio,
+  audio_playback, contest, descent, gate, level, logic,
+  playback, settings, soak, stage) are the game: pure Rust,
+  deterministic, headless-testable. Every rule — Battle-Lust,
+  Depth, tracks, craving, the vow — lives in a lib module.
+- The Slint UI is the shell: it renders lib-module state,
+  forwards input, presents the rig, and plays audio. **The UI
+  never decides a game outcome.** If a number changed, a lib
+  module changed it. Dialogue reordering, disobedience
+  substitution, ending evaluation — all lib-module decisions
+  the UI only renders.
+- No UI types cross into the lib modules. The modules speak in
+  their own types; the UI translates.
 - Tracks are data, not code paths: a new track is a record
   (act, install, economy, agency expression, presentation
   stages ≤ 3, agency-flip ending) plus its per-heroine
