@@ -1139,6 +1139,18 @@ pub mod sha256 {
 /// 2026-11-28 for the greeting_wave v3 admission (the
 /// tranche-1 pin was
 /// 71a58c984ae615cbe828dcc146c1504581c90f5cb77cfb64b908ce1b6c171079).
+/// Amendment (2026-12-01, pour-in stream 2, Owner
+/// gap-fix authorization 20:42 PT): fifteen tranche-1
+/// clips admitted — Petra's three, Sable's four, Tamsin's
+/// four (idle/blink at their live v2 freezes, swap-in of
+/// 2026-11-28), Vesper's four, all Owner-admitted
+/// 2026-11-27 — appended in cast order after the twelve;
+/// their plate sets were decomposed from the LIP-cured
+/// rigs by the descent-playback pipeline of record, so
+/// every admitted clip now has a performer. The pin above
+/// is the twenty-seven-clip set's pin; the twelve-clip
+/// pin 1074e6db39f14fb855b3d48a453b101766d64f41667b67bc53f6fe0c013d3657
+/// is superseded.
 /// Amendment (2026-12-01, interaction tranche 1, Owner
 /// builds-on-spec order): four INT-III clips admitted
 /// (solenne/int_iii_base, solenne/int_iii_scene,
@@ -1148,7 +1160,7 @@ pub mod sha256 {
 /// eight-clip pin
 /// a1eb772a3c59c8f6a7afae8421ce57abead79b2e631089f4890140f26e86fc26
 /// (interaction tranche 1 amendment, below).
-pub const CANON_PIN: &str = "1074e6db39f14fb855b3d48a453b101766d64f41667b67bc53f6fe0c013d3657";
+pub const CANON_PIN: &str = "d7c365f054d7c437c1c953ef490ff39a2828d851b9980b8ee56b1bd572603c04";
 
 /// The rig every admitted clip names (the LIP-cured template's
 /// clip-side identity hash, embedded in all eight files).
@@ -1175,10 +1187,10 @@ pub struct AdmittedClip {
     pub file_sha256: &'static str,
 }
 
-/// The admitted set — only these twelve clips may enter
-/// the library. Everything else (other girls' tranche-1
-/// clips included) is refused as unadmitted.
-pub const ADMITTED_CLIPS: [AdmittedClip; 12] = [
+/// The admitted set — only these twenty-seven clips may
+/// enter the library. Everything else is refused as
+/// unadmitted.
+pub const ADMITTED_CLIPS: [AdmittedClip; 27] = [
     AdmittedClip {
         girl: "solenne",
         clip: "idle_breath",
@@ -1264,6 +1276,96 @@ pub const ADMITTED_CLIPS: [AdmittedClip; 12] = [
         clip: "int_iii_scene",
         freeze_sha256: "208ab263cf7ed6689128406429d866e7e3f69bbecdb6ad6172b40ce82ff8d8d2",
         file_sha256: "385d8f84c3034b31affbd80238b62b38920bccc9b811b581722910fff6f0666f",
+    },
+    AdmittedClip {
+        girl: "petra",
+        clip: "idle_breath",
+        freeze_sha256: "75fd2b1f5c7f596ae331a174b6f1f9dc42e71afb468a0412f3d17ff755f19909",
+        file_sha256: "89a35e54ee0faf2b3bf817f73060e8539129df7f3cf13f04233bc6af5409cb47",
+    },
+    AdmittedClip {
+        girl: "petra",
+        clip: "blink_look",
+        freeze_sha256: "da6774199b9cc43c4c860d3a8d13bbf1d4c05cbf05523d765736122f24c13171",
+        file_sha256: "c4080dcdeef68c088aafc88897edc6eecb09e4799f366c540b27c2a50daf3b7d",
+    },
+    AdmittedClip {
+        girl: "petra",
+        clip: "mouth_patterns",
+        freeze_sha256: "fce3d25db1b424d4ad72f54893ff0e6da02889eb7e9d95bac4899a478443d5d4",
+        file_sha256: "49096c563b49b040335faf46c09aa0767a9d09e16045b796177e3f3cdad0f441",
+    },
+    AdmittedClip {
+        girl: "sable",
+        clip: "idle_breath",
+        freeze_sha256: "8671a8d68090686af6a209647852b7e35dc26e53671a7ed8f09982b742ce7158",
+        file_sha256: "6dbca5fd5a1a07977fb88fc587ee53265fd5034b07b421f9025d34f41d7f8de8",
+    },
+    AdmittedClip {
+        girl: "sable",
+        clip: "blink_look",
+        freeze_sha256: "0404706ed6eb6ba68b969d8f9be7d271b1bd75123d5c51aae99c0f61513af758",
+        file_sha256: "8654b6fb6dd20bfa9a6172efc19976f650dfc12f6a2825193ededc1ef1a59765",
+    },
+    AdmittedClip {
+        girl: "sable",
+        clip: "mouth_patterns",
+        freeze_sha256: "ea614175714f14e3e1346c53131625a1197006a3c7cd6582f8015725bb0087c0",
+        file_sha256: "1bed4f55762233fbc8f2ddf112b8f63a7c6effe7db0f9ab6bb7f4971450bf55a",
+    },
+    AdmittedClip {
+        girl: "sable",
+        clip: "cantors_laugh",
+        freeze_sha256: "543287c9b97dd80b1c3f3808f180db1a6bc374ac7373d941bbb5b93b35a25ad6",
+        file_sha256: "11cad2916fad32bed3fa97d1aaa9d7dc0118ae40fa9652c7c34581dddd078dc9",
+    },
+    AdmittedClip {
+        girl: "tamsin",
+        clip: "idle_breath",
+        freeze_sha256: "d9db703218312c88ae39b1fe642f164e303b48aeeb32bb5f9cf182d0f9e98a98",
+        file_sha256: "b2b983bd63f713a9571048f0836496ee6289f9cdbe2795fca92e33a0494c110f",
+    },
+    AdmittedClip {
+        girl: "tamsin",
+        clip: "blink_look",
+        freeze_sha256: "39c34fbcd691281f9d9f8a566fc2e6acaa06b945607761903f9c866f5a082d86",
+        file_sha256: "2fb7a02f166426ac046f23d4e6385bbaf3389fd49e663055be398dca1dcd1bb1",
+    },
+    AdmittedClip {
+        girl: "tamsin",
+        clip: "mouth_patterns",
+        freeze_sha256: "b769245f0107df52dcce04c601222b06eae3e3e6f3c1a3ae77d2c6848dca317c",
+        file_sha256: "92991f5e37b7c72f742511852be6486e3960bdb7a713eb5ecd6011de06e9db3a",
+    },
+    AdmittedClip {
+        girl: "tamsin",
+        clip: "wardens_nod",
+        freeze_sha256: "4ed40ebb51698b55a79439ea2bd7e3bb623ef3ec7c4c3e39b5aee6cc952b6d93",
+        file_sha256: "223ac559c243de8c43e7e850b34e3dcc31be42d7d06d701aa23f3c1761b3419c",
+    },
+    AdmittedClip {
+        girl: "vesper",
+        clip: "idle_breath",
+        freeze_sha256: "7b49001e70154a30b69bdb1b392604884c9a76ce2fe955327533aaa2c614f86e",
+        file_sha256: "e6ca470e648f4df86d799a22012cdf9f49f1ceddc8447efda57becc686ad5fb2",
+    },
+    AdmittedClip {
+        girl: "vesper",
+        clip: "blink_look",
+        freeze_sha256: "406fc47d6bbcc7d6b1bfcdc8f84c80f141780afb1d861e5772ad1585eb01a112",
+        file_sha256: "de6ec0b68167e0d2c62b27463a059ec50ea152db1cb840c124bf68236f7b61ca",
+    },
+    AdmittedClip {
+        girl: "vesper",
+        clip: "mouth_patterns",
+        freeze_sha256: "043533aeb5a2e84a2d52bfe309983ca0ac01fb7617b8c651e4e367ca9e034a7e",
+        file_sha256: "008423a2cae42bc8e30aff79cb563528c767369620f3ef3bed5359541b4df500",
+    },
+    AdmittedClip {
+        girl: "vesper",
+        clip: "rite_salute",
+        freeze_sha256: "53a040c03b3e1668e9698cbc5f0f21637a71d7775f97a3c97a17a46bfc08baee",
+        file_sha256: "0e1aecd23f28f2dbb4f239fbcf44a7c0433276670ee1ef1cc98bf1e4abd12fb5",
     },
 ];
 
@@ -2329,8 +2431,8 @@ impl Performer {
     }
 }
 
-/// The shipped clip library: the twelve admitted clips and
-/// the two girls' plate geometries, embedded in the build.
+/// The shipped clip library: the twenty-seven admitted clips and
+/// the six girls' plate geometries, embedded in the build.
 /// Loading is admission-checked by [`load_clip`] — a build
 /// whose embedded bytes fail admission does not start (the
 /// `library_loads_the_admitted_set` test is the gate).
@@ -2339,7 +2441,7 @@ pub struct ClipLibrary {
     performers: std::collections::BTreeMap<String, Performer>,
 }
 
-const CLIP_BYTES: [(&str, &str, &[u8]); 12] = [
+const CLIP_BYTES: [(&str, &str, &[u8]); 27] = [
     (
         "solenne",
         "idle_breath",
@@ -2400,9 +2502,84 @@ const CLIP_BYTES: [(&str, &str, &[u8]); 12] = [
         "int_iii_scene",
         include_bytes!("../assets/clips/moondeep_wrenna_int_iii_scene.json"),
     ),
+    (
+        "petra",
+        "idle_breath",
+        include_bytes!("../assets/clips/moondeep_petra_idle_breath.json"),
+    ),
+    (
+        "petra",
+        "blink_look",
+        include_bytes!("../assets/clips/moondeep_petra_blink_look.json"),
+    ),
+    (
+        "petra",
+        "mouth_patterns",
+        include_bytes!("../assets/clips/moondeep_petra_mouth_patterns.json"),
+    ),
+    (
+        "sable",
+        "idle_breath",
+        include_bytes!("../assets/clips/moondeep_sable_idle_breath.json"),
+    ),
+    (
+        "sable",
+        "blink_look",
+        include_bytes!("../assets/clips/moondeep_sable_blink_look.json"),
+    ),
+    (
+        "sable",
+        "mouth_patterns",
+        include_bytes!("../assets/clips/moondeep_sable_mouth_patterns.json"),
+    ),
+    (
+        "sable",
+        "cantors_laugh",
+        include_bytes!("../assets/clips/moondeep_sable_cantors_laugh.json"),
+    ),
+    (
+        "tamsin",
+        "idle_breath",
+        include_bytes!("../assets/clips/moondeep_tamsin_idle_breath.json"),
+    ),
+    (
+        "tamsin",
+        "blink_look",
+        include_bytes!("../assets/clips/moondeep_tamsin_blink_look.json"),
+    ),
+    (
+        "tamsin",
+        "mouth_patterns",
+        include_bytes!("../assets/clips/moondeep_tamsin_mouth_patterns.json"),
+    ),
+    (
+        "tamsin",
+        "wardens_nod",
+        include_bytes!("../assets/clips/moondeep_tamsin_wardens_nod.json"),
+    ),
+    (
+        "vesper",
+        "idle_breath",
+        include_bytes!("../assets/clips/moondeep_vesper_idle_breath.json"),
+    ),
+    (
+        "vesper",
+        "blink_look",
+        include_bytes!("../assets/clips/moondeep_vesper_blink_look.json"),
+    ),
+    (
+        "vesper",
+        "mouth_patterns",
+        include_bytes!("../assets/clips/moondeep_vesper_mouth_patterns.json"),
+    ),
+    (
+        "vesper",
+        "rite_salute",
+        include_bytes!("../assets/clips/moondeep_vesper_rite_salute.json"),
+    ),
 ];
 
-const MANIFESTS: [(&str, &str); 2] = [
+const MANIFESTS: [(&str, &str); 6] = [
     (
         "solenne",
         include_str!("../assets/plates/solenne/manifest.json"),
@@ -2410,6 +2587,22 @@ const MANIFESTS: [(&str, &str); 2] = [
     (
         "wrenna",
         include_str!("../assets/plates/wrenna/manifest.json"),
+    ),
+    (
+        "petra",
+        include_str!("../assets/plates/petra/manifest.json"),
+    ),
+    (
+        "sable",
+        include_str!("../assets/plates/sable/manifest.json"),
+    ),
+    (
+        "tamsin",
+        include_str!("../assets/plates/tamsin/manifest.json"),
+    ),
+    (
+        "vesper",
+        include_str!("../assets/plates/vesper/manifest.json"),
     ),
 ];
 
@@ -2475,7 +2668,7 @@ mod production_tests {
 
     const STRUCK_V1_BYTES: &[u8] = include_bytes!("../tests/fixtures/struck_greeting_wave_v1.json");
     const UNADMITTED_BYTES: &[u8] =
-        include_bytes!("../tests/fixtures/unadmitted_petra_idle_breath.json");
+        include_bytes!("../tests/fixtures/unadmitted_petra_inspection_point.json");
 
     fn embedded(girl: &str, clip: &str) -> &'static [u8] {
         CLIP_BYTES
@@ -2510,7 +2703,7 @@ mod production_tests {
     #[test]
     fn library_loads_the_admitted_set() {
         let lib = ClipLibrary::load().expect("the admitted set loads");
-        assert_eq!(lib.clips().len(), 12);
+        assert_eq!(lib.clips().len(), 27);
         for admitted in ADMITTED_CLIPS {
             let clip = lib
                 .clip(admitted.girl, admitted.clip)
@@ -2548,6 +2741,14 @@ mod production_tests {
         // future clip authored from a genuinely different
         // stance trips loudly instead of performing it
         // silently.
+        // Pour-in amendment (2026-12-01): Tamsin's two
+        // stance clips (idle_breath, wardens_nod) carry her
+        // planted-hands register pose at frame 0 — the
+        // tranche-1 record's posed-frame-0 class — with the
+        // right forearm flexed -28 deg, measured here. The
+        // bound moves to 30 deg on that evidence; every
+        // other admitted clip in the 27-clip set measures
+        // inside the original 20 deg characterization.
         const MODELLED: [&str; 8] = [
             "mixamorig:Spine",
             "mixamorig:Spine2",
@@ -2579,7 +2780,7 @@ mod production_tests {
             }
         }
         assert!(
-            max_dev <= 20.0,
+            max_dev <= 30.0,
             "largest modelled frame-0 deviation is {max_dev} deg"
         );
     }
@@ -2737,12 +2938,13 @@ mod production_tests {
 
     #[test]
     fn unadmitted_clip_is_refused() {
-        // Petra's tranche-1 idle_breath is a genuine frozen
-        // clip — and it is not in the slice pair's admitted
-        // set, so the loader refuses it.
+        // Petra's inspection_point v2 is a genuine frozen
+        // clip — and it was explicitly NOT ADMITTED by the
+        // Owner's 2026-11-27 verdict, so the loader refuses
+        // it (its v3 re-author has no admission verdict).
         match load_clip(UNADMITTED_BYTES) {
             Err(LoadError::Unadmitted { name, .. }) => {
-                assert_eq!(name, "moondeep/petra/idle_breath");
+                assert_eq!(name, "moondeep/petra/inspection_point");
             }
             other => panic!("expected Unadmitted, got {other:?}"),
         }

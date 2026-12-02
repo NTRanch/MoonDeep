@@ -1,0 +1,376 @@
+{
+ "girl": "petra",
+ "blend": "petra_cured.blend",
+ "canvas_master": [
+  2048,
+  2458
+ ],
+ "canvas_proof": [
+  640,
+  768
+ ],
+ "session": "binder full-framing verbatim: Eevee, 50mm, cam (0,-2.55,1.02) -> (0,0,0.94), sun 3.0 + fill 1.2, film transparent",
+ "census_polys": {
+  "Petra_Body:head": 1378,
+  "Petra_Body:face": 1036,
+  "Petra_Body:body": 1544,
+  "Petra_Body:shoulder_cap": 28,
+  "Petra_Body:uarm_l": 34,
+  "Petra_Body:farm_l": 642,
+  "Petra_Body:uarm_r": 34,
+  "Petra_Body:farm_r": 642,
+  "Petra_Outfit:body": 726,
+  "Petra_Outfit:shoulder_cap": 24,
+  "Petra_Outfit:uarm_l": 24,
+  "Petra_Outfit:farm_l": 24,
+  "Petra_Outfit:uarm_r": 24,
+  "Petra_Outfit:farm_r": 24,
+  "Petra_Hair:hair_back": 166,
+  "Petra_Hair:hair_front": 86
+ },
+ "pivots_px": {
+  "hips": [
+   1024.0,
+   1183.1252006292343
+  ],
+  "neck": [
+   1024.0,
+   470.309543132782
+  ],
+  "head": [
+   1024.0,
+   377.88249039649963
+  ],
+  "shoulder_l": [
+   1445.33447265625,
+   522.8523709774017
+  ],
+  "shoulder_r": [
+   602.66552734375,
+   522.8523709774017
+  ],
+  "elbow_l": [
+   1350.22265625,
+   905.1747928857803
+  ],
+  "elbow_r": [
+   697.7774047851562,
+   905.1747928857803
+  ],
+  "hand_l": [
+   1388.4072265625,
+   1255.583110153675
+  ],
+  "hand_r": [
+   659.5927734375,
+   1255.583110153675
+  ]
+ },
+ "hips_px_per_metre": {
+  "x": [
+   1338.68408203125,
+   0.0
+  ],
+  "z": [
+   0.0,
+   24.10060167312622
+  ]
+ },
+ "angle_sensitivity_deg_per_deg": {
+  "neck": {
+   "x": 0.0,
+   "y": 1.8123098701801226,
+   "z": -0.6386160858622972
+  },
+  "head": {
+   "x": 0.0,
+   "y": 3.8989070286925527,
+   "z": 0.0
+  },
+  "arm_l": {
+   "x": 0.318098712661515,
+   "y": -0.0011332760218152771,
+   "z": 0.9436282241832415
+  },
+  "arm_r": {
+   "x": -0.31809871266151646,
+   "y": -0.029435270324614748,
+   "z": 0.9347621028764437
+  },
+  "forearm_l": {
+   "x": -0.01154317250610717,
+   "y": 0.0,
+   "z": 1.0011491522758462
+  },
+  "forearm_r": {
+   "x": 0.011542186223238105,
+   "y": 0.0,
+   "z": 1.004344217562928
+  }
+ },
+ "arm_z_curves_deg": {
+  "arm_l_z": {
+   "30": 28.84693975918519,
+   "60": 59.86813973590935,
+   "90": -267.5320794856343,
+   "125": -230.73223348178504
+  },
+  "arm_r_z": {
+   "30": 28.077508251310576,
+   "60": 57.227327538958306,
+   "90": 88.22302071138567,
+   "125": -235.00992055977355
+  }
+ },
+ "face_states": [
+  "eye_close",
+  "eye_open",
+  "brow_up",
+  "brow_relax",
+  "brow_sad",
+  "mth_open",
+  "mth_smile",
+  "mth_open_smile"
+ ],
+ "layers": [
+  "hair_back",
+  "body",
+  "uarm_l",
+  "uarm_r",
+  "farm_l",
+  "farm_r",
+  "head",
+  "hair_front"
+ ],
+ "plates": {
+  "hair_back": {
+   "file": "hair_back.png",
+   "rect": [
+    911,
+    89,
+    226,
+    361
+   ]
+  },
+  "body": {
+   "file": "body.png",
+   "rect": [
+    665,
+    475,
+    718,
+    1983
+   ]
+  },
+  "uarm_l": {
+   "file": "uarm_l.png",
+   "rect": [
+    1165,
+    489,
+    282,
+    432
+   ]
+  },
+  "uarm_r": {
+   "file": "uarm_r.png",
+   "rect": [
+    602,
+    489,
+    235,
+    432
+   ]
+  },
+  "farm_l": {
+   "file": "farm_l.png",
+   "rect": [
+    1283,
+    888,
+    225,
+    624
+   ]
+  },
+  "farm_r": {
+   "file": "farm_r.png",
+   "rect": [
+    540,
+    888,
+    225,
+    624
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "rect": [
+    810,
+    110,
+    428,
+    410
+   ]
+  },
+  "hair_front": {
+   "file": "hair_front.png",
+   "rect": [
+    919,
+    94,
+    210,
+    201
+   ]
+  }
+ },
+ "face_plates": {
+  "neutral": {
+   "file": "face_neutral.png",
+   "rect": [
+    818,
+    110,
+    414,
+    396
+   ]
+  },
+  "eye_close": {
+   "file": "face_eye_close.png",
+   "rect": [
+    818,
+    110,
+    414,
+    396
+   ]
+  },
+  "eye_open": {
+   "file": "face_eye_open.png",
+   "rect": [
+    818,
+    110,
+    414,
+    396
+   ]
+  },
+  "brow_up": {
+   "file": "face_brow_up.png",
+   "rect": [
+    818,
+    110,
+    414,
+    396
+   ]
+  },
+  "brow_relax": {
+   "file": "face_brow_relax.png",
+   "rect": [
+    818,
+    110,
+    414,
+    396
+   ]
+  },
+  "brow_sad": {
+   "file": "face_brow_sad.png",
+   "rect": [
+    818,
+    110,
+    414,
+    396
+   ]
+  },
+  "mth_open": {
+   "file": "face_mth_open.png",
+   "rect": [
+    818,
+    110,
+    414,
+    396
+   ]
+  },
+  "mth_smile": {
+   "file": "face_mth_smile.png",
+   "rect": [
+    818,
+    110,
+    414,
+    396
+   ]
+  },
+  "mth_open_smile": {
+   "file": "face_mth_open_smile.png",
+   "rect": [
+    818,
+    110,
+    414,
+    396
+   ]
+  }
+ },
+ "phone_derivation": {
+  "scale": 0.5,
+  "sizes": {
+   "hair_back.png": [
+    114,
+    181
+   ],
+   "body.png": [
+    359,
+    992
+   ],
+   "uarm_l.png": [
+    126,
+    217
+   ],
+   "uarm_r.png": [
+    126,
+    217
+   ],
+   "farm_l.png": [
+    112,
+    312
+   ],
+   "farm_r.png": [
+    112,
+    312
+   ],
+   "head.png": [
+    214,
+    205
+   ],
+   "hair_front.png": [
+    105,
+    101
+   ],
+   "face_neutral.png": [
+    207,
+    198
+   ],
+   "face_eye_close.png": [
+    207,
+    198
+   ],
+   "face_eye_open.png": [
+    207,
+    198
+   ],
+   "face_brow_up.png": [
+    207,
+    198
+   ],
+   "face_brow_relax.png": [
+    207,
+    198
+   ],
+   "face_brow_sad.png": [
+    207,
+    198
+   ],
+   "face_mth_open.png": [
+    207,
+    198
+   ],
+   "face_mth_smile.png": [
+    207,
+    198
+   ],
+   "face_mth_open_smile.png": [
+    207,
+    198
+   ]
+  }
+ },
+ "hair_split_note": "hair_front/hair_back split at the neck pivot (y=470): below-neck lock geometry draws behind the body, matching the full renders' occlusion (playback lane fix, measured in the expected-vs-seen proof)"
+}

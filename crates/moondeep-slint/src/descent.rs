@@ -764,10 +764,16 @@ mod tests {
             .find(|&id| d.node_status(id) == Some(NodeStatus::Available))
             .expect("a route forward exists");
         d.enter(next).expect("enters");
-        // An unadmitted (girl, clip) refuses and opens nothing.
-        assert!(d.witness_clip(Girl::Petra, "idle_breath").is_err());
-        assert!(d.gallery_frame(Girl::Petra, "idle_breath", 0.0).is_none());
-        assert!(!d.gallery().is_unlocked("clip:petra/idle_breath"));
+        // An unadmitted (girl, clip) refuses and opens nothing
+        // (Petra's inspection_point was explicitly not admitted
+        // by the Owner's 2026-11-27 verdict; her idle_breath
+        // entered the admitted set in the 2026-12-01 pour-in).
+        assert!(d.witness_clip(Girl::Petra, "inspection_point").is_err());
+        assert!(
+            d.gallery_frame(Girl::Petra, "inspection_point", 0.0)
+                .is_none()
+        );
+        assert!(!d.gallery().is_unlocked("clip:petra/inspection_point"));
         // The admitted clip witnesses; its gallery entry opens.
         d.witness_clip(Girl::Solenne, "idle_breath")
             .expect("witnesses");

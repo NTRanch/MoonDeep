@@ -1953,7 +1953,11 @@ mod tests {
         // re-derived the canon pin over the 12-clip admitted
         // set (superseding the 8-clip pin this test was
         // written against). G-L1 merge reconciliation.
-        assert_eq!(playback::library().clips().len(), 12);
+        // 27 since the 2026-12-01 pour-in: the fifteen
+        // tranche-1 clips of Petra, Sable, Tamsin and Vesper
+        // admitted with their decomposed plate sets; the
+        // canon pin was re-derived over the 27-clip set.
+        assert_eq!(playback::library().clips().len(), 27);
         // The one technique clip performs (ladder step 1);
         // Tend takes default staging (step 2) — no cue of
         // Wrenna's script cites a clip.
@@ -1967,7 +1971,11 @@ mod tests {
             "Tend stages by default — the common path"
         );
         assert_eq!(c.ladder_step(Girl::Wrenna), 2);
-        assert_eq!(c.ladder_step(Girl::Petra), 3, "no admitted set: static plate step");
+        assert_eq!(
+            c.ladder_step(Girl::Petra),
+            2,
+            "admitted set + plates since the pour-in: step 2 (was 3, static plate, before it)"
+        );
     }
 
     // ---------- scope: Fusion specified, not built ----------
