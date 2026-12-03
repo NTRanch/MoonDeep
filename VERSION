@@ -1,0 +1,14 @@
+# MoonDeep — version of record
+
+- **Version: 0.1.0**
+- **Register: development** (SemVer 0.x under the estate two-register
+  rule; production register is not crossed by this stamp)
+- **First stamp: 2026-12-02**
+
+This is the first version of record in this tree. The checked-out
+branch (`pax/moondeep-slint-design-20261126`) carries no `Cargo.toml`
+at all — `crates/` holds only `moondeep-slint` packaging artefacts —
+so there is no manifest to stamp; this note is the stamp. Per
+`docs/slint-android-architecture.md` (Decision 9), the Slint shell
+continues the existing version line under `ai.ntranch.moondeep`;
+there is no version restart.
