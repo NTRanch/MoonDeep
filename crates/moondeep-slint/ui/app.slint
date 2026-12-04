@@ -181,6 +181,7 @@ export component AppWindow inherits Window {
     in property <string> proposal-label: "";
     in property <string> proposal-text: "";
     in property <string> proposal-from: "A PROPOSAL FROM UMBRA";
+    in property <string> proposal-who: "umbra"; // umbra · solenne · world — picks the card portrait
     in property <string> proposal-detail: "";
     in property <int> proposal-cost: 1;
     in property <[LedgerRow]> ledger;
@@ -342,25 +343,32 @@ export component AppWindow inherits Window {
             height: 100%;
         }
 
-        // Umbra on the key art, behind her — the adopted seat
-        // keeper (candidate-class, round-5).
+        // Umbra on the key art, behind her — the locked c2
+        // frame, matted (G5): a full figure on an 832x1216
+        // plate (aspect 832/1216 where the old seat keeper's
+        // plate was 0.8). Same anchors: bottom-grounded,
+        // centred on 0.14 of the width, height capped at
+        // 0.60 of the frame.
         Image {
-            source: @image-url("assets/umbra.png");
+            source: @image-url("assets/figure-umbra.png");
             image-fit: contain;
-            width: min(root.width * 0.92, root.height * 0.60 * 0.8);
-            height: self.width / 0.8;
+            width: min(root.width * 0.92, root.height * 0.60 * 832.0 / 1216.0);
+            height: self.width * 1216.0 / 832.0;
             x: root.width * 0.14 - self.width * 0.5;
             y: root.height - self.height + (root.breath - 0.5) * 3px;
             opacity: 0.85;
         }
 
         // The heroine on the key art, breathing with the clock —
-        // the admitted bust anchor (round-4 aus2), square plate.
+        // the locked c2 frame, matted (G5), on its 832x1216
+        // plate. Same anchors as the old square bust plate:
+        // bottom-grounded, centred on 0.68 of the width, height
+        // capped at 0.64 of the frame.
         Image {
-            source: @image-url("assets/solenne.png");
+            source: @image-url("assets/figure-solenne.png");
             image-fit: contain;
-            width: min(root.width * 0.98, root.height * 0.64);
-            height: self.width;
+            width: min(root.width * 0.98, root.height * 0.64 * 832.0 / 1216.0);
+            height: self.width * 1216.0 / 832.0;
             x: root.width * 0.68 - self.width * 0.5;
             y: root.height - self.height + (root.breath - 0.5) * 5px;
         }
@@ -701,18 +709,32 @@ export component AppWindow inherits Window {
         }
 
         // ===== layer 1: Umbra, behind her =====
-        // Her adopted frame (the round-5 seat keeper,
-        // candidate-class). How much of her the room shows is
-        // the ledger's business: base presence from Control
+        // Her locked c2 frame, matted (G5), on its 832x1216
+        // plate. How much of her the room shows is the
+        // ledger's business: base presence from Control
         // Share, the rest from the held trance.
         Image {
-            source: @image-url("assets/umbra.png");
+            source: @image-url("assets/figure-umbra.png");
             image-fit: contain;
-            width: min(root.width * 1.24, root.height * 0.94 * 0.8);
-            height: self.width / 0.8;
+            width: min(root.width * 1.24, root.height * 0.94 * 832.0 / 1216.0);
+            height: self.width * 1216.0 / 832.0;
             x: root.width * 0.82 - self.width * 0.42 + root.parallax * 8px;
             y: root.height - self.height + root.breath * 1.5px;
             opacity: min(0.96, root.umbra-base * 0.9 + root.trance * 0.88);
+        }
+
+        // Her blink (G6): the eyelid cut aligned to the locked
+        // frame's face, on the figure's exact geometry, shown
+        // by the shell's blink clock and faded with her
+        // presence.
+        Image {
+            source: @image-url("assets/figure-umbra-lids.png");
+            image-fit: contain;
+            width: min(root.width * 1.24, root.height * 0.94 * 832.0 / 1216.0);
+            height: self.width * 1216.0 / 832.0;
+            x: root.width * 0.82 - self.width * 0.42 + root.parallax * 8px;
+            y: root.height - self.height + root.breath * 1.5px;
+            opacity: (root.blinking ? 1.0 : 0.0) * min(0.96, root.umbra-base * 0.9 + root.trance * 0.88);
         }
 
         // ===== layer 2: the pendulum =====
@@ -732,25 +754,37 @@ export component AppWindow inherits Window {
         }
 
         // ===== layer 3: Solenne =====
-        // The admitted bust anchor (round-4 aus2, square plate):
-        // the breath bob is the group's; the sway rotates the
-        // plate around the figure's bottom-center. The blink
-        // layer is retired with the old plate — the anchor's
-        // face geometry takes no aligned eyelid cut tonight;
-        // the gap is named in the build record.
+        // Her locked c2 frame, matted (G5), on its 832x1216
+        // plate: the breath bob is the group's; the sway
+        // rotates the plate around the figure's bottom-center.
+        // The blink layer is restored on the new plate (G6):
+        // an eyelid cut aligned to the locked frame's face,
+        // riding the same sway transform, shown by the shell's
+        // blink clock — the prototype's mechanism, re-cut for
+        // the new face geometry.
         figure := Rectangle {
-            width: min(root.width * 1.04, root.height * 0.68);
-            height: self.width;
+            width: min(root.width * 1.04, root.height * 0.68 * 832.0 / 1216.0);
+            height: self.width * 1216.0 / 832.0;
             x: root.width * 0.34 - self.width * 0.47 + root.parallax * 16px;
             y: root.height - self.height + (root.breath - 0.5) * 5px;
 
             Image {
-                source: @image-url("assets/solenne.png");
+                source: @image-url("assets/figure-solenne.png");
                 width: 100%;
                 height: 100%;
                 image-fit: contain;
                 transform-rotation: root.sway-deg * 1deg;
                 transform-origin: { x: self.width / 2, y: self.height };
+            }
+
+            Image {
+                source: @image-url("assets/figure-solenne-lids.png");
+                width: 100%;
+                height: 100%;
+                image-fit: contain;
+                transform-rotation: root.sway-deg * 1deg;
+                transform-origin: { x: self.width / 2, y: self.height };
+                opacity: root.blinking ? 1.0 : 0.0;
             }
         }
 
@@ -958,8 +992,33 @@ export component AppWindow inherits Window {
                     padding: 20px;
                     spacing: 10px;
 
-                    Image {
-                        source: @image-url("assets/umbra-card.png");
+                    // The proposer's locked working-cast portrait
+                    // (ardor registry lock, Owner 2026-11-27 21:19 PT).
+                    // The World has no portrait — its card carries no face.
+                    // Face-weighted crop (Owner ruling 2026-11-28 05:48 PT:
+                    // the banner shows her face): each source-clip is a
+                    // 620x248 window of the 832x1216 locked frame centred
+                    // on the measured face centre — Umbra (434, 168),
+                    // Solenne (422, 139) — so cover-fit into the 148px
+                    // strip frames head-and-shoulders, not a mid-body
+                    // slice. The locked portrait files stay byte-untouched.
+                    if root.proposal-who == "umbra": Image {
+                        source: @image-url("assets/portrait-umbra.png");
+                        source-clip-x: 124;
+                        source-clip-y: 44;
+                        source-clip-width: 620;
+                        source-clip-height: 248;
+                        width: 100%;
+                        height: 148px;
+                        image-fit: cover;
+                    }
+
+                    if root.proposal-who == "solenne": Image {
+                        source: @image-url("assets/portrait-solenne.png");
+                        source-clip-x: 112;
+                        source-clip-y: 15;
+                        source-clip-width: 620;
+                        source-clip-height: 248;
                         width: 100%;
                         height: 148px;
                         image-fit: cover;

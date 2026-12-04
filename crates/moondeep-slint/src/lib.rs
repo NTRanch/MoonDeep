@@ -217,6 +217,14 @@ fn refresh(ui: &AppWindow, shell: &Shell) {
                 }
                 .into(),
             );
+            ui.set_proposal_who(
+                match clause.proposer {
+                    logic::Proposer::Umbra => "umbra",
+                    logic::Proposer::Solenne => "solenne",
+                    logic::Proposer::World => "world",
+                }
+                .into(),
+            );
             let mut detail = match clause.track {
                 Some(t) => format!(
                     "Signing writes {} marks on the {} path.",
