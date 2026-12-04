@@ -8,8 +8,9 @@ with the MOONDEEP_SLINT_DATA environment variable).
 18+ — an adult game about negotiation, vows, and conditioning.
 
 Two honest notes on this build:
-- Its audio cues are wired but silent; the playback backend
-  lands separately (gap G1 of the festival plan).
+- Its audio is real: the rodio playback backend is built
+  in (festival gap G1 closed), and the game opens on the
+  18+ age gate before any content (festival gap G4).
 - The binary was cross-compiled and link-checked on Linux;
   its first run on a real Windows machine is still owed.
   Runtime behaviour there is not yet verified.
