@@ -148,7 +148,13 @@ export component AppWindow inherits Window {
     background: #0b0e1d;
 
     // --- screen flow (owned by the shell) ---
-    in property <int> screen: 0; // 0 ident · 1 title · 2 slots · 3 options · 4 scene
+    in property <int> screen: 0; // 0 ident · 1 title · 2 slots · 3 options · 4 scene · 5 gate
+
+    // --- the consent / age gate (copy owned by gate.rs) ---
+    in property <string> gate-heading: "";
+    in property <string> gate-body: "";
+    in property <string> gate-confirm-label: "";
+    in property <string> gate-decline-label: "";
 
     // --- driven by the Rust animation clock (50 ms tick) ---
     in property <float> trance: 0.0;
@@ -218,6 +224,69 @@ export component AppWindow inherits Window {
     callback open-options();
     callback options-back();
     callback title-return();
+    callback gate-confirm();
+    callback gate-decline();
+
+    // ============================================================
+    // SCREEN 5 — the consent / age gate: the first screen on a
+    // fresh install or profile, before any game content exists
+    // behind it. The shell shows it until the player attests or
+    // leaves; the copy is gate.rs's draft, set as properties.
+    // ============================================================
+    if root.screen == 5: Rectangle {
+        width: 100%;
+        height: 100%;
+        background: #05060f;
+
+        VerticalLayout {
+            width: 100%;
+            height: 100%;
+            padding: 28px;
+            spacing: 14px;
+
+            Text {
+                text: root.gate-heading;
+                font-size: 30px;
+                font-family: "serif";
+                font-weight: 700;
+                color: #e8c87a;
+                horizontal-alignment: center;
+            }
+
+            Text {
+                text: root.gate-body;
+                font-size: 14px;
+                color: #e8dcc0;
+                wrap: word-wrap;
+            }
+
+            Rectangle { }
+
+            Btn {
+                text: root.gate-confirm-label;
+                height: 48px;
+                bg: #4a2d5a;
+                clicked => {
+                    root.gate-confirm();
+                }
+            }
+
+            Btn {
+                text: root.gate-decline-label;
+                height: 48px;
+                clicked => {
+                    root.gate-decline();
+                }
+            }
+
+            Text {
+                text: "NICE THOUGHTS RANCH";
+                font-size: 10px;
+                color: #8a7a5c;
+                horizontal-alignment: center;
+            }
+        }
+    }
 
     // ============================================================
     // SCREEN 0 — studio ident (placeholder card; the real animated
