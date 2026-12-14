@@ -1908,3 +1908,24 @@ Two negatives, explicit:
 
 The decay's rates — the window that counts as sustained,
 the stages shed per cycle — are numeric tuning (§16.8).
+
+### 16.11 Sync note 2026-11-27 10:51 PT — the party's standing art basis (Owner ruling)
+
+**SYNC 2026-11-27 10:51 PT.** A records sync, not a
+change to §16's law. The Owner ruled ("regardless
+lets go full steam ahead with canvas", following
+the 10:47 PT admission of Petra's canvas as
+"actually great") that the conditioning-pass canvas
+set is the MoonDeep party's standing art basis, and
+closed the Torogao-gloss trial and the matte probe
+as rejected directions. The adoption of record —
+per-girl standing canvases with hashes, the Tamsin
+cond-2 FAIL-exemplar bar, the candidate-class
+boundary on the two fresh regeneration sets, and
+the outfit re-pass this ruling kicks — is
+design-party §15, which governs. This note exists
+so a reader of the contracts meets the ruling here
+too: no frame from the trial, the probe, or the
+regeneration sets is a visual basis for any party
+member, and §16's conditioning machinery is
+untouched by the art-side adoption.
